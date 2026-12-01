@@ -50,7 +50,7 @@ def normalizar(txt):
 OUTROS_CLUBES = [
     "setubal", "guimaraes", "vitoria sc", "vitoria sport", "espirito santo", "vitoria-es", "vitoria es ",
     "vitoria (es)", "capixaba", "conquista", "porto vitoria", "tabocas", "vitoria fc", "vitoria futebol clube",
-    "santo antao", "rio branco",
+    "santo antao", "rio branco", "uniao da vitoria", "iguacu",
 ]
 
 
@@ -589,6 +589,9 @@ def juntar(antigos, novos_por_fonte, fontes_ok, agora):
     limite = (agora - timedelta(days=DIAS_GUARDAR_VENDIDAS)).strftime("%Y-%m-%d")
     resultado = []
     for k, a in mapa.items():
+        # link que não é de um anúncio de verdade (página de busca) não entra
+        if (a["loja"] == "OLX" and not OLX_ANUNCIO.search(a["url"])) or (a["loja"] == "Mercado Livre" and not ML_ANUNCIO.search(a["url"])):
+            continue
         # Sumiu de uma loja que foi lida com sucesso hoje: considera vendida
         if a["loja"] in fontes_ok and a.get("visto_em") != hoje and a.get("disponivel"):
             limite_busca = (agora - timedelta(days=14)).strftime("%Y-%m-%d")
