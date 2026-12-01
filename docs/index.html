@@ -25,19 +25,20 @@ img{max-width:100%;display:block}
 .up{font-family:Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.01em}
 
 /* carrossel */
-.hero{position:relative;height:clamp(460px,49.5vw,900px);background:var(--blk);overflow:hidden;color:#fff}
+.hero{position:relative;height:clamp(400px,36vw,560px);background:var(--blk);overflow:hidden;color:#fff}
 .sl{position:absolute;inset:0;opacity:0;transition:opacity .9s ease;pointer-events:none}
 .sl.on{opacity:1;pointer-events:auto}
 .sl .bg{position:absolute;inset:0;background:radial-gradient(60% 80% at 75% 45%,var(--c1,#5a0012) 0%,#1a0005 50%,#000 80%)}
 .sl .bg b{position:absolute;right:-1vw;bottom:-4vw;font:700 clamp(160px,30vw,440px)/.8 Oswald,sans-serif;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.12)}
 .sl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 20%}
 .sl::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.35) 45%,transparent 70%)}
-.sl .tx{position:absolute;z-index:2;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;padding:48px max(5vw,76px) 84px}
-.sl .tx>.w{width:100%}
-.sl h1,.sl h2{margin:0;font:400 clamp(44px,min(7.2vw,11vh),104px)/.9 Anton,Oswald,sans-serif;text-transform:uppercase;letter-spacing:.005em;max-width:12ch;text-shadow:0 6px 40px rgba(0,0,0,.45)}
+.sl .tx{position:absolute;z-index:2;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;padding:40px max(4vw,72px) 64px}
+.sl .tx>.w{width:100%;max-width:none;margin:0}
+@media(min-width:601px){.sl img{left:auto;right:0;width:auto;max-width:100%;height:100%;object-fit:cover;object-position:right center;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 30%);mask-image:linear-gradient(90deg,transparent 0%,#000 30%)}.sl::after{background:linear-gradient(90deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.35) 40%,transparent 60%)}}
+.sl h1,.sl h2{margin:0;font:400 clamp(38px,min(4.6vw,10vh),76px)/.92 Anton,Oswald,sans-serif;text-transform:uppercase;letter-spacing:.005em;max-width:12ch;text-shadow:0 6px 40px rgba(0,0,0,.45)}
 .sl h1 em,.sl h2 em{font-style:normal;background:var(--hot);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(255,30,60,.55))}
-.sl p{max-width:40ch;color:#fff;opacity:.92;margin:18px 0 26px;font:500 clamp(15px,1.25vw,18px)/1.5 Inter,sans-serif}
-.kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;padding:7px 14px 7px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(255,255,255,.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font:600 12px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.sl p{max-width:40ch;color:#fff;opacity:.92;margin:14px 0 22px;font:500 clamp(15px,1.25vw,18px)/1.5 Inter,sans-serif}
+.kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:14px;padding:7px 14px 7px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(255,255,255,.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font:600 12px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff}
 .kick i{width:8px;height:8px;border-radius:50%;background:#ff1238;box-shadow:0 0 0 4px rgba(255,18,56,.25),0 0 14px #ff1238;animation:pul 1.8s infinite}
 @keyframes pul{50%{box-shadow:0 0 0 7px rgba(255,18,56,0),0 0 14px #ff1238}}
 .sl.on .kick,.sl.on h1,.sl.on h2,.sl.on p,.sl.on .btn{animation:sobe .8s cubic-bezier(.2,.7,.2,1) both}
@@ -50,7 +51,7 @@ img{max-width:100%;display:block}
 .arr{position:absolute;z-index:3;top:50%;transform:translateY(-50%);width:44px;height:64px;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px;cursor:pointer}
 .arr:hover{background:var(--red)}
 .arr.l{left:0}.arr.r{right:0}
-.dots{position:absolute;z-index:3;left:50%;transform:translateX(-50%);bottom:28px;display:flex;gap:8px}
+.dots{position:absolute;z-index:3;left:50%;transform:translateX(-50%);bottom:22px;display:flex;gap:8px}
 .dots button{position:relative;overflow:hidden;width:24px;height:4px;border:0;border-radius:4px;padding:0;background:rgba(255,255,255,.35);cursor:pointer;transition:width .4s}
 .dots button.on{width:60px}
 .dots button.on::after{content:"";position:absolute;inset:0;background:var(--hot);transform-origin:left;animation:enche 5.5s linear both}
