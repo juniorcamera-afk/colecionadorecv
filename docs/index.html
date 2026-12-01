@@ -416,7 +416,7 @@ fetch("instagram.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   $("igrid").innerHTML=ps.map(x=>`<a class="card${x.vendida?" sold":""}" href="${esc(x.link)}" target="_blank" rel="noopener"><div class="im"><div class="ph"><span>1899</span></div><img src="${esc(x.foto)}" alt="Post de @${esc(x.perfil)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="pr">${x.vendida?"Vendida":(x.preco?esc(brl(x.preco)):"Ver no perfil")}</span></div><div class="cb"><h3>@${esc(x.perfil)}</h3><p>Ver no Instagram</p></div></a>`).join("");
   const fmt=n=>n>=1000?(n/1000).toFixed(n>=10000?0:1).replace(".",",")+" mil":String(n);
   const lk=l=>`https://www.instagram.com/${encodeURIComponent(l.u)}/`;
-  const gr=lojas.slice(0,12),pq=lojas.slice(12);
+  const gr=lojas.slice(0,30),pq=lojas.slice(30);
   $("ilojas").innerHTML=(gr.length?`<h3 class="sub">Lojas em destaque</h3><div class="ilj">${gr.map(l=>`<a href="${lk(l)}" target="_blank" rel="noopener"><b>@${esc(l.u)}</b><small>${esc(l.nome)}${l.seg?" · "+fmt(l.seg)+" seguidores":""}</small></a>`).join("")}</div>`:"")
    +(pq.length?`<details class="lj"><summary><span>Mais lojas</span><small>${pq.length} perfis para você visitar</small></summary><div class="lst">${pq.map(l=>`<a href="${lk(l)}" target="_blank" rel="noopener"><span>@${esc(l.u)}</span></a>`).join("")}</div></details>`:"");
   $("insta").hidden=false;
