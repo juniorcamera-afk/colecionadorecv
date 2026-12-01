@@ -107,7 +107,8 @@ def pagina_lista(secao, itens):
     cfg = SECOES[secao]
     s = topo(secao, cfg["nome"], cfg["sub"], f"{SITE}/{secao}/", f"{SITE}/img/og.jpg")
     s += f'<main class="g"><div class="w lg"><p class="mig"><a href="/">Início</a> › {cfg["nome"]}</p><h1>{cfg["nome"]}</h1><p class="sb">{esc(cfg["sub"])}</p>'
-    s += '<div class="lista">' + "".join(card(secao, i) for i in itens) + "</div></div></main>\n" + RODAPE
+    s += ('<div class="lista">' + "".join(card(secao, i) for i in itens) + "</div>") if itens else '<p class="sb">Em breve, novidades por aqui.</p>'
+    s += "</div></main>\n" + RODAPE
     d = DOCS / secao
     d.mkdir(parents=True, exist_ok=True)
     (d / "index.html").write_text(s, encoding="utf-8")
@@ -166,8 +167,8 @@ def processar(secao, posts):
     itens = sorted(novos.values(), key=lambda x: x["data"], reverse=True)
     arq.write_text(json.dumps({"atualizado": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"), cfg["chave"]: itens},
                               ensure_ascii=False, indent=1), encoding="utf-8")
+    pagina_lista(secao, itens)
     if itens:
-        pagina_lista(secao, itens)
         for it in itens:
             pagina_item(secao, it, itens)
     return itens
