@@ -134,11 +134,12 @@ nav.fix{position:sticky;top:0;z-index:30}
 .cb{padding:12px 2px 0}
 .cb h3{margin:0;font:600 17px/1.25 Oswald,sans-serif;text-transform:uppercase}
 .cb p{margin:4px 0 0;color:var(--mut);font-size:14px}
-.nt{display:grid;gap:22px;grid-template-columns:1fr}
-@media(min-width:820px){.nt{grid-template-columns:1.6fr 1fr;grid-auto-flow:dense}.nt .gd{grid-row:span 2}.nt .gd .im{aspect-ratio:16/10}}
-.nt .cb small{display:block;color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
-.nt .cb p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.nt .gd .cb h3{font-size:24px}
+.nt{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.nt .card{flex-direction:row;gap:14px;align-items:flex-start}
+.nt .card .im{flex:0 0 120px;aspect-ratio:4/5}
+.nt .card .cb{padding:0;flex:1}
+.nt .cb small{display:block;color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+.nt .cb h3{font-size:18px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .vtd{text-align:center;margin:28px 0 0}
 .btv{display:inline-flex;align-items:center;min-height:48px;padding:14px 28px;background:var(--red);color:#fff;font:600 15px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;text-decoration:none}
 .btv:hover{filter:brightness(.92)}
@@ -434,7 +435,7 @@ fetch("instagram.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
 }).catch(()=>{});
 const teaser=(arq,chave,gridId,secId,href,rotulo)=>fetch(arq,{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   const L=d&&d[chave];if(!L||!L.length)return;
-  $(gridId).innerHTML=L.slice(0,3).map((n,i)=>`<a class="card${i?"":" gd"}" href="${esc(n.url)}"><div class="im"><div class="ph"><span>1899</span></div>${n.foto?`<img src="/${esc(n.foto)}" alt="${esc(n.titulo)}" loading="lazy">`:""}</div><div class="cb"><small>${esc(new Date(n.data+"T12:00:00").toLocaleDateString("pt-BR",{day:"numeric",month:"long",year:"numeric"}))}</small><h3>${esc(n.titulo)}</h3>${n.resumo?`<p>${esc(n.resumo)}</p>`:""}</div></a>`).join("");
+  $(gridId).innerHTML=L.slice(0,3).map((n,i)=>`<a class="card" href="${esc(n.url)}"><div class="im"><div class="ph"><span>1899</span></div>${n.foto?`<img src="/${esc(n.foto)}" alt="${esc(n.titulo)}" loading="lazy">`:""}</div><div class="cb"><small>${esc(new Date(n.data+"T12:00:00").toLocaleDateString("pt-BR",{day:"numeric",month:"long",year:"numeric"}))}</small><h3>${esc(n.titulo)}</h3></div></a>`).join("");
   $(secId).hidden=false;
   const m=document.querySelector(".menu");if(m&&!m.querySelector('[href="'+href+'"]'))m.insertAdjacentHTML("beforeend",'<a href="'+href+'">'+rotulo+'</a>');
 }).catch(()=>{});

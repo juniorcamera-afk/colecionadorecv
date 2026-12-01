@@ -10,6 +10,7 @@ from instagram import meu_id, API  # noqa: E402
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://colecionadorecv.com.br"
+JUNK = re.compile(r"foto:|📸|📱|cupom|fullphone|https?://|cr[eé]dito", re.I)
 HASH = re.compile(r"#\w+", re.U)
 SECOES = {
     "noticias": {"marca": re.compile(r"#noticia1899\b", re.I), "nome": "Notícias", "chave": "noticias",
@@ -158,11 +159,18 @@ def processar(secao, posts):
         mid = m["id"]
         foto_url = m.get("thumbnail_url") if m.get("media_type") == "VIDEO" else m.get("media_url")
         foto = baixar(foto_url, secao, mid) or antigos.get(mid, {}).get("foto", "")
-        titulo = linhas[0][:140]
-        corpo = "\n".join(linhas[1:]).strip()
+        titulo, resto = linhas[0], linhas[1:]
+        if len(titulo) > 90:
+            m1 = re.search(r"(?<=[a-zA-Z0-9À-ú])\.\s+(?=[A-ZÀ-Ú])", titulo)
+            if m1 and m1.start() >= 25:
+                resto = [titulo[m1.end():]] + resto
+                titulo = titulo[:m1.start()]
+        titulo = titulo[:140]
+        corpo = "\n".join(resto).strip()
+        util = [l for l in resto if not JUNK.search(l)]
         slug = antigos.get(mid, {}).get("slug") or slugar(titulo, mid)
         novos[mid] = {"id": mid, "slug": slug, "url": f"/{secao}/{slug}.html", "titulo": titulo, "texto": corpo,
-                      "resumo": re.sub(r"\s+", " ", corpo)[:200], "foto": foto, "link": m.get("permalink"),
+                      "resumo": re.sub(r"\s+", " ", util[0])[:160] if util else "", "foto": foto, "link": m.get("permalink"),
                       "data": (m.get("timestamp") or "")[:10]}
     itens = sorted(novos.values(), key=lambda x: x["data"], reverse=True)
     arq.write_text(json.dumps({"atualizado": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"), cfg["chave"]: itens},
