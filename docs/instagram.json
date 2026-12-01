@@ -583,7 +583,836 @@
   },
   "camisasaoeternas": {
    "status": "erro",
-   "motivo": "(#4) Application request limit reached"
+   "motivo": "Invalid user id"
+  },
+  "camisas_do.mundo_": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "camisarya": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "camisas_do_dani": {
+   "status": "ok",
+   "nome": "Daniel de Freitas Viana",
+   "lido_em": "2026-12-01",
+   "bio": "Camisas originais para exposição e venda, de um doido por futebol e seus uniformes,  e colecionador desde criança.",
+   "seguidores": 904,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.75761-15/491445347_17963294324870631_6316471327037691685_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=NW4l7eQ23MIQ7kNvwF94nd4&_nc_oc=AdoZH94RaBvsJpx1Cx3iDgy1VqeKLVdxAYKcMdvuAhaywFs3cC-4HkX9PxJ9ixdiwaQ&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&_nc_gid=vnWPVS0QG__U2QcIynnduQ&oh=00_AQXX47dctOvkM9s4Qh8HUuPAR-FpEE8_IXx9NnJc86WTTA&oe=6B14A6E5",
+   "bio_vitoria": false
+  },
+  "paraisodascamisasbr": {
+   "status": "ok",
+   "nome": "Paraíso das Camisas",
+   "lido_em": "2026-12-01",
+   "bio": "Camisas originais de época 🏆 \nCompra/Venda/Troca 🫱🏻‍🫲🏾\nEnviamos para todo o Brasil ✈️",
+   "seguidores": 1826,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.2885-15/321656502_1524668168017747_3033844904697174082_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=t5_VWlb9lkkQ7kNvwF8NoAz&_nc_oc=AdqUB1xR1W5cBj_533zuv7JwCpCuDdJWkQ3I7gfhOhzhPk78kEfNb-ysFlrsJwMbVoE&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQUOVzLFIdAcSCRE9Vd5GzBJSbJR_2cEUiO34-JuFbt_ew&oe=6B14A957",
+   "bio_vitoria": false
+  },
+  "chantisports.com.br": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "paixaopelosmantos_": {
+   "status": "ok",
+   "nome": "Paixão Pelos Mantos",
+   "lido_em": "2026-12-01",
+   "bio": "⚽️ Venda de camisas 100% originais\n✉️ Faça o seu pedido pela DM!\n🇧🇷 Entregamos em todo o Brasil\nAdquira um pedaço da história do seu clube! 👕",
+   "seguidores": 1033,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.82787-15/542748790_17959989638971331_8677183088533907708_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=X3Wi7Iko5M8Q7kNvwETQB_2&_nc_oc=Adr78tLKs4ZPZrZkM8BdnMjpGN-0TL3r6eIYnuLu9oak3jWXN7w-KHC9-dq-0xHgdMs&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=QrMUm3Fwg1cNHFPbembbgg&oh=00_AQWqUd_VnlZBiIecdVFPEtJOq2kByxrZymnWGoNCHu9oXA&oe=6B14C6F7",
+   "bio_vitoria": false
+  },
+  "433mantos": {
+   "status": "ok",
+   "nome": "433 Mantos",
+   "lido_em": "2026-12-01",
+   "bio": "👕 Camisas de Futebol Originais\n⚽️ Compra & Venda\n✉️ Vendas via DM\n🚚 Envios para todo o Brasil",
+   "seguidores": 9660,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.75761-15/497655923_17846231730473857_632057355766059936_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=2hSPsNC7cwsQ7kNvwHeZTYh&_nc_oc=AdpAWAntpPilVVqd_BJHGWgCYQACePqL_YjyoVkuV09eeQtkzixWa8DHY0FQyDrV2tU&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=WG1wIisqdxgS3yV9fWhsIg&oh=00_AQW56Lz9AGnPMcoZbfPaFuZP_j_2AlDZDsNMbBJJLvsbdQ&oe=6B14D238",
+   "bio_vitoria": false
+  },
+  "gabrielmantosdosul": {
+   "status": "ok",
+   "nome": "GABRIEL - MANTOS DO SUL",
+   "lido_em": "2026-12-01",
+   "bio": "Por aqui falo de camisas, histórias e tudo que envolve a paixão pelo futebol.\nColecionador oficial desde 2020.\nComece pelos stories.",
+   "seguidores": 2711,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.82787-15/765872521_18014308070923043_5068729356399816369_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=-3-accfJuOcQ7kNvwHKQ_2I&_nc_oc=AdoBou17tUBgv3OiLLIUdtOo924QF1Mqw0Qa7HjDK38ofmkJ0Vd4mf_3uBWgy9_NpTM&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&_nc_gid=so6R2YtkTqSoB8wJEHS7Wg&oh=00_AQXXyKzHGueJoX5NFUe3X_ZhZSD3qsQWBO76o6UbZI-7CQ&oe=6B14BC84",
+   "bio_vitoria": false
+  },
+  "alisolcolecoes": {
+   "status": "ok",
+   "nome": "Alisol Coleções",
+   "lido_em": "2026-12-01",
+   "bio": "Brinquedos Antigos / Antiguidades em Geral",
+   "seguidores": 819,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.2885-15/106808160_939154526507731_457928311605279418_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=EaGDEHYEKesQ7kNvwEWbB-v&_nc_oc=Adphq9e9xskNdxPlX2-rQjm8t6zBNLVvAje4s-yNSuuiotBEvUdmr0BFPN0fRMjdvqM&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQU7ppx5CesV3AtanXExsGKI8MIK28_G275qRo2So-iBBw&oe=6B14AB26",
+   "bio_vitoria": false
+  },
+  "as_camisas_do_sidney": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "camisasrarasfenix": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "museu.do.manto": {
+   "status": "ok",
+   "nome": "Museu do Manto",
+   "lido_em": "2026-12-01",
+   "bio": "Venda de camisas raras\nMantos clássicos de época ⚽️\nEnvios para todo o Brasil 🚚\nAtendimento por DM ✉️",
+   "seguidores": 3212,
+   "foto": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.75761-15/505751898_17847585927497687_3753345737979706988_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=0VIVGc-BFKUQ7kNvwHa4yws&_nc_oc=AdokrNy63-HkO24PjarwWP8_gi62-yioXeSArbEVsFok6u68Ok3jszKf4yU_sph6pwI&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=nOrvq8MTZFbZUOCshko9sQ&oh=00_AQVJI-cIf6auE5Za6dbg3BLJENrGU5cV_jFEjAVi-XUNPg&oe=6B14C1FC",
+   "bio_vitoria": false
+  },
+  "camisacoxadoido": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "demantoealma": {
+   "status": "ok",
+   "nome": "demantoealma",
+   "lido_em": "2026-12-01",
+   "bio": "🐦‍🔥🐦‍🔥 LIVERPOOL\n🥵🥶 COLECIONÁVEIS \n⚽️ CAMISAS\n💣 Desde de 2022",
+   "seguidores": 422,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.82787-15/704636961_17898359652463001_5460236760827935334_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=hlwgwinGPPsQ7kNvwHSZ3FD&_nc_oc=AdrAbovCIwhoTH4qyNTBxNBMSn5ZOWS1anKKNo3_sr2NcmRnRka6neecwSID-ajPvyw&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=OGkqqpCPr4Tn2u-ZBCcAQw&oh=00_AQV6tOmyTvoWlcb33P-PBSb6b7tp_9JEgdmfiCwGf2hctQ&oe=6B14D2AF",
+   "bio_vitoria": false
+  },
+  "minhas_camisas": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "profcamisasdefutebol2023": {
+   "status": "ok",
+   "nome": "Rodrigo Leal Dos Santos",
+   "lido_em": "2026-12-01",
+   "bio": "👕 DE ⚽️ POSSUEM ❤️ ÚNICOS! \n❤️ CONTAR BOAS 📚 SOBRE 👕 DE \n⚽️❗️CLIQUEM AQUI ⬇️ PARA ➕️ INFORMAÇÕES❗️",
+   "seguidores": 8399,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.2885-15/377422347_1350770282532439_4322874473753859708_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=QGgvwIWcALAQ7kNvwFn7enK&_nc_oc=Adp0vE8gBvgEZfCVXUUXf7nroo4j1ZBV6lygwuaNoXWsBXPxWVrXILMKX-KtZES-pO8&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&oh=00_AQVrc2M6FNuGVa3ZcuRa26Cl60aQXc03zKDo8dXLMp8WqQ&oe=6B14B3CF",
+   "bio_vitoria": false
+  },
+  "sebodabola": {
+   "status": "ok",
+   "nome": "Sebo da Bola",
+   "lido_em": "2026-12-01",
+   "bio": "Brechó Esportivo\nMinas Gerais\nCompramos e vendemos camisas e artigos esportivos. (Às vezes trocamos)\n* NÃO ACEITAMOS  DEVOLUÇÃO *",
+   "seguidores": 4928,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.2885-15/426723718_726454589254199_2329956120940508164_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=hlLH26CaOqMQ7kNvwGPuKnu&_nc_oc=Ado-ZXZTWmSVAvlMgFC10cm1wL0VpdYulkiHR6UA8uZC1gA1Zo_-1pGuadMTqcGDcDU&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&oh=00_AQWrgdYAJZViFmvmrK5LkQEN2sJar4_w-p4UoW48doPRbg&oe=6B14C36B",
+   "bio_vitoria": false
+  },
+  "barfutebolclube": {
+   "status": "ok",
+   "nome": "BAR FC",
+   "lido_em": "2026-12-01",
+   "bio": "⚽️Futebol | 🍻Cerveja | 😂 Resenha\n🎙️ LIVE Bar FC seg - sex 11h38 \n📩 falecomobar@barfc.com.br",
+   "seguidores": 50386,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.82787-15/753260023_18544424407072739_983601782867379942_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=352Gwh0hYMwQ7kNvwGer9CG&_nc_oc=AdqtkN6E3kg7aQmZ5MiUMYyyJiF7aoWlnHN6rI15JVMalUJvdSffxrO97mN-jqaP6kY&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=RuQTybqEgE8WwmEMKhnV4g&oh=00_AQVbwl_XXJbcijGONdXNtpl5O_oYeZ8cfq_mBe_tfDCGFw&oe=6B14BFC3",
+   "bio_vitoria": false
+  },
+  "apacheexclusivasfutebol": {
+   "status": "ok",
+   "nome": "apacheexclusivasfutebol",
+   "lido_em": "2026-12-01",
+   "bio": "🥇 | Só O R I G I N A I S\n👇 | Disponíveis nos destaques\n👉 | Minha tb @omaioralvinegro\n🔄 | Antiga @ ronaldocolecionador\n🇧🇷 | Envio todo BR",
+   "seguidores": 4799,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.2885-15/357811598_1671610666639391_2371826791582853528_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=t-qHm7pX23wQ7kNvwHgMj9h&_nc_oc=AdrwQbs4CZJKrBUpPql2auqn5gLzsFtdawOphgZagKkLtordGwgOQpWznIdKQMLHdys&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQWAxGflldODve52xLKS-WuhWNjaeR-tUCqYeIiicXB6TA&oe=6B14CCD2",
+   "bio_vitoria": false
+  },
+  "bigstorebarraworld": {
+   "status": "ok",
+   "nome": "bigstorebarraworld",
+   "lido_em": "2026-12-01",
+   "bio": "⚽ Futebol é paixão, camisa é memória\n👑 Camisas Originais de época \n🏪 Shopping Barra World – Recreio\n📍 Glória • Praça XV • Ipanema\n📲  WhatsApp 👇",
+   "seguidores": 5218,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.2885-15/487748978_1719631748961213_6770770265279671968_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=yAZ-tvWaC-cQ7kNvwFziph3&_nc_oc=AdrWLaBlAqix8r_kBNTQvH6yjeBbRy5uKNRXWbLgWBwhDUABOnJ1YBTH33Dqzpk8Agk&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&oh=00_AQWt7HUGkalYlAezx1UlvjktkpJapbTwgIW6WYW-PlMkyA&oe=6B14D0C4",
+   "bio_vitoria": false
+  },
+  "coleccion77iburona": {
+   "status": "ok",
+   "nome": "Coleccion77iburona",
+   "lido_em": "2026-12-01",
+   "bio": "-Coleccion de @casillas_aurelio77 \n-dedicada al @juniorclubsa su historia y sus pieles\n🇲🇨Solo exhibición🇮🇩\n❌NO SE VENDE❌\n📍Barranquilla-Colombia📍🇨🇴🇮🇩",
+   "seguidores": 2985,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.2885-15/477019971_1572378250146287_3292640733883218813_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=uEe6BnaSSa8Q7kNvwEXiGml&_nc_oc=AdrjpuNPThtxTlxF-XKZnUJBwp-Z24puwXZZ6OHYthXGuomylAc1lIwYWt0p9qdp2lQ&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQUuJJ6Gd5yVWAtSr2ysvtFjWJf0MyPDM6RNa2mMzhiIBg&oe=6B14BC0B",
+   "bio_vitoria": false
+  },
+  "gugacamisascnc": {
+   "status": "ok",
+   "nome": "Guga Motta",
+   "lido_em": "2026-12-01",
+   "bio": "Coleciono camisas do Clube Náutico Capibaribe e times menores de PE.\nPerfil para compra e venda de itens antigos.\nPor @gusttavomotta.adv",
+   "seguidores": 1526,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.2885-15/384437290_279425671597878_7479411475149551273_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=9--uiZZTB38Q7kNvwELYLYv&_nc_oc=Adr05Ls7vtwAqW_waEX2pe2hRmnl64o83XTlSyRUbPtyfepcqrK9WhQQE_4p6pcOEWI&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQVJllcl1wrCpwZiT9df0ZbbRaysQqcDfFPOjh0BLwx_4g&oe=6B14CC1C",
+   "bio_vitoria": false
+  },
+  "colecaorastafla": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "biziak.sports": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "viciomania_camisas": {
+   "status": "ok",
+   "nome": "VicioMania - Colecionáveis de Futebol",
+   "lido_em": "2026-12-01",
+   "bio": "⚽️ Paulista FC, Santos e Brasil \n🏆Colecionar é o nosso “VicioMania”\n🤝 Compras e Vendas \n📍Jundiaí -SP\n📦 Envio Nacional 🇧🇷\n📞(11) 91201-8844",
+   "seguidores": 1463,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.2885-15/469673849_1845552795978007_8790300998500922565_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=uj_sqMzyFW8Q7kNvwGu_XdE&_nc_oc=Adq7TzDNbUwEobCLtIx_Pu5bZyA6p-yhu_d67OQ3FbMDr1UARng4tv9lFdnITp_CVAQ&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&oh=00_AQWUG17ITL8kvPsLdgCgY1ZJTzzuKnlzHR9eGYKv3l17EA&oe=6B14C6ED",
+   "bio_vitoria": false
+  },
+  "lojadotorcedor_ofc": {
+   "status": "ok",
+   "nome": "Loja do Torcedor | Artigos Esportivos ⚽️",
+   "lido_em": "2026-12-01",
+   "bio": "💙 Pra quem ama futebol\n🌟 Conquistando clientes pela qualidade\n📦 +700 pedidos entregues\n🔎 +400 feedbacks nos destaques\n👇 Sua nova camisa te espera",
+   "seguidores": 830,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.82787-15/611274027_18037707248733011_6604057484040998159_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=JWCUVrAdp9oQ7kNvwHI9era&_nc_oc=AdqpWtSzfc7Ypb8q2vi-YwH69xYozTwdcWEv9LODkq4wFyTjBvxgwc63fprAPJNeScI&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=9C4OJ-Lk320x85EIB75xTA&oh=00_AQVIvVBz5e1XTVidDyhpYPL0bXvhxgo_F1J4v79nHyUfwA&oe=6B14DBEE",
+   "bio_vitoria": false
+  },
+  "tododiaumacamisa_": {
+   "status": "ok",
+   "nome": "TODO DIA UMA CAMISA",
+   "lido_em": "2026-12-01",
+   "bio": "@donattodolindoo \nPERFIL DE COLECIONADOR\n📍Londrina, Brasil",
+   "seguidores": 766,
+   "foto": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.82787-15/548057838_17853722043537453_1803781923874538544_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=m_T5C2G9DJIQ7kNvwEyuXkJ&_nc_oc=AdpkJPfpJNShJBAxbpVQZQ0k2moRWahhm3m4zgaNhI2cJlJAor7p3qXjJtU338OiIvE&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=eVqa-qhxejP2bqXNJxhCJQ&oh=00_AQWOcxFCzC9I7EIaq5U1a714-YO3ONgHbCwGtE354dZ1bA&oe=6B14A9CF",
+   "bio_vitoria": false
+  },
+  "nostalgicclub.shop": {
+   "status": "ok",
+   "nome": "Nostalgic Club",
+   "lido_em": "2026-12-01",
+   "bio": "Sua memória, nossa história 💫\nPeças originais de época.\nEnviamos para todo o 🇧🇷",
+   "seguidores": 2272,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.2885-15/491442848_1045506824103150_2540089223415390095_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=BS-IHMLe1foQ7kNvwHaFAiQ&_nc_oc=Adpdy6ZWdg8rC887jUZwSndYOzQ2ixHwIKMcMUOYO4ilC-HZzjt9lCTG5N0Go2TAH_o&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQU6gxb-Ywela1VxNwIwgVBKYde1LG_HKIiMlu1dKwlD9g&oe=6B14CADB",
+   "bio_vitoria": false
+  },
+  "svcoleccionismodecamisetas1970": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "rpcamisasdefutebol": {
+   "status": "ok",
+   "nome": "Ribeirão Preto Camisas de Futebol",
+   "lido_em": "2026-12-01",
+   "bio": "👕 Todas originais\n💲 Compra/Venda\n👕 Camisas disponíveis nos destaques\n📦 Envio para todo Brasil \n👇 Grupo VIP 1 novidades e promoções",
+   "seguidores": 10600,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.2885-15/488544800_829406776064611_4160401801662867824_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=znjatvx96DAQ7kNvwHxGGaI&_nc_oc=AdpH6bYRVOtb8bdztUF6YdzCssxIDxsZZWDr3KGMeH3w3McJ2_BlXVee-LxA-0PIpvw&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQXX-9lXuVo8aVE3boKU0tOnGx2OuzwEt0GVi64xpSfRew&oe=6B14A9C8",
+   "bio_vitoria": false
+  },
+  "camisa10cwb": {
+   "status": "ok",
+   "nome": "Camisa 10 - Camisas de Futebol",
+   "lido_em": "2026-12-01",
+   "bio": "🤝Compra, venda e troca\n👕Camisas originais \n✈️Envio para todo o Mundo\n📌Disponíveis nos destaques da bio\n💰Pix e crédito \nWhats \n📱⬇️⬇️⬇️ chamaaa",
+   "seguidores": 30765,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.2885-15/127825724_2252821858186350_5780016366437841_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=5Wa3GNS8D9UQ7kNvwHx-wX8&_nc_oc=Adps4f__WbJqzivPGsci08GBp6RWthmFXYQrvQ5NojWdSpdsUDm5igOe8cxTKJV2zxM&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQXQg94N5IiMB-PIWSIOzbuGqBcCARINWoSA-ON1Km9F9g&oe=6B14B353",
+   "bio_vitoria": false
+  },
+  "lestsporty": {
+   "status": "ok",
+   "nome": "LestSporty",
+   "lido_em": "2026-12-01",
+   "bio": "🏆 Camisas  Tailandesa'Nacionais e Europeias\n⚽️ Seleções • Clubes • Lançamentos Exclusivos\n📦 Envio Rápido • Atendimento Personalizado\n📲 11 968040324",
+   "seguidores": 364,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.82787-15/527337414_17845385667541119_4274825552253865297_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=z3R6Eh1XnZsQ7kNvwHekKqV&_nc_oc=AdqeNv9mbuDCz0xEDRc0FXT7YVYBlfhgjVFvdheaZSSKXkKO0P852Ti0hk6_6hy2c5I&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=yX_Opdl2jSLc2j24pQLE6Q&oh=00_AQUawBRx3zMxC6Yr8a-dOHFkoUOOZNmureYmEDGirpKjng&oe=6B14AE0E",
+   "bio_vitoria": false
+  },
+  "dropdekit": {
+   "status": "ok",
+   "nome": "DROPDEKIT",
+   "lido_em": "2026-12-01",
+   "bio": "⚽ Limited voetbalfits\n📦 DM voor bestelling\n💸 Nieuwe drops binnenkort",
+   "seguidores": 178,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.82787-15/524632329_18051318089616286_8089495962266922007_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=E6_RLx7JOKAQ7kNvwE7uXEa&_nc_oc=Adre-hYNRrR3xqmNCZREe3qKs-xbSnN9oPaJc3LBC_XPiUfs1bJDxmkHa0GnSM2Kj1M&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=-KSM7_IP2ZH63tWeZBYrXQ&oh=00_AQUl7hBvK7vkPAcaBUhAHR-8Vr5a_eOAc_8Il2Ca4mR2ag&oe=6B14C76C",
+   "bio_vitoria": false
+  },
+  "as_camisas_classicas": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "confutnordeste": {
+   "status": "ok",
+   "nome": "Confut Nordeste",
+   "lido_em": "2026-12-01",
+   "bio": "A melhor conferência de negócios da indústria do futebol nacional!\n🗓️ 08 a 10 de Dezembro de 2026\n📍 Recife Expo Center",
+   "seguidores": 18492,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.2885-15/82302695_2696692473751021_2109705502211440640_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=o-LLzPup2PQQ7kNvwGPPgxB&_nc_oc=AdpHkjviTsmskbxZtk0IBiPnBemPJnp4TA-ItklsdZLtk-HR2mTtfq71mFdHSp0GKTY&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQXBbDRaN4V6l_I_eodgD9m-44T8bhSXF-7x7YMHsnLJDw&oe=6B14AC74",
+   "bio_vitoria": false
+  },
+  "fcfootballshirtcollection": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "camisasrenan": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "brecho_fc": {
+   "status": "ok",
+   "nome": "BRECHO FUTEBOL CLUBE",
+   "lido_em": "2026-12-01",
+   "bio": "📍 Somente produtos originais de época!\n🚚 Enviamos para todo o Brasil\n📱 WhatsApp: 22 99833-8491\nAcesse nosso site: ⤵️",
+   "seguidores": 68367,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.2885-15/130112671_735292693791139_8471791595974958308_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Dnn4Rkt3FVQQ7kNvwFXOGSU&_nc_oc=Adrf5N1hqcNWd-H4YGwKQNmQ1RCKK7-bEMPD9d2WdH-9f6WlmZISSflNjuJ9cOLD-8A&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&oh=00_AQWWpLSlT6LVUvKbIS942x4D-8r3yptfu-pU6j-IHl8FuA&oe=6B14C5A9",
+   "bio_vitoria": false
+  },
+  "feobrecho": {
+   "status": "ok",
+   "nome": "FEO BRECHÓ",
+   "lido_em": "2026-12-01",
+   "bio": "• Desde 2020\n• Zona Norte- SP 📍\n• Enviamos para todo 🇧🇷",
+   "seguidores": 5625,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.2885-15/363508203_682936986985365_7089273725635259694_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=aGJtZ-h44bQQ7kNvwE5aERp&_nc_oc=AdoS_e9L3iNjwJ1drKuZMRgfHYSLvphK-kp81dE6iqATVDQGFrrEheIrNAdq1wjLDXk&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQUc05D3ztwxKmKibDfYrLPbW-6V82ijSGpkq7_BmuS9kw&oe=6B14CAE3",
+   "bio_vitoria": false
+  },
+  "reliquiasdofutebolrs": {
+   "status": "ok",
+   "nome": "RELÍQUIAS DO FUTEBOL - RS",
+   "lido_em": "2026-12-01",
+   "bio": "👕 21 anos de Colecionismo - Compra, Troca e Venda de Camisas de Futebol.\n📍Porto Alegre/RS\n📭 Contato: Direct / Whatsapp +55 51 3276-4316\n🆕 Novidade",
+   "seguidores": 15130,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.2885-15/297657690_833594474290213_8538424034899479154_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=rEIOSW90A7wQ7kNvwEZpjd0&_nc_oc=AdrXrCs026P9vFKZKhWnmmHlb7E3U1AYBGyCCkppZFAfeNMgpRkoXmcsxM-3S4o3C7k&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&oh=00_AQV6Hy1uI2yKU259pNH0KY9gaysONsXVYm-vKHHYMtVT_Q&oe=6B14B68D",
+   "bio_vitoria": false
+  },
+  "colecaogremio": {
+   "status": "ok",
+   "nome": "Coleção de camisas do Grêmio",
+   "lido_em": "2026-12-01",
+   "bio": "⚽️  Camisas de jogo do Grêmio - Collection of Jerseys - matchworn shirts\n🔄 Compro, vendo e troco camisas de futebol\n🕵🏻‍♂️ @juriesangalli",
+   "seguidores": 1659,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.2885-15/105971722_971491093304981_711495334214748007_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=DUO5puKjJrEQ7kNvwEfEwqv&_nc_oc=Ado2UvenYKb_kzWNFWF55NlbOajF_fEs8ynKMjlClivV1NpQZC8LFAGJwOW2VotjB9E&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6oKMl1puhJE_XoQWgRbMP_NNDTwaqLAOyVHFwI8JmqA&oe=6B14C837",
+   "bio_vitoria": false
+  },
+  "central.acervo": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "colecaodopelvis": {
+   "status": "ok",
+   "nome": "COLEÇÃO_",
+   "lido_em": "2026-12-01",
+   "bio": "Coleção\nnenhuma a venda\npor tras da conta:@rf_hollanda\nse quiser me dar uma camisa fale comigo na DM\npix:028.409.912.09",
+   "seguidores": 876,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.82787-15/533188703_17905559952226939_9033647469266848845_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=kHbTj28KRXYQ7kNvwHuSr1R&_nc_oc=AdqwLmVrou1QrAwjr8qS4FHBPIBHhIc0C2pSsd-NDI3-dtLlfTNjK3VRcRPsAOtnLqc&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=7Ib6n92Afc5X1xXfIaXO2w&oh=00_AQVpW1JovV_wfwd-X9ZIItjAOiizwqxWnYKYGm01i41PjQ&oe=6B14BDFB",
+   "bio_vitoria": false
+  },
+  "yankcolecaotricolor": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "sucrilho_boladao": {
+   "status": "ok",
+   "nome": "Sucrilho Boladão",
+   "lido_em": "2026-12-01",
+   "bio": "🎬 Atôr | 🥁 Múzicu | 🎭 Umorixta \n📧 centralperfil@gmail.com\n📲 71 99357-7237\n🥁 MÉTODO BATERIA SUCRILHO BOLADÃO",
+   "seguidores": 797829,
+   "foto": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.82787-15/834249885_18354912232219279_3595116082801930052_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=yMzX657v-asQ7kNvwGpPr3d&_nc_oc=AdonVy9RwWoymwOZgpqSByotTH9Bl57RvNW96i3q1trcDefeTmnaohjd2VF3Ae5Kim8&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=jeFml94MSgC2mZj8f8k35Q&oh=00_AQVcl0NbmlP3N5jDDLZF7MKfyC4iA4suXO1P0eA1idJYpg&oe=6B14B95E",
+   "bio_vitoria": false
+  },
+  "camisa12dovitoria": {
+   "status": "ok",
+   "nome": "TORCIDA CAMISA 12 DO VITÓRIA",
+   "lido_em": "2026-12-01",
+   "bio": "Pagina oficial \nDesde 01.05.2008\nCAMISA 12 - NÓS POR NÓS  🔴⚫\n@femininoc12 @lojacamisa12ecv @camisa12kids",
+   "seguidores": 62636,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.82787-15/706594894_18583732198027086_7798268454277763302_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Tg5jImU_waYQ7kNvwFMt1N6&_nc_oc=AdoB0uuUlepIyzItQU4kkZ73b7r5wgwhReyeBZJqbW1qqthlBnZzqOM7Q_45rNVfojs&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=w3OC4AsugT8VaD7anQKUdA&oh=00_AQUwxl7OrD1kfGTUXzIoXXSu9iBfH_EyurQeQymb6yawTA&oe=6B14ABBC",
+   "bio_vitoria": false
+  },
+  "mfutebolisticos": {
+   "status": "ok",
+   "nome": "Memes Futebolísticos. - Vitor",
+   "lido_em": "2026-12-01",
+   "bio": "👤 • @vitormf ⚽️\n📧 • contato.vitomf@outlook.com\n⚽️ • Socio Torcedor do Vitória que fala de futebol e outras coisas 🔴⚫️",
+   "seguidores": 378155,
+   "foto": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.2885-15/402180529_1980337139064979_8515296312126902992_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=ATjFTCm9VkIQ7kNvwECG2ns&_nc_oc=Adpzz2pdEYJ6wBgjXYu0cqiWPP75aCDcincC9nDavJToNhL7zKdwtacoehld6WRvToM&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQWlrAAE9-RyJQKmq5jo9F814Ep2tnrW4G5lgtZWdrL_8w&oe=6B14C134",
+   "bio_vitoria": true
+  },
+  "colecao_raphaelgarcia": {
+   "status": "ok",
+   "nome": "Flamenguismo - Raphael Garcia Colecionador",
+   "lido_em": "2026-12-01",
+   "bio": "Exposição do acervo de camisas do @flamengo \n*Compro camisas antigas do C.R. Flamengo - Mande foto pelo WhatsApp (21)985500998*",
+   "seguidores": 3787,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.2885-15/390954913_888046672934877_2523004245118669409_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=a_3Rc2Nn4cUQ7kNvwFDsv_-&_nc_oc=Adp-_S_lhwQe4nfSkzcJ9Nwna4NFPNsM_5nIJeA5IAwUMlgy1LwsR-LzaPT7V-PxNmk&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQX32mPHR5TxXp5fzLrkP-WRh3o4R56hUsWXsXm6nEMXNw&oe=6B14D462",
+   "bio_vitoria": false
+  },
+  "guto_camisas_futebol": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "jersey_coban": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "sportsretroreserva": {
+   "status": "ok",
+   "nome": "Sports Retrô",
+   "lido_em": "2026-12-01",
+   "bio": "♦️Confecção de camisas retrô de times de futebol\n♦️Segunda conta @sportsretro1986\n♦️Parcelamos em até 18x via PagSeguro\n♦️Faça seu pedido aqui 👇👇",
+   "seguidores": 7672,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.2885-15/212387019_173525881469013_4922431730351284085_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=74epaAcZ6r8Q7kNvwGQnrU8&_nc_oc=Adof7xLmcaYt_tURDQMtr7bzrGiTfKe_KCZEWHfM2tvQJ_S4nJ6gcsdV-LKKIp4hoYI&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQX5RDcda6bw9-NYhvgWuQdx_yZQ-Cvkt4PawgeY3w8XNA&oe=6B14CCC9",
+   "bio_vitoria": false
+  },
+  "camisasporondeandei": {
+   "status": "ok",
+   "nome": "Camisas Por Onde Andei",
+   "lido_em": "2026-12-01",
+   "bio": "🗺O melhor souvenir.\n👕Camisas de times dos lugares que já visitei, informações, curiosidades e tal. \n⚽️Coleção de @bigocavalcante nos destaques!👇",
+   "seguidores": 1430,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.2885-15/272838302_1356315004798644_4538027770991763075_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=LiRYtOL7p_MQ7kNvwHsKlxt&_nc_oc=AdrD2MXJvWY0d6m7GVOEtPHjg3GZGqe-H3J0nc4qbnEPreHEwVZNKnrVvCKznv8hiqI&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&oh=00_AQV8XAd0ml_jeWA1zK-vHi2VMqHT-o-kuk8_fhj8YfwStA&oe=6B14B9E1",
+   "bio_vitoria": false
+  },
+  "garimpo_raro": {
+   "status": "ok",
+   "nome": "brechó de relíquias e roupas/artigos de colecionador",
+   "lido_em": "2026-12-01",
+   "bio": "@vitdmr 👨🏻‍💻\n+ de 7.000 clientes felizes 🙌\nAumento sua autoestima melhorando seu closet 🫡\nCOMPRAS PELO WPP OU DM 🌐👇",
+   "seguidores": 58331,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.2885-15/426077536_1084672866066993_2536004163410757804_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=SrtA_KzD5OUQ7kNvwFzObmS&_nc_oc=Adp6_QwM_tfNc_QhvDOfjmOA8YN6PWe7hCHIPUn7q5F60D8ZfqWRaGZzizDDnCduZeI&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQUB8hps-qXSbLRBMzn2UoupFcICj-tTqAlU5HKNB9lULA&oe=6B14C899",
+   "bio_vitoria": false
+  },
+  "lojafanatismo": {
+   "status": "ok",
+   "nome": "FANATISMO ARTIGOS ESPORTIVOS",
+   "lido_em": "2026-12-01",
+   "bio": "Somente originais de época!\nEspecializada em artigos esportivos colecionáveis.\nEntrem nossos grupos de vendas. Links abaixo ↩️",
+   "seguidores": 12408,
+   "foto": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.82787-15/587729966_18250296760293298_697578898240237095_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=tLM0y0ZpKUoQ7kNvwEzMIz8&_nc_oc=Adrzr6UYWxcdS6YHIWDfSrQQr05_W4a88PDPvnrzQPpEVhTGpuMoTEoloUdjWeRRXC0&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=z5DZVVPcWCIYF8mhgoOBRA&oh=00_AQUoR-7BrpZolBuhIrkBlv0yOoT2VhL5hYnJXH774FvHAw&oe=6B14AEB3",
+   "bio_vitoria": false
+  },
+  "donfut_store": {
+   "status": "ok",
+   "nome": "DonFut",
+   "lido_em": "2026-12-01",
+   "bio": "\"vista sua paixão\"\nLoja especializada em camisas originais\n👕 Aceitamos trocas/ compramos \n👇acesse o grupo vip e catálogo 👇\n📦envios para o 🇧🇷",
+   "seguidores": 8568,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.82787-15/588461501_17983949954926818_3238770574283956890_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=hKVvxIsiDPYQ7kNvwGXBnJq&_nc_oc=AdpSNDPYJDPJvyqPhsECSKMGZF3hFVynitYCHaf_QjaYIgImrgc8Fcn-84q22Xyk3Rc&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&_nc_gid=A6t3PUkTZF0YP9M5b3SdeQ&oh=00_AQXtWtDyN-BeyRiqh8QxCVM3UPQcptgxHrGYeFz7nuMw4w&oe=6B14B72D",
+   "bio_vitoria": false
+  },
+  "casadacamisaantiga": {
+   "status": "ok",
+   "nome": "Casa da camisa antiga",
+   "lido_em": "2026-12-01",
+   "bio": "Garimpamos verdadeiras relíquias e trazemos até a sua coleção, peças únicas e cheias de história!\n🛍Camisas originais e retrôs\n📍Rio de Janeiro - RJ",
+   "seguidores": 851,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.2885-15/473823163_1129190348503793_1427121856513714133_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=6yG9ev_fqm4Q7kNvwG3U0mm&_nc_oc=Adp5hmfUxukkXEer418yrUwPfW-ZGtzqsb_fxWVwH7PjDXD9A9swzlu3wvOjnjV5f5c&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQWcfm0qRiMCYa2fvK5iqVKq2ncdbFibtHV5cfljGtb8tg&oe=6B14AC74",
+   "bio_vitoria": false
+  },
+  "camisas_no_varal": {
+   "status": "ok",
+   "nome": "Camisas no Varal",
+   "lido_em": "2026-12-01",
+   "bio": "⚽️ Compra/venda \n👕 CAMISAS DISPONÍVEIS FIXADAS NA GRADE PRINCIPAL\n🚚 Envio papa todo Brasil \n🤝 Opções de parcelamento\n🏭 Caxias do Sul/RS",
+   "seguidores": 1460,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.2885-15/103292825_592950137996700_436011586106529111_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=1NMrvtzvm00Q7kNvwGByCZz&_nc_oc=AdqBCVlkwRfY9e4CjgGTT6jR9LvmpbzpDA8AvE1OzRrfFcL4wCgAjQh_cFbH2oQFwf8&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQVGXWn3Q2SpVUY_eUGXdtTH_C65T58Yr8ho8ylfGetTVg&oe=6B14CC99",
+   "bio_vitoria": false
+  },
+  "barganheibrecho": {
+   "status": "ok",
+   "nome": "Barganhei Brechó",
+   "lido_em": "2026-12-01",
+   "bio": "Frete Bahia: R$10 | demais estados R$20(a consultar) 📦 para todo 🇧🇷\nSeg a sex: 12h às 18h\nsábado: 10h às 15h",
+   "seguidores": 42628,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.2885-15/135417747_402959067696759_6008644582892990799_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=pHtBG-PTaE0Q7kNvwH1ZwOl&_nc_oc=Ado-KpW-DrinOGQ7Od0yN8HjgiYkJMNPvVP08oqs9tcLC1H6L3Hu402SUB1lo83NUz8&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQVR0HYMcckAw3Lgss0NfobdCu_k0-ANUitMHgZ1vCinwQ&oe=6B14AE21",
+   "bio_vitoria": false
+  },
+  "footballkitarchive": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "assisshirtsfut": {
+   "status": "ok",
+   "nome": "Assis Shirts Fut",
+   "lido_em": "2026-12-01",
+   "bio": "🔎Somente Produtos Originais de Época\n📦Compras | Vendas | Consignado\n👕Camisas Novas e Usadas \n🇧🇷Envio Para Todo Brasil",
+   "seguidores": 7638,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.82787-15/804305862_18104170400225108_6470346178572867409_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=-Ow9I0wHR4EQ7kNvwFT2X0p&_nc_oc=AdpPEpsZlFxETbfGU726CSoCNiUvB0oKDVDmgD7Y7lpI9_mHpqAeDsfNGi11GKTxbCU&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=ykn0UQ2GUrX2JCTVsTu3nA&oh=00_AQUhc8WQFynmYnW7bzfq-x-azNQM3ZaUPdD2LAehw0TmKA&oe=6B14C248",
+   "bio_vitoria": false
+  },
+  "nottmforestshirts": {
+   "status": "ok",
+   "nome": "Mark",
+   "lido_em": "2026-12-01",
+   "bio": "Looking to share my Nottingham Forest shirt collection. \nMatch worn/Prepped, Shirts and more.",
+   "seguidores": 4076,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.2885-15/453648799_1006986847573285_6299157229854963177_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=c5uRkED2VEAQ7kNvwF7SEfh&_nc_oc=AdpDuFHw6R5G4K0lU6YJutdQFeSKoUWZ0iSjoH60bBsJYDWJQuggBQuTTIIGMaBLAWo&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQWahmEHiKDqpYsglEolzQKn6IdAYUoR9OI3y7KubMqTPg&oe=6B14B0C6",
+   "bio_vitoria": false
+  },
+  "camisasfanclube": {
+   "status": "ok",
+   "nome": "Camisas de Futebol Antigas Originais",
+   "lido_em": "2026-12-01",
+   "bio": "⚽️ Camisas vintage originais de futebol\n🔥 Peças raras | Peças únicas | Vendeu Acabou!\n🛒 Garanta a sua 👇",
+   "seguidores": 129463,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.82787-15/731113774_18367813600238257_8930874679558902813_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=bncqoaJi0VcQ7kNvwFHZ_P3&_nc_oc=Adq5Jcsxbv8rjvYG5epbZGDprjzgUAtaibOxOAgfMa3liY42ztKJNpp9E5Oaj47EPeM&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&_nc_gid=efSl5QndbFBYZBPEzxcjVQ&oh=00_AQX7rTMjrRF6jS5Td04JgQfApc-fcCqqapsGkybixaoUJA&oe=6B14AD6B",
+   "bio_vitoria": false
+  },
+  "museu.dos.esportes": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "raizesportstimespequenoseaqui": {
+   "status": "ok",
+   "nome": "Raizesports Times Pequenos",
+   "lido_em": "2026-12-01",
+   "bio": "Camisas de futebol colecionáveis, clubes brasileiros e internacionais. Achados toda semana. Envios para todo o Brasil.\nSiga para ver as novidades!",
+   "seguidores": 5626,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.82787-15/779001545_18115423301515281_1799278502980205631_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=2qEFBv6aDh4Q7kNvwHIDoBA&_nc_oc=Adr1-fXMcfINjPaLMe_ho46TiRt_9Zpvln81Xb7K3lRumJC1FYn4swKBdvd9P2RCSoQ&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=MLl7noLMZMa4i3do6RAodQ&oh=00_AQXBFqA9s-0sJf9w6Ua4U-dbzGUwQVG89fvToEtet1r4JQ&oe=6B14C393",
+   "bio_vitoria": false
+  },
+  "lojadoleaocapemi": {
+   "status": "ok",
+   "nome": "Loja do Leão Capemi",
+   "lido_em": "2026-12-01",
+   "bio": "Produtos Oficiais do Vitória\nDesde 2007\n📍| Shopping Capemi 📞| 71 3358-5411\n⏰| Seg a Sex 9 às 19 h / Sáb 9 às 17 h",
+   "seguidores": 17803,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.82787-15/769375345_18606799936008252_3248768663282911242_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=u8RaNeGv534Q7kNvwGwN0ji&_nc_oc=Adq5atGYarv8ispvy8kBqPromaQvOarMNCHdViyAM3gzjSU4iXYqCBL2zXdVB4WYCxI&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=OfqdD4dBpA8T0qDVt9_7Rw&oh=00_AQX1LaDXtY_kQt_DGWAliUYiudtvOqRXZt9hOJPftSCm4w&oe=6B14AB46",
+   "bio_vitoria": true
+  },
+  "galeradabolaoficial": {
+   "status": "ok",
+   "nome": "Galera da Bola",
+   "lido_em": "2026-12-01",
+   "bio": "Camisas autografadas, vídeo mensagens e experiências com o seu ídolo. O Galera da Bola realiza sonhos! 🟠🟣",
+   "seguidores": 29783,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.82787-15/731588613_18099784139521644_6347781055016503587_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=WTPVjuUFJlMQ7kNvwGhozXb&_nc_oc=AdquF4D_OCmnAidvGZ0r30zHx6bHwceeYVkoKIAGUSVfxUSR2AKWz4qQkyfXfeij4wk&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=HP-Pt4qs7Qzuh8SvrsHMgg&oh=00_AQUygilZl2Y_oIwKhUbItPdU0KVOuDJRiVxb9WHGJej7bg&oe=6B14D842",
+   "bio_vitoria": false
+  },
+  "camisadoze.brecho": {
+   "status": "ok",
+   "nome": "Camisa Doze Brechó",
+   "lido_em": "2026-12-01",
+   "bio": "Futebol é memória 🌐\nLançamentos mensais — estoque limitado\nPeças originais de época disponíveis no site",
+   "seguidores": 21946,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.82787-15/724242728_18093885734254381_2015548837479592795_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=ghD49f8Wgq0Q7kNvwEFvBvA&_nc_oc=AdrHiF8hQLccjRaEVSck5ZJZz98j3_BpZcTlB0yLJNrKQPysDGFZft3vmckA7u6wCP8&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=9ZFIClS26wTqmS3Y3TJUDw&oh=00_AQX3-D7Kurd2KdRLRRjjbEqSAKdJex7vQ-q4Ur7_3Gjb2g&oe=6B14C039",
+   "bio_vitoria": false
+  },
+  "sr_futebol": {
+   "status": "ok",
+   "nome": "Sr Futebol",
+   "lido_em": "2026-12-01",
+   "bio": "Loja de camisas originais de época \nDesde 2001 contando a história do futebol através das camisas\nCompre no site ⬇️",
+   "seguidores": 23582,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.75761-15/505477362_18078333538848863_4349664876630100649_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=H4GLPql_2RoQ7kNvwG3Y3Kv&_nc_oc=Adqh85OcqyyDShrPNSc_0Fhg7WT5E2FhAJZNcxXlYjtWEDZ_gFzfjV6ggdZHc-_UAfI&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=iizuX8gN4GnCdyh1ysXmRg&oh=00_AQXB4Yd1e25vaDwMdl4k9RReiLnCWYD5GHw5LiX3hvgoPw&oe=6B14DCCA",
+   "bio_vitoria": false
+  },
+  "encontrodebrecho.s": {
+   "status": "ok",
+   "nome": "ENCONTRO DE BRECHÓS",
+   "lido_em": "2026-12-01",
+   "bio": "♻️ Feira de brechós Salvador\n🗓️ 12 e 13/12 - 09h às 17h\n✨ + 30 expositores \n💥 brechós | CDs e vinis | DJs | flash tatoo\n🎟️ Entrada gratuita",
+   "seguidores": 24723,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.2885-15/278175248_157018106775722_2245060898515087698_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=hC7sbWTrT4wQ7kNvwEVV4JR&_nc_oc=Adrqnb1VE_f4fWBMVuKoVkRJ-rVVuNyYCERbIoT43YjruDnaKdQ3KyUajcvWatfvPVo&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQXgWxgdV2W3DjxHXdOdbmzWNpgouW1VccBA38jep72F4A&oe=6B14B8D3",
+   "bio_vitoria": false
+  },
+  "camisariarockgol": {
+   "status": "ok",
+   "nome": "Camisaria Rockgol",
+   "lido_em": "2026-12-01",
+   "bio": "⚽ Projeto do @arquivorockgol\n🎸 Resgate dos Uniformes Clássicos \n📲 Dúvidas e Informações 👇🏼",
+   "seguidores": 6700,
+   "foto": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.82787-15/923392090_17977020297175336_5591921217620897210_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=SRn_JDO_rg4Q7kNvwHTxAG2&_nc_oc=Adr9MA9jsRCr15GtkcU7Fcugw1xtaBGdSVQhcqhoemUqxbtzdydBP7BJUdIh86n75j0&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=w8D2prIcGWbDR6yWxC1auQ&oh=00_AQVVx5LMdceGq0QHQtTNg2ZofKwKIElJlHmURG6aoBtMeg&oe=6B14D026",
+   "bio_vitoria": false
+  },
+  "originaisdofut_": {
+   "status": "ok",
+   "nome": "Loja Originais do Fut",
+   "lido_em": "2026-12-01",
+   "bio": "Venda de Camisas  de Futebol ORIGINAIS\nWpp 011 91348-3909\nRua Desembargador do Vale, 1060 - São Paulo \nHorário: Seg a Sáb 10hs as 19hs",
+   "seguidores": 27696,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.2885-15/338440050_757867332618814_3901913186984234374_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=ZuNA4FNEB-QQ7kNvwGzn6x4&_nc_oc=AdqyxragZ7qLRB1HbC1eW85D_kHMr__4jiHqqHVAUd6rly34J2blU2WqGh9O06k6RLU&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&oh=00_AQVdgZtzpIQyJegakeEMg1JgT3prgb4JThXJCak6i2CdJg&oe=6B14D5C2",
+   "bio_vitoria": false
+  },
+  "mantosagradocamisas": {
+   "status": "ok",
+   "nome": "Manto Sagrado Camisas ⚽",
+   "lido_em": "2026-12-01",
+   "bio": "👕 Somente Camisas Originais\n🏆 Clássicas / Coleção\n📌 Av. Assis Brasil 3851, sl 201, Porto Alegre/RS - \n🕝 12h às 17h\n💻 COMPRE PELO SITE NO LINK ABAIXO:",
+   "seguidores": 16786,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.2885-15/148312282_760082627948097_884812255731171809_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=n5_nH2RHzawQ7kNvwHtjsPx&_nc_oc=Adr4H9M5cNN9mrDbpUfEnw5lOy6zV846mrfyl4yATaBf84BHjdzmuvnr-SZ4skVeE9k&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&oh=00_AQXwZ4W5w6f-ktnoEWzr8_qHBPofgvLW9j4gmv_0Wg8XkA&oe=6B14A7F9",
+   "bio_vitoria": false
+  },
+  "zedascamisas": {
+   "status": "ok",
+   "nome": "ZÉ DAS CAMISAS",
+   "lido_em": "2026-12-01",
+   "bio": "MAIOR ACERVO DE FUTEBOL DO RJ\n⚽️ 🥇 👕 🏆 TUDO DE JOGO\nDESDE 2004\nENVIAMOS PARA TODO MUNDO\nCOMPRA E VENDA DE CAMISAS",
+   "seguidores": 11302,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.82787-15/650969140_18140251555494030_5528999480770577748_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=N1dn4w02ByUQ7kNvwGgeShE&_nc_oc=AdqpSogWJjkzLQfHnwbgEz2PxSa9sIwDaR_6sUxKxxlPWHq0oAXvl-FvYeXJd1fFBmc&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=mwhEIWrsvlCJbnHdQrhL1w&oh=00_AQWrEaIR_dT1UIeStrHp4K8O_rDm_3lzSF-J7R5CcZyyLQ&oe=6B14C8EB",
+   "bio_vitoria": false
+  },
+  "futebolracacamisas": {
+   "status": "ok",
+   "nome": "Futebol Raça Camisas",
+   "lido_em": "2026-12-01",
+   "bio": "CAMISAS A VENDA ESTAO NOS DESTAQUES\nPerfil destinado a exposição da coleção. As camisas postadas no feed não estão a venda\nPerfil pessoal: @raphamique",
+   "seguidores": 2088,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.82787-15/521939554_17877687735368136_811120468297468487_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=TJ3auOks94oQ7kNvwFHJMP5&_nc_oc=AdoDgpkkAxul1Z71VcSdf8sW42V7KG05_H696W8vB59PUtX15mZujPzoH8-roq0CcNI&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=5lEnBfHgpcHPl9gsJJu_3g&oh=00_AQXzQAfA7jlbuIysWeUNRgzN5euMV2KnjZI8pcfn7mepBw&oe=6B14CF1F",
+   "bio_vitoria": false
+  },
+  "mantosdovitao": {
+   "status": "ok",
+   "nome": "Victor Viel",
+   "lido_em": "2026-12-01",
+   "bio": "👕 Colecionador\n🌎 Apaixonado por mantos e suas histórias!\n❌ Coleção pessoal! As camisas não estão à venda! \n🧑🏻‍💻 @victorviel_",
+   "seguidores": 843,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.75761-15/497568245_17955024347942775_4367230572803516845_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=kLb-nnoJtpIQ7kNvwF555VI&_nc_oc=Adp6kebroFoale5AWkE1H81UI31aSrvYwMjzxHRQ4JamhkyKrno4Y3udcCUTEHPAY18&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=iGnp4Rb2GIBStD3HfenejQ&oh=00_AQWOOXmvYPvxNeHjIMG0GCakdCuZoND0JnLnBGKpzuwziQ&oe=6B14A9C4",
+   "bio_vitoria": false
+  },
+  "camisetas_clasicas10": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "thor_fut": {
+   "status": "ok",
+   "nome": "ThorFut camisas de times",
+   "lido_em": "2026-12-01",
+   "bio": "Compra e venda de camisas originais.\nEnviamos para todo p país\n➡️ Fundador: @dthorlay\n➡️Dep. Vendas: @alethorlay",
+   "seguidores": 2819,
+   "foto": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.2885-15/110480435_298686641475499_5585623103520671168_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=3rKKywoAXNQQ7kNvwEM1QG6&_nc_oc=AdoMR5uohxLSrr-zrfy7KYMgNKBVNkff1QrRnV4tYL8eU7PZujVFjcEDDbDcdwckALs&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQU2mPMoy_yKOz6SvUMT6IvHnfeZhCqqd8GqdIu7Z_t9Gw&oe=6B14D630",
+   "bio_vitoria": false
+  },
+  "brechooldrags": {
+   "status": "ok",
+   "nome": "OLD RAGS | Second hand",
+   "lido_em": "2026-12-01",
+   "bio": "🧸Streetwear & Vintage 🍃\nPagamentos via Pix,PicPay(cartão),Link pag.\nVendas via direct\n📍 Rio Grande do Sul.\n❌️ SEM DEVOLUÇÃO\n📦Envio para todo o Brasil",
+   "seguidores": 845,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.2885-15/341779739_2572689279540199_3916980576070898595_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=L6a5Me0Qk9cQ7kNvwFoxeUc&_nc_oc=AdoYt8LxeId3zprYIDROPhd9gDzcPqqXzc6y1CNidiD35HFG5Pxwt7WkUAHS_0sGmXk&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQWuFjOoGfMmBtBwbeCUzsozgsJ81pkjjmlQW_BvjTp1tQ&oe=6B14CB7B",
+   "bio_vitoria": false
+  },
+  "futebol_tche": {
+   "status": "ok",
+   "nome": "Futebol tche camisas de futebol",
+   "lido_em": "2026-12-01",
+   "bio": "💸 Compro e vendo.\n👕 Só camisas originais.\n🚀 Desde 2019 vendendo mantos.\n🏦 PIX, Cartão 4x s juros.\n#camisasfutebol #futebol",
+   "seguidores": 8423,
+   "foto": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.2885-15/460620429_1165165707904809_5071726639175378866_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=8ra9za4f58oQ7kNvwHJoBV1&_nc_oc=AdqW7oQ5T-wI8BuO94e_DSZco-2tnjfZKmCSJo4cwLQQzMRMmxvFW8FE4DlqAQS2uSM&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQXx4nbV5tI7jTRCNeuPndX7aC-FO5GAjodcVKYpryCJfg&oe=6B14D629",
+   "bio_vitoria": false
+  },
+  "mantodecadadia": {
+   "status": "ok",
+   "nome": "O Manto Nosso de Cada Dia",
+   "lido_em": "2026-12-01",
+   "bio": "O Manto Nosso de cada dia nos dai hoje.\nCamisas de coleção. Não estão à venda ❌.\nFoco principal: Reino Unido + Irlanda\nDono: @luisfernandobds",
+   "seguidores": 1857,
+   "foto": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.2885-15/448087018_862544182585932_6365065855075516708_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=hNh4fFKZRg4Q7kNvwHaPRFP&_nc_oc=AdqgyU2I_gQw7duQ57c2vi6RXrPt22LvwGXW6rcDzJzyKxHl43SzabegY-opQ2Us4SY&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQWHJrPE31hUbBk0UT3mYjn51SjZYRUj9mKUfZeMqpz-kg&oe=6B14BF22",
+   "bio_vitoria": false
+  },
+  "camisaquatro": {
+   "status": "ok",
+   "nome": "Camisa 4",
+   "lido_em": "2026-12-01",
+   "bio": "👕 +5.000 Camisas vendidas\n📍 Itens novos e usados ORIGINAIS\n🌎 Worldwide shipping",
+   "seguidores": 16984,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.82787-15/903005691_18114331439190195_5766007986922151137_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=07VEn79cgOgQ7kNvwEpkWfF&_nc_oc=AdrN1anlbZdYKId_JZEvu8pLDp3cgZVWyjd2I_L0nm_yuzsRGKaaJkGMe7dd9rGhfTk&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=3c8x-750nZXRlfOZkmNAmQ&oh=00_AQWkdrEtfVa4_4yA09HYYQk1QMFjr9DrWoT_QCgNRPVSUQ&oe=6B14B1F4",
+   "bio_vitoria": false
+  },
+  "camisasdefutebolclassicas1999": {
+   "status": "ok",
+   "nome": "Camisas de Futebol Clássicas",
+   "lido_em": "2026-12-01",
+   "bio": "Desde 1999 . Feita por colecionadores para colecionadores.\nLoja Física e On-line / Via DM, ML e Enjoei",
+   "seguidores": 24107,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.2885-15/110338418_3066618533392289_788669556202809445_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=NtS5PbeeOokQ7kNvwGipDQH&_nc_oc=AdrrdtAJtr2llHE084n3-4M2XTPmDSGdVOtOxOcfVeF1HZFmD3uVOMEAEzjbxXQFFUY&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQVSrITGdRy_bcqZ81ICMKPrQ19i-BY1euPqBpwifV-Dtw&oe=6B14D62C",
+   "bio_vitoria": false
+  },
+  "camisas_vieira": {
+   "status": "ok",
+   "nome": "Camisas Vieira FootballShirts",
+   "lido_em": "2026-12-01",
+   "bio": "🏠 Curitiba - PR \n🇧🇷 Pagamento por PIX ou Cartão (via MercadoPago) com acréscimo. \n🇬🇧 Payment by PayPal. Worldwide shipping. \n @vascodagama.collection",
+   "seguidores": 8704,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.82787-15/846121057_18099934772633536_205407281635428144_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OOzPz8uqBYEQ7kNvwERSJ38&_nc_oc=AdpgeXf20ejcrNwZ-Bys1zrSS4f9AfO-_GfNh_UfpcEbmnImqE3eYl_S3Es84L6hQns&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&_nc_gid=sMXAcR6gdmlnKyvMOzNwfg&oh=00_AQUOkXVI4beHttPvhvosCpvzrSej2xjoG--XGlfPK_JqTA&oe=6B14D904",
+   "bio_vitoria": false
+  },
+  "sportsretro1986": {
+   "status": "ok",
+   "nome": "Sports Retrô",
+   "lido_em": "2026-12-01",
+   "bio": "♦️Confecção de camisas retrô de times de futebol\n♦️Entregamos em todo Brasil\n♦️Faça seu pedido aqui 👇👇\n♦️Nosso outro perfil @sportsretroreserva",
+   "seguidores": 2850,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.2885-15/360245669_595134596065095_2103938464982383425_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=-WOTfA5l6BoQ7kNvwGp_zJa&_nc_oc=Adq32OIekh11H1pfsf3v87_K-VRqXVMfLzGeu5k0OCU9xCsOuLPhAYOrwaZwcjJi9Ws&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&oh=00_AQVxubOWw9drVwsqIYw7Lp0V7ZH6ve4SuavM_UDKGcElTw&oe=6B14B0D5",
+   "bio_vitoria": false
+  },
+  "retroriotstudio": {
+   "status": "ok",
+   "nome": "RetroRiot",
+   "lido_em": "2026-12-01",
+   "bio": "🕶️Vintage meets modern street style\n👕Clothing that tells your story.🖤\n🌐 Worldwide Shipping.",
+   "seguidores": 20105,
+   "foto": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.82787-15/658912943_17908476048384554_4924224128916390328_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=g2vTyydPNcsQ7kNvwHlnUCX&_nc_oc=Adq4tiSr7Ikrw1o0D_SZKsiyoWVQ8OnOwpq8Z9r0VTjL8dNztTdV9-FpsSvERvB8wYo&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=G7EOmR5ABzigJMb-bLwAwg&oh=00_AQVwT-fSeyDwr7FbMwp9fof8OPK_nUt3Y32HBCLx03-GDQ&oe=6B14B350",
+   "bio_vitoria": false
+  },
+  "asminhascamisas": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "ritmodascamisas": {
+   "status": "ok",
+   "nome": "Matheus Souza | Ritmo das Camisas",
+   "lido_em": "2026-12-01",
+   "bio": "🎬🥁 Matheus, criador de conteúdo e baterista\n📧 ritmodascamisas@gmail.com\n⚽️ Coleciono camisas de futebol e conto histórias",
+   "seguidores": 111340,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.82787-15/657893751_17947782708137213_5201171075817681508_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=JK9yxIaSo9wQ7kNvwFBKglp&_nc_oc=AdosZvBlYPlsNeJ15C1KjEp6GBonUAabSnPD2QMnIb0HnbsZZxwUslFdJwhokMm-mEw&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=hT0Q30wUpc_gSx-QvZ1FPg&oh=00_AQUINnAP1hDVyhToDNIc62R4O4E0JS9CgA1Ed1RDSL__SA&oe=6B14DAD3",
+   "bio_vitoria": false
+  },
+  "educamisasoficial": {
+   "status": "ok",
+   "nome": "Edu Camisas Oficial",
+   "lido_em": "2026-12-01",
+   "bio": "👕 Camisas e artigos esportivos\n✳️ Desde 2009\n🌎 Enviamos para todo mundo\n🏅Compra, venda e troca\n⬇️ Links dos grupos",
+   "seguidores": 11091,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.82787-15/523569697_18509667829021279_4318843616536107874_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=F4Y3LZ_NCIUQ7kNvwHdnjQj&_nc_oc=AdrEoXCVBaU2iVEYN0CEL4OGqd2LzYLM7vqDpuB7k-yiumotsQLS8E0w39sfLFXFVms&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=zwEEvJi1LlMtTSqb6Km3Hg&oh=00_AQVlODfE5WmP_e5QXHJmCKHmzSbtqRiflPBYiz2IEuz_vA&oe=6B14B808",
+   "bio_vitoria": false
+  },
+  "mantosdeprimeira": {
+   "status": "ok",
+   "nome": "Mantos de Primeira",
+   "lido_em": "2026-12-01",
+   "bio": "*Somente produtos originais \n*As camisas disponíveis estão nos Storys\n*Não aceitamos trocas❌️\n*Dúvidas, chame no Direct👍\n*Adm:@rodrigo.soaresalves.bfr",
+   "seguidores": 4616,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.2885-15/355639404_1013042530075095_5560525057025667902_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=QyWprZLAUaUQ7kNvwGS4XAb&_nc_oc=AdpwpBk-74ibN4ITMUloox70FVWVRLQukS0XbOEBoZtCheZDpWGJWKtkUGh0kBduVlY&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQVJ7fEkO218_iNKtV7QPGOFUy7w_DZG2BmGJ8sdkQF1Xw&oe=6B14BD17",
+   "bio_vitoria": false
+  },
+  "vbrcamisas": {
+   "status": "ok",
+   "nome": "VBR Camisas",
+   "lido_em": "2026-12-01",
+   "bio": ". As melhores camisas e itens originais do futebol para venda\n. Barra Mansa/Volta Redonda - RJ\n. Enviamos para todo o Brasil",
+   "seguidores": 1778,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.2885-15/391388295_344585401290665_3028340213764792326_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=bK_1KK46DF0Q7kNvwH0HVGp&_nc_oc=Adr_O8SFdlZYJY3luo59pjD_u9p4goGI6NhhZdB_JROHySFGWpcNrCChxu-_JRNT4Lo&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQU-2mu7csUqDVWLmNb8t-NV7N6VePLNj_BFzhAB49kQGw&oe=6B14B628",
+   "bio_vitoria": false
+  },
+  "colecao_do_parana_clube": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "albiolshirtcollection": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "mantosdahistoria": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "sebodascamisas": {
+   "status": "ok",
+   "nome": "🇧🇷 SEBO DAS CAMISAS 🇧🇷 RARIDADES ORIGINAIS DO FUTEBOL",
+   "lido_em": "2026-12-01",
+   "bio": "APENAS ÍTENS ORIGINAIS DE ÉPOCA.\nCAMISAS HISTÓRICAS DO FUTEBOL.\nCOMPRA/VENDA/TROCA.\nCONTATO E DÚVIDAS NO DIRECT OU ZAP  11985356971",
+   "seguidores": 29117,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.2885-15/129772786_211858927077607_4841186076257985799_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=N2ydgB1wFGUQ7kNvwFafCdX&_nc_oc=AdqXDCUXb9l6VX54LmC7FHYvMBHlku9HuSq9Mrwmzl8PWyrvOdIRLhEAHkDwiIjujjU&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQU8QmDh3WhRPozAHSuF1Qa7mgTHa91heKdk0rUvXhLXcQ&oe=6B14AAAF",
+   "bio_vitoria": false
+  },
+  "memoriasdoesporteoficial": {
+   "status": "ok",
+   "nome": "Memórias do Esporte",
+   "lido_em": "2026-12-01",
+   "bio": "Pra quem carrega o futebol na memória e no corpo.\n🎽 Veste quem viveu!\n🎙️ Memórias, camisas e histórias que marcaram gerações\n🛒 Loja oficial ↓",
+   "seguidores": 88869,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.75761-15/503081932_18383901343137872_772741263396100305_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=yGJnPtny7NsQ7kNvwHTncwR&_nc_oc=AdrPrjDKMdBhIrqeo8QyoR511ZpuagcRbx-XZuFqmlrDiM0mUu9fINXMQXF49HSs7O0&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=wLdOsmLiv9IDjud9ONJTPQ&oh=00_AQV5TNOxJj1GRGJb0iFxfdDa0Q1DOp8ZaIoswDUSfnltaQ&oe=6B14B5AF",
+   "bio_vitoria": false
+  },
+  "esportistasfc": {
+   "status": "ok",
+   "nome": "Esportistas Fut Club Loja de Camisas de Times de Futebol",
+   "lido_em": "2026-12-01",
+   "bio": "⚽VEJA as DISPONÍVEIS nos DESTAQUES\n📌Av. Dr. Eduardo Cotching 2160\nVila Formosa, São Paulo SP\n⏰Seg/Sexta:9•19h/Sábado:9•17h\n🫱🏾‍🫲🏽Só Originais",
+   "seguidores": 107409,
+   "foto": "https://scontent-dfw6-1.xx.fbcdn.net/v/t51.2885-15/481383809_2021752831637146_6042093046640774710_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=SrjDs27z_xoQ7kNvwHVfQVB&_nc_oc=AdpcfeyRGYKCVZFkqFfe3n-neHKMelyY99_eU9VwNebATrF6JOZ-3VCGUex6QDOEWh8&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQVpIb0to_nVKmQsaKyYG9yeGHFh4QBKBH4CGhEssmtNrg&oe=6B14DC6E",
+   "bio_vitoria": false
+  },
+  "colecaoricarduruas": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "cybervolt_brecho": {
+   "status": "ok",
+   "nome": "Cybervolt",
+   "lido_em": "2026-12-01",
+   "bio": "Brechó Masculino.\n- Lixo é um erro de design.\n- Jones Manoel 2030 !!!\n- Fora Sionistas do C*!\n#protejamnossospovosindigenas",
+   "seguidores": 4142,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.82787-15/869586337_18096871646654350_6856370719752440070_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=YVPkTWln49oQ7kNvwHViGHu&_nc_oc=AdqYkO0H1_tbwpVlNqQnQp7tTE6fKz6Skyiu-SqilfvRKb_KTVWZJBLvCTQh-h7oE6o&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=8uBjP7OxbvBSWT46Hm1rAA&oh=00_AQU6D-3uDNcJ9EVwQ4945YQvKjYdCQVuPrH1qnL1DZNd9g&oe=6B14C06C",
+   "bio_vitoria": false
+  },
+  "torasfootballstore": {
+   "status": "ok",
+   "nome": "TORA'S FOOTBALL STORE",
+   "lido_em": "2026-12-01",
+   "bio": ".\n👕👔 l Camisas de Futebol Originais\n👕🔄 l Compra, Venda e Troca\n📦🌎 l Enviamos para todo o mundo\n👨🏻‍💻⚽️ l Curadoria @herlandson.toras",
+   "seguidores": 13806,
+   "foto": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.82787-15/902825794_18354585994249328_9054467630206476899_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=HtEDiQEepXIQ7kNvwH4OatP&_nc_oc=Adq_b4SSkR-P5eTs6ifu7ySLceEtIvu6pXet-4HsqFnL-JUpGJk9vySF4QtmFU8jUuQ&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=qBmS1VQCP1cQvVwJS7llEA&oh=00_AQX4i6ZfbABaecp99dTk0h-pxcYcALioxa83BwEVzEZCCA&oe=6B14AEE4",
+   "bio_vitoria": false
+  },
+  "brechodimil": {
+   "status": "ok",
+   "nome": "Brechó Dimil 💎⛏",
+   "lido_em": "2026-12-01",
+   "bio": "👤: @mendesculpa\n📍: Dom Jose de Barros 337 Sala 101 Republica-SP\nTIRE TODAS SUAS AS DUVIDAS ANTES\nNÃO FAZEMOS TROCAS OU DEVOLUÇÕES",
+   "seguidores": 13379,
+   "foto": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.2885-15/359204360_662623179051355_6965831928219468346_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=WyyvZjmrhEQQ7kNvwHj6zrQ&_nc_oc=Adq5iOQm-nPoc_upUA6BNaVb2b54QEiBrGB3qvsBgTV6T6CrJceMnF5ypChsptdzvHI&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQXd35mornyNdGjFeFoclXd_SgpEsBYnb9tyFqfNoL6zyw&oe=6B14B179",
+   "bio_vitoria": false
+  },
+  "concept_brecho": {
+   "status": "ok",
+   "nome": "Brechó Concept",
+   "lido_em": "2026-12-01",
+   "bio": "Vista-se de autenticidade | SSA \nTropical | Vintage | Streetwear \nPARTICIPE DO NOSSO GRUPO VIP ⬇️",
+   "seguidores": 2797,
+   "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.2885-15/364986935_1014637619555015_8771471285912179749_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=HFSMdmLgRtIQ7kNvwGdHBZ2&_nc_oc=Adr8kqzp7V2KdKCQNfCGT5EFUAN05zdXOVmkTjlYC3bGDf_ndBVvgtCLO0nRsUJLLS0&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQWomOTDAPVEsa7BqQIvfwXiVmI2mprm6U7fVhcx4T7PeA&oe=6B14C883",
+   "bio_vitoria": false
+  },
+  "usebrechostreetwear": {
+   "status": "ok",
+   "nome": "LOJA ONLINE ⚠️",
+   "lido_em": "2026-12-01",
+   "bio": "📦 Envios Correios/Jadlog/Jet (toda quarta)\n❌️TROCAS❌️REEMBOLSO❌️\n+ de 1.000 envios\nceo: @luccamsreis",
+   "seguidores": 10302,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.82787-15/657600770_18041196572767615_3543124726851650489_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=3UNoz7J7dd4Q7kNvwEBkpO7&_nc_oc=AdpiEhGCNMg5kuaBLUTaqd584xBQPRswkID8uPgXTlk8IFvjwBFeXH7MYdAu0s3NV9k&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&_nc_gid=8O7JIhCZ4Lx31jHeGedQcg&oh=00_AQUBiu4RYV7bOkebVBVH6sEdvz_YSFx327f_wuZtC9rKyQ&oe=6B14BE09",
+   "bio_vitoria": false
+  },
+  "piorino_camisas": {
+   "status": "ok",
+   "nome": "Piorino Camisas",
+   "lido_em": "2026-12-01",
+   "bio": "Vendas de Camisas de time\n+ 1k Vendas aqui no instagram\nProdutos Originais \n❌️Sem Devoluções ou Trocas❌️\nContato Direct🚀\n@rafaelpiorino",
+   "seguidores": 8826,
+   "foto": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.2885-15/300593305_640653333856131_784905095616389127_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=xrwNpF-h5RUQ7kNvwE1PgaB&_nc_oc=AdqExynRnRoQI8B4KM3uzFkzzjwyhr_7TtrkprGC9yTS06ph9LtIh2Aw97FDAiX-WXg&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQVMyqqn_pmNRE4lEQBwlRTMII_HjONwErc0BJopNIWxZw&oe=6B14C1CF",
+   "bio_vitoria": false
+  },
+  "vintage085": {
+   "status": "ok",
+   "nome": "VINTAGE 085",
+   "lido_em": "2026-12-01",
+   "bio": "Camisas originais de futebol. \n✨ De segunda a sexta 11 as 18hrs.\nSábado das 11 às 14hrs.\nRua Venezuela 271, Montese, Fortaleza-Ce. 📍",
+   "seguidores": 5539,
+   "foto": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.82787-15/882989143_17998179201049941_1756496155648983137_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=9D84Pjxo3wkQ7kNvwH53ED2&_nc_oc=AdoF8OkOLO9KipkQm-VBLguU_U6Y6TGv-YT722m-F1tYkQlCO7xjnhunJ_cCJPDiLss&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=gRUMXLfCsR2sVn6asGOz6Q&oh=00_AQV5NEwywkELUnGyOXNl2LGQ90aroh0WqjlzTcms_6upow&oe=6B14DBF7",
+   "bio_vitoria": false
+  },
+  "brecho.domagro": {
+   "status": "ok",
+   "nome": "Brechó do Magro",
+   "lido_em": "2026-12-01",
+   "bio": "São Vicente- SP 🌴\nRetiradas em mãos Baixada Santista\nEnvios para todo território brasileiro",
+   "seguidores": 6233,
+   "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.2885-15/461412149_1861106794377478_8608663626393337943_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=kiKNadYOmbgQ7kNvwHxjZ24&_nc_oc=AdqTn5QGq-0q4PFVOnCCfzRL3Cf-Mnd4PhopxM-Z4zvsJXOwi0l585BkASOq4ys-FCY&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&oh=00_AQXY2Ri1qEq0L6gPLmC3EjwHeADhIS76Y1dUVf3mXxkt-w&oe=6B14AFEE",
+   "bio_vitoria": false
+  },
+  "artigosesportivosemgeral": {
+   "status": "ok",
+   "nome": "Santos Roberto",
+   "lido_em": "2026-12-01",
+   "bio": "🚚 Frete grátis + mil\n💳 Mercado pago e infinity pay com taxas\n🏦 Pix ou transferência\n✈️Envios às terças e quintas\n🕛Não efetuamos trocas",
+   "seguidores": 3347,
+   "foto": "https://scontent-dfw6-2.xx.fbcdn.net/v/t51.2885-15/277082585_1292444261242637_2751893607314868334_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=8VBgvpvYEM0Q7kNvwEO9zaw&_nc_oc=AdrSxJ-4BkeVQLBKFjkO4PwNZX3zuC85PBMNgGshwVMQf9g2pMNhL_tsUaZEL-Oy_2M&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQXyG9bqL6laRvRFxFXmPgPUqM6EtCfF3S8NNstdc1AtvQ&oe=6B14C4AB",
+   "bio_vitoria": false
   }
  },
  "posts": [
@@ -597,6 +1426,6 @@
    "vendida": true
   }
  ],
- "cursor": 120,
- "atualizado": "2026-12-01 14:41"
+ "cursor": 227,
+ "atualizado": "2026-12-01 15:53"
 }
