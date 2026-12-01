@@ -1,0 +1,50 @@
+@font-face{font-family:Anton;src:url(/fontes/Anton.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Oswald;src:url(/fontes/Oswald.woff2) format("woff2");font-weight:200 700;font-display:swap}
+@font-face{font-family:Inter;src:url(/fontes/Inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--red:#e4002b;--blk:#0b0b0b;--ink:#1a1a1a;--mut:#6b6b6b;--line:#e3e3e3;--soft:#f4f4f4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--red)}
+.g{padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.w{max-width:760px;margin:0 auto}
+.w.lg{max-width:1080px}
+header{background:var(--blk);color:#fff;border-bottom:3px solid var(--red);padding-block:14px;position:sticky;top:0;z-index:5}
+header .w,header .w.lg{max-width:1080px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.mn{display:flex;gap:4px}
+.mn a{color:#fff;text-decoration:none;font:600 14px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:11px 12px;min-height:44px;display:inline-flex;align-items:center;border-bottom:2px solid transparent}
+.mn a:hover,.mn a[aria-current]{border-bottom-color:var(--red)}
+.ass{display:inline-flex;flex-direction:column;align-items:stretch;line-height:1;text-decoration:none}
+.ass b{font:400 22px/1 Anton,sans-serif;font-style:italic;color:#fff;letter-spacing:.025em;text-align:center}
+.ass i{display:block;margin-top:4px;background:#ff1f3d;color:#fff;font:700 15px/1 Oswald,sans-serif;font-style:italic;text-align:center;letter-spacing:.45em;padding:3px 0 3px .45em}
+.ass small{margin-top:5px;font:500 10px/1 Inter,sans-serif;color:#ececec;letter-spacing:.05em;text-align:center}
+main{padding-block:28px 64px}
+.mig{font-size:14px;color:var(--mut);margin:0 0 14px}
+.mig a{color:var(--mut)}
+h1{font:700 clamp(30px,5vw,46px)/1.08 Oswald,sans-serif;text-transform:uppercase;margin:0 0 10px}
+.sb{color:var(--mut);margin:0 0 26px}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:26px 22px}
+.cd{display:flex;flex-direction:column;color:inherit;text-decoration:none;background:#fff}
+.cd .im{position:relative;aspect-ratio:4/3;background:linear-gradient(135deg,#1a1a1a,#3b0010);overflow:hidden}
+.cd .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.cd:hover .im img{transform:scale(1.04)}
+.ph{position:absolute;inset:0;display:grid;place-items:center;font:700 60px Oswald,sans-serif;color:rgba(255,255,255,.16)}
+.tx{padding:12px 2px 0}
+.tx time{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.tx h2{margin:4px 0 6px;font:600 21px/1.2 Oswald,sans-serif;text-transform:uppercase;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tx p{margin:0 0 8px;color:#444;font-size:15px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mais{font:600 13px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--red)}
+.cd:hover h2{color:var(--red)}
+.art h1{margin-bottom:6px}
+.art>time{display:block;color:var(--mut);font-size:14px;margin-bottom:18px}
+.hero{display:block;width:100%;max-height:640px;object-fit:cover;background:var(--soft);margin:0 0 22px}
+.corpo p{margin:0 0 1.1em;color:#2a2a2a}
+.bts{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 14px}
+.bt{font:600 15px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:14px 22px;min-height:48px;border:2px solid var(--ink);background:#fff;color:var(--ink);text-decoration:none;cursor:pointer;display:inline-flex;align-items:center}
+.bt.p{background:var(--red);border-color:var(--red);color:#fff}
+.bt:hover{filter:brightness(.92)}
+.vt{margin:6px 0 0}
+.rel{margin-top:56px;padding-top:30px;border-top:1px solid var(--line)}
+.rel>h2{font:600 24px Oswald,sans-serif;text-transform:uppercase;margin:0 0 20px}
+footer{border-top:1px solid var(--line);padding-block:22px 40px;color:var(--mut);font-size:14px}
+footer .w{max-width:1080px}
+@media(max-width:560px){.mn a{padding:11px 8px;font-size:13px}.bt{flex:1 1 100%;justify-content:center}}

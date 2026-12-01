@@ -134,6 +134,14 @@ nav.fix{position:sticky;top:0;z-index:30}
 .cb{padding:12px 2px 0}
 .cb h3{margin:0;font:600 17px/1.25 Oswald,sans-serif;text-transform:uppercase}
 .cb p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.nt{display:grid;gap:22px;grid-template-columns:1fr}
+@media(min-width:820px){.nt{grid-template-columns:1.6fr 1fr;grid-auto-flow:dense}.nt .gd{grid-row:span 2}.nt .gd .im{aspect-ratio:16/10}}
+.nt .cb small{display:block;color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.nt .cb p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.nt .gd .cb h3{font-size:24px}
+.vtd{text-align:center;margin:28px 0 0}
+.btv{display:inline-flex;align-items:center;min-height:48px;padding:14px 28px;background:var(--red);color:#fff;font:600 15px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;text-decoration:none}
+.btv:hover{filter:brightness(.92)}
 .sub{margin:28px 0 12px;font:600 18px Oswald,sans-serif;text-transform:uppercase}
 .ilj{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-bottom:16px}
 .ilj a{display:block;padding:12px 14px;border:1px solid #e5e5e5;background:#fff;color:inherit;text-decoration:none}
@@ -271,14 +279,16 @@ footer a{color:#fff}
   <div class="mais" id="mais" hidden><button type="button" id="maisbt">Ver mais camisas</button><small id="maistx"></small></div>
 </div></section>
 
-<section class="sec g" id="colecao" hidden><div class="w">
-  <div class="ttl"><h2>Minha coleção</h2><div class="ln"><span></span></div><p>As camisas do acervo do Colecionador 1899.</p></div>
-  <div class="grid" id="cgrid"></div>
+<section class="sec g" id="noticias" hidden><div class="w">
+  <div class="ttl"><h2>Notícias</h2><div class="ln"><span></span></div><p>O que o Colecionador 1899 conta sobre o Leão, a história e as camisas.</p></div>
+  <div class="nt" id="ngrid"></div>
+  <p class="vtd"><a class="btv" href="/noticias/">Ver todas as notícias</a></p>
 </div></section>
 
-<section class="sec g" id="noticias" hidden><div class="w">
-  <div class="ttl"><h2>Notícias</h2><div class="ln"><span></span></div><p>O que o Colecionador 1899 anda contando no Instagram.</p></div>
-  <div class="grid" id="ngrid"></div>
+<section class="sec g" id="colecao" hidden><div class="w">
+  <div class="ttl"><h2>Minha coleção</h2><div class="ln"><span></span></div><p>As camisas do acervo do Colecionador 1899.</p></div>
+  <div class="nt" id="cgrid"></div>
+  <p class="vtd"><a class="btv" href="/colecao/">Ver toda a coleção</a></p>
 </div></section>
 
 <section class="sec g" id="insta" hidden><div class="w">
@@ -422,18 +432,14 @@ fetch("instagram.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   $("insta").hidden=false;
   const m=document.querySelector(".menu");if(m&&!m.querySelector('[href="#insta"]'))m.insertAdjacentHTML("beforeend",'<a href="#insta">Instagram</a>');
 }).catch(()=>{});
-fetch("noticias.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
-  if(!d||!d.noticias||!d.noticias.length)return;
-  $("ngrid").innerHTML=d.noticias.slice(0,12).map(x=>`<a class="card" href="${esc(x.link)}" target="_blank" rel="noopener"><div class="im"><div class="ph"><span>1899</span></div>${x.foto?`<img src="${esc(x.foto)}" alt="${esc(x.titulo)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}</div><div class="cb"><h3>${esc(x.titulo)}</h3><p>${esc(x.resumo)}</p></div></a>`).join("");
-  $("noticias").hidden=false;
-  const m=document.querySelector(".menu");if(m&&!m.querySelector('[href="#noticias"]'))m.insertAdjacentHTML("beforeend",'<a href="#noticias">Notícias</a>');
+const teaser=(arq,chave,gridId,secId,href,rotulo)=>fetch(arq,{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
+  const L=d&&d[chave];if(!L||!L.length)return;
+  $(gridId).innerHTML=L.slice(0,3).map((n,i)=>`<a class="card${i?"":" gd"}" href="${esc(n.url)}"><div class="im"><div class="ph"><span>1899</span></div>${n.foto?`<img src="/${esc(n.foto)}" alt="${esc(n.titulo)}" loading="lazy">`:""}</div><div class="cb"><small>${esc(new Date(n.data+"T12:00:00").toLocaleDateString("pt-BR",{day:"numeric",month:"long",year:"numeric"}))}</small><h3>${esc(n.titulo)}</h3>${n.resumo?`<p>${esc(n.resumo)}</p>`:""}</div></a>`).join("");
+  $(secId).hidden=false;
+  const m=document.querySelector(".menu");if(m&&!m.querySelector('[href="'+href+'"]'))m.insertAdjacentHTML("beforeend",'<a href="'+href+'">'+rotulo+'</a>');
 }).catch(()=>{});
-fetch("colecao.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
-  if(!d||!d.posts||!d.posts.length)return;
-  $("cgrid").innerHTML=d.posts.slice(0,12).map(x=>`<a class="card" href="${esc(x.link)}" target="_blank" rel="noopener"><div class="im"><div class="ph"><span>1899</span></div><img src="${esc(x.foto)}" alt="${esc(x.titulo)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div><div class="cb"><h3>${esc(x.titulo)}</h3><p>Ver no Instagram</p></div></a>`).join("");
-  $("colecao").hidden=false;
-  const m=document.querySelector(".menu");if(m&&!m.querySelector('[href="#colecao"]'))m.insertAdjacentHTML("beforeend",'<a href="#colecao">Coleção</a>');
-}).catch(()=>{});
+teaser("noticias.json","noticias","ngrid","noticias","/noticias/","Notícias");
+teaser("colecao.json","posts","cgrid","colecao","/colecao/","Coleção");
 }
 </script>
 </body>
