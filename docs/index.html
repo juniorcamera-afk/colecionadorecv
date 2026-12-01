@@ -99,11 +99,12 @@ img{max-width:100%;display:block}
 @media(max-width:860px){.menu{display:none}.acoes{margin-left:auto}}
 nav.fix{position:sticky;top:0;z-index:30}
 
-.num{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
-.num div{padding:22px 10px;text-align:center;border-right:1px solid var(--line)}
-.num div:last-child{border-right:0}
-.num b{display:block;font:700 clamp(26px,3vw,38px)/1 Oswald,sans-serif;color:var(--blk)}
-.num span{font-size:13px;color:var(--mut)}
+.num{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:clamp(28px,3.4vw,46px) max(4vw,16px);background:repeating-linear-gradient(115deg,rgba(0,0,0,.09) 0 18px,transparent 18px 36px),var(--red);color:#fff}
+.num div{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;padding:4px 12px;text-align:center}
+.num div+div::before{content:"";position:absolute;left:0;top:8%;bottom:8%;width:2px;background:rgba(255,255,255,.35);transform:skewX(-14deg)}
+.num b{display:block;font:400 clamp(48px,6.4vw,96px)/.9 Anton,sans-serif;letter-spacing:.01em;color:#fff;font-variant-numeric:tabular-nums}
+.num b small{font-size:.42em;margin-right:.12em;vertical-align:.95em;letter-spacing:.02em}
+.num span{font:600 clamp(12px,1.05vw,15px)/1.2 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.2em;color:rgba(255,255,255,.92)}
 
 .sec{padding-block:clamp(44px,6vw,80px) 0}
 .ttl{text-align:center;margin-bottom:22px}
@@ -188,7 +189,7 @@ footer a{color:#fff}
  .strip{height:60px;gap:12px}
  .logo{padding-right:12px;height:38px}.ass b{font-size:16px}.ass i{font-size:11px;letter-spacing:.9em;padding:2px 0 2px .9em}.ass small{display:none}
  .cta{height:38px;padding:0 14px;font-size:13px}.ig{width:36px;height:36px}
- .num{grid-template-columns:repeat(2,minmax(0,1fr))}.num div:nth-child(2){border-right:0}.num div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .num{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}.num div:nth-child(3)::before{display:none}
  .feat{grid-template-columns:minmax(0,1fr)}.feat .card:nth-child(3){display:flex}
  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 10px}
  .cb h3{font-size:15px}.pr{font-size:17px}.pr s{display:none}
@@ -335,7 +336,7 @@ const montar=d=>{
   const precos=disp.map(a=>a.preco).filter(Boolean),anos=disp.map(a=>a.ano).filter(Boolean);
   $("vivo").textContent=disp.length;
   $("num").innerHTML=[[disp.length,"anúncios ativos"],[d.fontes.length,"lojas acompanhadas"],[anos.length?Math.min(...anos):"—","a mais antiga"],[precos.length?brl(Math.min(...precos)).replace(",00",""):"—","a partir de"]]
-    .map(([b,s])=>`<div><b>${esc(b)}</b><span>${s}</span></div>`).join("");
+    .map(([b,s])=>`<div><b>${String(b).startsWith("R$")?"<small>R$</small>"+esc(String(b).replace(/^R\$\s?/,"")):esc(b)}</b><span>${s}</span></div>`).join("");
   const feat=[...disp].sort((a,b)=>(!!b.foto-!!a.foto)||(/jogo|jogador/i.test(b.tipo||"")-/jogo|jogador/i.test(a.tipo||""))||(a.ano||9999)-(b.ano||9999)).slice(0,3);
   $("feat").innerHTML=feat.map(a=>card(a,1)).join("");fix($("feat"));
   $("tabs").innerHTML=TABS.map(([k,n,f])=>{const c=disp.filter(f).length;return c||!k?`<button class="tab" type="button" role="tab" data-t="${k}">${n}<small>${c}</small></button>`:""}).join("");
