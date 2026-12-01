@@ -42,7 +42,7 @@ def main():
     for m in posts:
         leg = m.get("caption") or ""
         if not MARCA.search(leg):
-            if CAMISA.search(sem_acento(leg)) or COLECAO.search(leg):
+            if COLECAO.search(leg):
                 linhas = [l for l in limpar(leg).split("\n") if l.strip()]
                 foto = m.get("thumbnail_url") if m.get("media_type") == "VIDEO" else m.get("media_url")
                 if linhas and foto:
