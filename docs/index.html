@@ -5,16 +5,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Colecionador ECV</title>
 <meta name="description" content="Buscador de anúncios de camisas do Esporte Clube Vitória nas lojas de colecionismo. Não vendemos nada: só levamos você até o anúncio original.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@800;900&family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:Anton;src:url(fontes/Anton.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Oswald;src:url(fontes/Oswald.woff2) format("woff2");font-weight:200 700;font-display:swap}
+@font-face{font-family:Inter;src:url(fontes/Inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 /* VOICE  site de clube esportivo: energia de campanha, títulos fortes, nada de enfeite infantil
    IDEA   capa de campanha que gira sozinha com modelos vestindo os mantos, faixa de menu inclinada, vitrine por abas
    PICTURE carrossel de ponta a ponta com as imagens da coleção (criadas pelo Jorge no Gemini)
    COLOUR preto, branco, vermelho Vitória #E4002B nas faixas e botões
    TYPE   Oswald (condensada, maiúscula, de esporte) + Inter
    LAYOUT carrossel no topo, faixa vermelha com logo em bloco inclinado, destaques, vitrine com abas, lojas, rodapé */
-:root{--red:#ff1238;--red2:#d4002a;--hot:linear-gradient(100deg,#ff1238 0%,#ff4d2e 100%);--blk:#0b0b0b;--ink:#141414;--mut:#6b6b6b;--line:#e3e3e3;--bg:#fff;--soft:#f4f4f4}
+:root{--red:#ff1f3d;--red2:#d90f2b;--hot:linear-gradient(100deg,#ff1238 0%,#ff4d2e 100%);--blk:#0b0b0b;--ink:#141414;--mut:#6b6b6b;--line:#e3e3e3;--bg:#fff;--soft:#f4f4f4}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -35,19 +36,20 @@ img{max-width:100%;display:block}
 .sl .tx{position:absolute;z-index:2;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;padding:30px max(4vw,72px) 50px}
 .sl .tx>.w{width:100%;max-width:none;margin:0}
 @media(min-width:601px){.sl img{left:auto;right:0;width:auto;max-width:100%;height:100%;object-fit:cover;object-position:right center;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 30%);mask-image:linear-gradient(90deg,transparent 0%,#000 30%)}.sl::after{background:linear-gradient(90deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.35) 40%,transparent 60%)}}
-.sl h1,.sl h2{margin:0;font:400 clamp(34px,min(4.1vw,9vh),66px)/.92 Anton,Oswald,sans-serif;text-transform:uppercase;letter-spacing:.005em;max-width:17ch;text-shadow:0 6px 40px rgba(0,0,0,.45)}
-.sl h1 em,.sl h2 em{font-style:normal;background:var(--hot);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(255,30,60,.55))}
-.sl p{max-width:44ch;color:#fff;opacity:.92;margin:12px 0 18px;font:500 clamp(15px,1.25vw,18px)/1.5 Inter,sans-serif}
-.kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:14px;padding:9px 18px 9px 14px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(255,255,255,.1);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font:700 clamp(13px,1.15vw,16px)/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff}
-.kick i{width:8px;height:8px;border-radius:50%;background:#ff1238;box-shadow:0 0 0 4px rgba(255,18,56,.25),0 0 14px #ff1238;animation:pul 1.8s infinite}
-@keyframes pul{50%{box-shadow:0 0 0 7px rgba(255,18,56,0),0 0 14px #ff1238}}
-.sl.on .kick,.sl.on h1,.sl.on h2,.sl.on p,.sl.on .btn{animation:sobe .8s cubic-bezier(.2,.7,.2,1) both}
-.sl.on h1,.sl.on h2{animation-delay:.08s}.sl.on p{animation-delay:.18s}.sl.on .btn{animation-delay:.28s}
-@keyframes sobe{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 30px;background:var(--hot);box-shadow:0 10px 30px rgba(255,18,56,.35);transition:transform .2s,box-shadow .2s;color:#fff;font:600 15px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
-.btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(255,18,56,.5)}
-.sl .btn::after{content:"→";font-family:Inter,sans-serif}
-.btn.o{background:#fff;color:var(--blk);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.sl .tx .w{display:flex;flex-direction:column;align-items:flex-start}
+.kick{display:flex;align-items:center;gap:12px;margin:0 0 16px;font:600 clamp(13px,1vw,15px)/1 Oswald,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#fff}
+.kick i{display:block;width:28px;height:3px;background:var(--red)}
+.sl h1,.sl h2{margin:0;font:400 clamp(30px,3.5vw,58px)/1.06 Anton,sans-serif;text-transform:uppercase;letter-spacing:.01em;white-space:nowrap;color:#fff}
+@media(max-width:600px){.sl h1,.sl h2{white-space:normal;font-size:34px}}
+.sl h1 em,.sl h2 em{font-style:normal;color:var(--red)}
+.sl p{max-width:42ch;margin:16px 0 24px;color:rgba(255,255,255,.8);font:400 clamp(15px,1.15vw,17px)/1.55 Inter,sans-serif}
+.sl.on .kick,.sl.on h1,.sl.on h2,.sl.on p,.sl.on .btn{animation:sobe .7s cubic-bezier(.2,.7,.2,1) both}
+.sl.on h1,.sl.on h2{animation-delay:.06s}.sl.on p{animation-delay:.14s}.sl.on .btn{animation-delay:.22s}
+@keyframes sobe{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.btn{display:inline-flex;align-items:center;gap:12px;height:50px;padding:0 26px;background:var(--red);color:#fff;font:600 15px/1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.12em;border-radius:2px;transition:background .2s,gap .2s}
+.btn:hover{background:var(--red2);gap:18px}
+.sl .btn::after{content:"→";font:500 18px/1 Inter,sans-serif}
+.btn.o{background:#fff;color:var(--blk)}.btn.o:hover{background:#eaeaea}
 .arr{position:absolute;z-index:3;top:50%;transform:translateY(-50%);width:44px;height:64px;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px;cursor:pointer}
 .arr:hover{background:var(--red)}
 .arr.l{left:0}.arr.r{right:0}
@@ -60,10 +62,6 @@ img{max-width:100%;display:block}
 /* faixa do menu, sobreposta à base do carrossel */
 .strip{position:relative;z-index:4;margin-top:-64px;display:flex;align-items:stretch;height:64px}
 .logo{flex:0 0 auto;display:flex;align-items:center;background:#0b0b0b;padding:0 44px 0 max(4vw,16px);clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,0 100%);box-shadow:0 8px 20px rgba(0,0,0,.18)}
-.marca{display:inline-flex;flex-direction:column;align-items:center;gap:3px;line-height:1;text-decoration:none}
-.marca span{font:900 20px/1 Montserrat,sans-serif;letter-spacing:.12em;color:#0F172A}
-.marca b{display:block;width:100%;text-align:center;background:#BE123C;color:#fff;font:600 12px/1 Oswald,sans-serif;letter-spacing:.5em;padding:3px 0 3px .5em}
-.marca.esc span{color:#fff}
 .ass{display:inline-flex;flex-direction:column;align-items:center;line-height:1;text-decoration:none}
 .ass b{font:700 21px/1 Oswald,sans-serif;color:#fff;transform:skewX(-9deg);letter-spacing:.005em}
 .ass i{display:block;width:100%;margin-top:2px;background:#d7192f;color:#fff;font:700 11px/1 Oswald,sans-serif;font-style:normal;text-align:center;letter-spacing:1.1em;padding:3px 0 3px 1.1em;transform:skewX(-12deg)}
