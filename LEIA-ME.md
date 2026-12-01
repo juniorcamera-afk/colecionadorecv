@@ -1,7 +1,7 @@
 # Colecionador ECV · Garimpo de camisas do Vitória
 
 Site que reúne todas as camisas do Esporte Clube Vitória à venda nas lojas de colecionismo.
-Um robô passa nas lojas de hora em hora e atualiza a lista sozinho. Custo: zero.
+Um robô passa nas lojas de 2 em 2 horas e atualiza a lista sozinho. Custo: zero.
 
 ## Como está organizado
 
@@ -11,7 +11,7 @@ Um robô passa nas lojas de hora em hora e atualiza a lista sozinho. Custo: zero
 | `docs/dados.json` | A lista de camisas (o robô atualiza todo dia) |
 | `robo/fontes.json` | **A lista de lojas.** É o único arquivo que você precisa editar |
 | `robo/coletar.py` | O robô |
-| `.github/workflows/atualizar.yml` | O despertador do robô (de hora em hora) |
+| `.github/workflows/atualizar.yml` | O despertador do robô (de 2 em 2 horas) |
 
 ## Incluir uma loja nova
 

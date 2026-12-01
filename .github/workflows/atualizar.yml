@@ -2,7 +2,7 @@ name: Atualizar camisas
 
 on:
   schedule:
-    - cron: "17 * * * *"   # de hora em hora (24 vezes por dia)
+    - cron: "17 */2 * * *"   # de 2 em 2 horas (12 vezes por dia)
   workflow_dispatch:        # botão "Run workflow" para rodar na hora
 
 permissions:
