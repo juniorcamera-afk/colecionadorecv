@@ -365,8 +365,8 @@ def ler_olx_extract(f):
         raise RuntimeError("cota do mês no fim")
     r = requests.post("https://api.tavily.com/extract", timeout=90,
                       headers={"Authorization": f"Bearer {chave_api}"},
-                      json={"urls": urls, "extract_depth": "basic", "format": "markdown"})
-    USO_BUSCADOR["creditos"] += 1
+                      json={"urls": urls, "extract_depth": "advanced", "format": "markdown"})
+    USO_BUSCADOR["creditos"] += 2
     if r.status_code != 200:
         raise RuntimeError(f"leitor recusou (HTTP {r.status_code})")
     corpo = r.json()
