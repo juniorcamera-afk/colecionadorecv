@@ -23,6 +23,12 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ARQ_FONTES = os.path.join(RAIZ, "robo", "fontes.json")
 ARQ_DADOS = os.path.join(RAIZ, "docs", "dados.json")
 DIAS_GUARDAR_VENDIDAS = 120
+# Buscador (Tavily): 1.000 créditos grátis por mês, 1 crédito por pesquisa.
+# 4 rodadas por dia (5h, 11h, 17h e 23h) x 6 pesquisas = ~744 por mês.
+# Trava de segurança: para em 850 no mês, sobrando folga para testes.
+HORAS_BUSCADOR = (5, 6, 11, 12, 17, 18, 23, 0)
+LIMITE_CREDITOS_MES = 850
+USO_BUSCADOR = {"mes": "", "creditos": 0}
 FUSO = timezone(timedelta(hours=-3))
 
 SESSAO = requests.Session()
@@ -331,10 +337,55 @@ def ler_olx(f):
     try:
         return ler_olx_direto(f)
     except Exception as e:  # noqa: BLE001
+        try:
+            itens = ler_olx_extract(f)
+            if itens:
+                return itens
+        except Exception as e2:  # noqa: BLE001
+            print(f"     OLX pelo leitor de páginas falhou: {e2}")
         itens = via_buscador(f, "olx.com.br", OLX_ANUNCIO)
         if itens is None:
             raise RuntimeError(f"{e}; sem chave do buscador")
         return itens
+
+
+def ler_olx_extract(f):
+    """OLX: pede ao Tavily para abrir as páginas de busca da OLX (a OLX bloqueia o GitHub).
+    5 páginas = 1 crédito. Lê os links e preços da página inteira, não só o que o Google conhece."""
+    chave_api = os.environ.get("TAVILY_API_KEY")
+    if not chave_api:
+        return []
+    hora = datetime.now(FUSO).hour
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and hora not in HORAS_BUSCADOR:
+        raise RuntimeError("fora do horário do buscador")
+    termo = f.get("busca_pagina", "camisa vitoria")
+    urls = [f"https://www.olx.com.br/brasil?q={quote_plus(termo)}" + (f"&o={n}" if n > 1 else "")
+            for n in range(1, f.get("paginas", 5) + 1)]
+    if USO_BUSCADOR["creditos"] + 1 > LIMITE_CREDITOS_MES:
+        raise RuntimeError("cota do mês no fim")
+    r = requests.post("https://api.tavily.com/extract", timeout=90,
+                      headers={"Authorization": f"Bearer {chave_api}"},
+                      json={"urls": urls, "extract_depth": "basic", "format": "markdown"})
+    USO_BUSCADOR["creditos"] += 1
+    if r.status_code != 200:
+        raise RuntimeError(f"leitor recusou (HTTP {r.status_code})")
+    corpo = r.json()
+    itens, vistos = [], set()
+    for res in corpo.get("results", []):
+        txt = res.get("raw_content") or ""
+        print(f"     página OLX lida: {res.get('url')} ({len(txt)} letras)")
+        for m in re.finditer(r"\[([^\]]{4,200})\]\((https?://[^)\s]*olx\.com\.br/[^)\s]+)\)", txt):
+            titulo, link = re.sub(r"[#*!]|\s+", " ", m.group(1)).strip(), m.group(2).split("?")[0]
+            if not OLX_ANUNCIO.search(link) or link in vistos or not e_do_vitoria(titulo):
+                continue
+            vistos.add(link)
+            pm = PRECO_RE.search(txt[m.end():m.end() + 400])
+            itens.append(anuncio(f["nome"], titulo, link, pm.group(1) if pm else None, None, "", True, "buscador"))
+    for fr in corpo.get("failed_results", []):
+        print(f"     página OLX falhou: {fr}")
+    if not itens and corpo.get("results"):
+        print("     amostra:", (corpo["results"][0].get("raw_content") or "")[:1500].replace("\n", " | "))
+    return itens
 
 
 def ler_olx_direto(f):
@@ -453,16 +504,19 @@ def via_buscador(f, dominio, padrao):
     chave = os.environ.get("TAVILY_API_KEY")
     if not chave:
         return None
-    # Cota grátis do buscador: 1.000 por mês. Usa só 2 rodadas por dia (6h e 18h) ou quando rodar na mão.
+    # Cota grátis do buscador: só 4 rodadas por dia (ou quando rodar na mão), com trava mensal.
     hora = datetime.now(FUSO).hour
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and hora not in (5, 6, 17, 18):
-        raise RuntimeError("buscador só roda às 6h e às 18h (cota grátis)")
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and hora not in HORAS_BUSCADOR:
+        raise RuntimeError("buscador só roda às 5h, 11h, 17h e 23h (cota grátis)")
+    if USO_BUSCADOR["creditos"] + len(f.get("buscas", [])) > LIMITE_CREDITOS_MES:
+        raise RuntimeError("cota grátis do mês quase no fim; buscador pausado até o mês que vem")
     itens, vistos = [], set()
     for termo in f.get("buscas", []):
         r = requests.post("https://api.tavily.com/search", timeout=40,
                           headers={"Authorization": f"Bearer {chave}"},
                           json={"query": termo, "include_domains": [dominio], "max_results": 20,
                                 "search_depth": "basic", "country": "brazil"})
+        USO_BUSCADOR["creditos"] += 1
         if r.status_code != 200:
             raise RuntimeError(f"buscador recusou (HTTP {r.status_code})")
         for res in r.json().get("results", []):
@@ -538,6 +592,9 @@ def main():
     if os.path.exists(ARQ_DADOS):
         antigos = json.load(open(ARQ_DADOS, encoding="utf-8"))
     status_antigo = {s["nome"]: s for s in antigos.get("fontes", [])}
+    uso = antigos.get("buscador_uso") or {}
+    USO_BUSCADOR["mes"] = agora.strftime("%Y-%m")
+    USO_BUSCADOR["creditos"] = uso.get("creditos", 0) if uso.get("mes") == USO_BUSCADOR["mes"] else 0
 
     novos, fontes_ok, status = {}, set(), []
     so = set(sys.argv[1:])
@@ -568,12 +625,14 @@ def main():
     saida = {
         "atualizado_em": agora.strftime("%d/%m/%Y às %H:%M"),
         "fontes": status,
+        "buscador_uso": USO_BUSCADOR,
         "anuncios": anuncios,
     }
     os.makedirs(os.path.dirname(ARQ_DADOS), exist_ok=True)
     with open(ARQ_DADOS, "w", encoding="utf-8") as fh:
         json.dump(saida, fh, ensure_ascii=False, indent=1)
     disp = sum(1 for a in anuncios if a["disponivel"])
+    print(f"Buscador: {USO_BUSCADOR['creditos']} créditos usados em {USO_BUSCADOR['mes']} (limite {LIMITE_CREDITOS_MES})")
     print(f"\nTotal: {len(anuncios)} anúncios ({disp} disponíveis). Fontes ok: {len(fontes_ok)}/{len(status)}")
 
 
