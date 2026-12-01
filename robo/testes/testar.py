@@ -73,3 +73,16 @@ for t, esperado in [("CAMISA E. C. VITÓRIA - THIRD 2011", True), ("Camisa Vitó
     assert c.e_do_vitoria(t) == esperado, t
 print("filtro ok")
 print("TUDO OK")
+
+# Buscador (Tavily) simulado
+class R:
+    status_code=200
+    def json(self): return {"results":[
+      {"title":"Camisa Vitória BA Penalty Original 2010 Futebol | OLX","url":"https://sp.olx.com.br/sao-paulo/roupas/camisa-vitoria-ba-penalty-original-2010-futebol-1431077042","content":"Camisa Vitória BA Original R$ 259"},
+      {"title":"Camisas do Vitória - OLX","url":"https://www.olx.com.br/anuncios/camisas-do-vitoria","content":""},
+      {"title":"Camisa Vitória de Guimarães","url":"https://olx.com.br/x-1234567890","content":"R$ 100"}]}
+c.requests.post=lambda *a,**k: R()
+os.environ["TAVILY_API_KEY"]="teste"
+r=c.via_buscador({"nome":"OLX","buscas":["camisa vitoria"]},"olx.com.br",c.OLX_ANUNCIO)
+assert len(r)==1 and r[0]["preco"]==259 and r[0]["origem"]=="buscador", r
+print("buscador ok", r[0]["titulo"])

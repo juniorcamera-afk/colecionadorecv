@@ -328,6 +328,16 @@ def ler_wix(f):
 
 
 def ler_olx(f):
+    try:
+        return ler_olx_direto(f)
+    except Exception as e:  # noqa: BLE001
+        itens = via_buscador(f, "olx.com.br", OLX_ANUNCIO)
+        if itens is None:
+            raise RuntimeError(f"{e}; sem chave do buscador")
+        return itens
+
+
+def ler_olx_direto(f):
     """OLX: lê os dados que a própria página de busca traz (__NEXT_DATA__)."""
     itens, vistos = [], set()
     for termo in f.get("buscas", []):
@@ -400,7 +410,13 @@ def ler_mercadolivre_site(f):
 def ler_mercadolivre(f):
     token = token_mercadolivre()
     if not token:
-        return ler_mercadolivre_site(f)
+        try:
+            return ler_mercadolivre_site(f)
+        except Exception as e:  # noqa: BLE001
+            itens = via_buscador(f, "mercadolivre.com.br", ML_ANUNCIO)
+            if itens is None:
+                raise RuntimeError(f"{e}; sem chave do buscador")
+            return itens
     itens, vistos = [], set()
     for termo in f.get("buscas", []):
         for inicio in (0, 50, 100):
@@ -424,6 +440,36 @@ def ler_mercadolivre(f):
                 itens.append(item)
             if len(resultados) < 50:
                 break
+    return itens
+
+
+OLX_ANUNCIO = re.compile(r"olx\.com\.br/.+-\d{7,}(?:[/?#]|$)")
+ML_ANUNCIO = re.compile(r"(produto\.mercadolivre\.com\.br/MLB-?\d+|mercadolivre\.com\.br/.+/(?:p|up)/MLBU?\d+)", re.I)
+PRECO_RE = re.compile(r"R\$\s?([\d\.]+(?:,\d{2})?)")
+
+
+def via_buscador(f, dominio, padrao):
+    """Pergunta ao Tavily (busca gratuita, 1.000 créditos/mês) pelos anúncios que os buscadores conhecem."""
+    chave = os.environ.get("TAVILY_API_KEY")
+    if not chave:
+        return None
+    itens, vistos = [], set()
+    for termo in f.get("buscas", []):
+        r = requests.post("https://api.tavily.com/search", timeout=40,
+                          headers={"Authorization": f"Bearer {chave}"},
+                          json={"query": termo, "include_domains": [dominio], "max_results": 20,
+                                "search_depth": "basic", "country": "brazil"})
+        if r.status_code != 200:
+            raise RuntimeError(f"buscador recusou (HTTP {r.status_code})")
+        for res in r.json().get("results", []):
+            url = (res.get("url") or "").split("#")[0].split("?")[0]
+            titulo = re.sub(r"\s*[\|\-–]\s*(OLX|Mercado Livre).*$", "", res.get("title") or "", flags=re.I)
+            if not padrao.search(url) or url in vistos or not e_do_vitoria(titulo):
+                continue
+            vistos.add(url)
+            m = PRECO_RE.search((res.get("content") or "") + " " + (res.get("title") or ""))
+            itens.append(anuncio(f["nome"], titulo, url, m.group(1) if m else None, None, "", True, "buscador"))
+        time.sleep(1)
     return itens
 
 
@@ -469,8 +515,10 @@ def juntar(antigos, novos_por_fonte, fontes_ok, agora):
     for k, a in mapa.items():
         # Sumiu de uma loja que foi lida com sucesso hoje: considera vendida
         if a["loja"] in fontes_ok and a.get("visto_em") != hoje and a.get("disponivel"):
-            a["disponivel"] = False
-            a["vendida_em"] = hoje
+            limite_busca = (agora - timedelta(days=14)).strftime("%Y-%m-%d")
+            if a.get("origem") != "buscador" or a.get("visto_em", hoje) < limite_busca:
+                a["disponivel"] = False
+                a["vendida_em"] = hoje
         if not a["disponivel"] and a.get("vendida_em", hoje) < limite:
             continue
         resultado.append(a)
