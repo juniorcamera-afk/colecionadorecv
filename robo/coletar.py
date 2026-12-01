@@ -1,0 +1,495 @@
+"""
+Colecionador ECV - robô de coleta do garimpo de camisas do Vitória.
+
+Visita cada loja da lista (fontes.json), procura camisas do Esporte Clube Vitória
+e atualiza o arquivo docs/dados.json, que o site lê.
+
+Roda sozinho todo dia pelo GitHub Actions. Não precisa mexer aqui para o dia a dia:
+para incluir lojas, edite só o fontes.json.
+"""
+import html
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+from datetime import datetime, timedelta, timezone
+from urllib.parse import quote_plus, urljoin, urlparse
+
+import requests
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ARQ_FONTES = os.path.join(RAIZ, "robo", "fontes.json")
+ARQ_DADOS = os.path.join(RAIZ, "docs", "dados.json")
+DIAS_GUARDAR_VENDIDAS = 120
+FUSO = timezone(timedelta(hours=-3))
+
+SESSAO = requests.Session()
+SESSAO.headers.update({
+    "User-Agent": "Mozilla/5.0 (compatible; ColecionadorECV/1.0; site sem fins lucrativos de colecionadores)",
+    "Accept-Language": "pt-BR,pt;q=0.9",
+})
+
+
+# ---------------------------------------------------------------- texto
+
+def normalizar(txt):
+    txt = unicodedata.normalize("NFD", str(txt or ""))
+    txt = "".join(c for c in txt if unicodedata.category(c) != "Mn")
+    return re.sub(r"\s+", " ", txt.lower()).strip()
+
+
+# Outros clubes com "Vitória" no nome, que não são o Leão da Barra
+OUTROS_CLUBES = [
+    "setubal", "guimaraes", "vitoria sc", "vitoria sport", "espirito santo", "vitoria-es", "vitoria es ",
+    "vitoria (es)", "capixaba", "conquista", "porto vitoria", "tabocas", "vitoria fc", "vitoria futebol clube",
+    "santo antao",
+]
+
+
+def e_do_vitoria(titulo, texto_extra=""):
+    t = " " + normalizar(titulo) + " "
+    if "vitoria" not in t and "victoria" not in t:
+        return False
+    tudo = t + " " + normalizar(texto_extra)
+    if t.rstrip().endswith(" es") or " vitoria es" in t:
+        return False
+    return not any(o in tudo for o in OUTROS_CLUBES)
+
+
+ANO_RE = re.compile(r"\b(19[5-9]\d|20[0-4]\d)\b")
+ANO_CURTO_RE = re.compile(r"\b(\d{2})/(\d{2})\b")
+TAM_RE = re.compile(
+    r"(?:\btam(?:anho)?\.?\s*:?\s*|\(|\s-\s|\s)(PP|P|M|G|GG|XG|EG|EXG|XGG|G1|G2|G3|\d{1,2}\s?anos)(?=\)|\s|$|,|\.)",
+    re.I,
+)
+
+
+def achar_ano(titulo):
+    m = ANO_RE.search(titulo or "")
+    if m:
+        return int(m.group(1))
+    m = ANO_CURTO_RE.search(titulo or "")
+    if m:
+        a = int(m.group(1))
+        return 2000 + a if a < 50 else 1900 + a
+    return None
+
+
+def achar_tamanho(titulo):
+    m = TAM_RE.search(" " + (titulo or "") + " ")
+    if not m:
+        return ""
+    t = m.group(1).upper().replace(" ", "")
+    return "Infantil" if "ANOS" in t else t
+
+
+def achar_tipo(titulo):
+    t = normalizar(titulo)
+    if "usada em jogo" in t or "de jogo" in t or "match worn" in t:
+        return "Usada em jogo"
+    if "jogador" in t or re.search(r"(?:\bn[º°o]\.?|#)\s?\d", t):
+        return "Jogador"
+    if "retro" in t or "reedicao" in t:
+        return "Retrô"
+    if "treino" in t or "pre-jogo" in t or "pre jogo" in t or "concentracao" in t:
+        return "Treino"
+    return ""
+
+
+def para_numero(v):
+    if v is None or v == "":
+        return None
+    if isinstance(v, (int, float)):
+        return float(v)
+    s = re.sub(r"[^\d,\.]", "", str(v))
+    if not s:
+        return None
+    if "," in s:
+        s = s.replace(".", "").replace(",", ".")
+    try:
+        return float(s)
+    except ValueError:
+        return None
+
+
+def anuncio(loja, titulo, url, preco=None, preco_de=None, foto="", disponivel=True, origem="loja"):
+    titulo = html.unescape(re.sub(r"\s+", " ", titulo or "")).strip()
+    preco = para_numero(preco)
+    preco_de = para_numero(preco_de)
+    if preco_de and preco and preco_de <= preco:
+        preco_de = None
+    return {
+        "titulo": titulo,
+        "loja": loja,
+        "url": url,
+        "preco": preco,
+        "preco_de": preco_de,
+        "foto": foto or "",
+        "disponivel": bool(disponivel),
+        "ano": achar_ano(titulo),
+        "tamanho": achar_tamanho(titulo),
+        "tipo": achar_tipo(titulo),
+        "origem": origem,
+    }
+
+
+def baixar(url, json_=False, tentativas=2):
+    ultimo = None
+    for i in range(tentativas):
+        try:
+            r = SESSAO.get(url, timeout=25)
+            if r.status_code == 200:
+                return r.json() if json_ else r.text
+            ultimo = f"HTTP {r.status_code}"
+            if r.status_code in (403, 404, 429):
+                break
+        except Exception as e:  # noqa: BLE001
+            ultimo = str(e)[:120]
+        time.sleep(2 + i * 3)
+    raise RuntimeError(ultimo or "falha ao baixar")
+
+
+# ---------------------------------------------------------------- leitores por plataforma
+
+def ler_shopify(f):
+    """Shopify mostra o catálogo inteiro em /products.json."""
+    site, itens = f["site"].rstrip("/"), []
+    for pagina in range(1, 40):
+        dados = baixar(f"{site}/products.json?limit=250&page={pagina}", json_=True)
+        produtos = dados.get("products", [])
+        if not produtos:
+            break
+        for p in produtos:
+            if not e_do_vitoria(p.get("title", ""), " ".join(p.get("tags", []) if isinstance(p.get("tags"), list) else [str(p.get("tags", ""))])):
+                continue
+            variantes = p.get("variants") or [{}]
+            disp = [v for v in variantes if v.get("available")]
+            v = (disp or variantes)[0]
+            fotos = p.get("images") or []
+            itens.append(anuncio(
+                f["nome"], p.get("title"), f"{site}/products/{p.get('handle')}",
+                v.get("price"), v.get("compare_at_price"),
+                fotos[0].get("src", "") if fotos else "", bool(disp),
+            ))
+        time.sleep(1)
+    return itens
+
+
+def ler_woocommerce(f):
+    """WooCommerce tem uma API pública da loja em /wp-json/wc/store/v1/products."""
+    site, itens = f["site"].rstrip("/"), []
+    for termo in ("vitoria", "vitória"):
+        for pagina in range(1, 6):
+            url = f"{site}/wp-json/wc/store/v1/products?search={quote_plus(termo)}&per_page=100&page={pagina}"
+            produtos = baixar(url, json_=True)
+            if not produtos:
+                break
+            for p in produtos:
+                nome = html.unescape(p.get("name", ""))
+                if not e_do_vitoria(nome):
+                    continue
+                pr = p.get("prices") or {}
+                casas = int(pr.get("currency_minor_unit", 2) or 2)
+                div = 10 ** casas
+                preco = int(pr["price"]) / div if pr.get("price") else None
+                regular = int(pr["regular_price"]) / div if pr.get("regular_price") else None
+                fotos = p.get("images") or []
+                itens.append(anuncio(
+                    f["nome"], nome, p.get("permalink"), preco, regular,
+                    fotos[0].get("src", "") if fotos else "",
+                    p.get("is_in_stock", True) and p.get("is_purchasable", True),
+                ))
+            if len(produtos) < 100:
+                break
+    return itens
+
+
+JSONLD_RE = re.compile(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', re.S | re.I)
+
+
+def produtos_jsonld(texto):
+    """Lê os dados estruturados (schema.org Product) que a maioria das lojas coloca na página."""
+    saida = []
+
+    def visitar(o):
+        if isinstance(o, list):
+            for x in o:
+                visitar(x)
+        elif isinstance(o, dict):
+            tipo = o.get("@type")
+            tipos = tipo if isinstance(tipo, list) else [tipo]
+            if "Product" in tipos or "ProductGroup" in tipos:
+                saida.append(o)
+            for chave in ("@graph", "itemListElement", "item", "mainEntity"):
+                if chave in o:
+                    visitar(o[chave])
+
+    for bloco in JSONLD_RE.findall(texto):
+        bloco = bloco.strip()
+        try:
+            visitar(json.loads(bloco))
+        except json.JSONDecodeError:
+            try:
+                visitar(json.loads(re.sub(r"[\x00-\x1f]", " ", bloco)))
+            except json.JSONDecodeError:
+                continue
+    return saida
+
+
+def de_jsonld(loja, p, base):
+    ofertas = p.get("offers") or p.get("hasVariant") or {}
+    if isinstance(ofertas, list):
+        lista = [o.get("offers", o) if isinstance(o, dict) else {} for o in ofertas]
+    else:
+        lista = [ofertas]
+    lista = [o for o in lista if isinstance(o, dict)] or [{}]
+    disp_lista = [o for o in lista if "instock" in str(o.get("availability", "")).lower()]
+    o = (disp_lista or lista)[0]
+    preco = o.get("price") or o.get("lowPrice")
+    if preco is None and isinstance(o.get("priceSpecification"), (dict, list)):
+        ps = o["priceSpecification"]
+        ps = ps[0] if isinstance(ps, list) else ps
+        preco = ps.get("price")
+    disponivel = True if not any("availability" in x for x in lista) else bool(disp_lista)
+    foto = p.get("image")
+    if isinstance(foto, list):
+        foto = foto[0] if foto else ""
+    if isinstance(foto, dict):
+        foto = foto.get("url", "")
+    url = p.get("url") or o.get("url") or p.get("@id") or base
+    return anuncio(loja, p.get("name", ""), urljoin(base, url), preco, None, foto or "", disponivel)
+
+
+def ler_paginas(f):
+    """Nuvemshop, Loja Integrada e outras: lê páginas de busca/categoria."""
+    site, itens, abriu, erro = f["site"].rstrip("/"), [], False, None
+    for caminho in f.get("paginas", []):
+        for pagina in range(1, 8):
+            url = site + caminho
+            if pagina > 1:
+                url += ("&" if "?" in url else "?") + f"page={pagina}"
+            try:
+                texto = baixar(url)
+                abriu = True
+            except RuntimeError as e:
+                erro = erro or e
+                break
+            achados = [de_jsonld(f["nome"], p, url) for p in produtos_jsonld(texto)]
+            achados = [a for a in achados if a["titulo"] and e_do_vitoria(a["titulo"])]
+            novos = [a for a in achados if a["url"] not in {i["url"] for i in itens}]
+            itens.extend(novos)
+            if not novos:
+                break
+            time.sleep(1)
+    if not abriu:
+        raise erro or RuntimeError("nenhuma página abriu")
+    return itens
+
+
+def ler_wix(f):
+    """Wix: a busca só abre no navegador, então o robô usa o mapa do site (sitemap)
+    para achar os produtos com "vitoria" no endereço e lê cada um."""
+    site, itens = f["site"].rstrip("/"), []
+    mapas = [f"{site}/store-products-sitemap.xml"]
+    try:
+        indice = baixar(f"{site}/sitemap.xml")
+        mapas += [m for m in re.findall(r"<loc>([^<]+)</loc>", indice) if "product" in m and m not in mapas]
+    except RuntimeError:
+        pass
+    enderecos = set()
+    for m in mapas:
+        try:
+            xml = baixar(m)
+        except RuntimeError:
+            continue
+        for loc in re.findall(r"<loc>([^<]+)</loc>", xml):
+            slug = normalizar(loc.rsplit("/", 1)[-1].replace("-", " "))
+            if "/product-page/" in loc and "vitoria" in slug and e_do_vitoria(slug):
+                enderecos.add(html.unescape(loc))
+    if not enderecos and len(mapas) <= 1:
+        raise RuntimeError("mapa do site não encontrado")
+    for loc in sorted(enderecos):
+        try:
+            texto = baixar(loc)
+        except RuntimeError:
+            continue
+        prods = produtos_jsonld(texto)
+        if prods:
+            a = de_jsonld(f["nome"], prods[0], loc)
+            a["url"] = loc
+            if e_do_vitoria(a["titulo"]):
+                itens.append(a)
+        time.sleep(1)
+    return itens
+
+
+def ler_olx(f):
+    """OLX: lê os dados que a própria página de busca traz (__NEXT_DATA__)."""
+    itens, vistos = [], set()
+    for termo in f.get("buscas", []):
+        url = f"https://www.olx.com.br/brasil?q={quote_plus(termo)}"
+        texto = baixar(url)
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', texto, re.S)
+        if not m:
+            raise RuntimeError("página da OLX sem dados (provável bloqueio)")
+        dados = json.loads(m.group(1))
+        anuncios = (dados.get("props", {}).get("pageProps", {}) or {}).get("ads", []) or []
+        for a in anuncios:
+            titulo, link = a.get("subject") or a.get("title"), a.get("url") or a.get("friendlyUrl")
+            if not titulo or not link or link in vistos or not e_do_vitoria(titulo):
+                continue
+            vistos.add(link)
+            foto = a.get("thumbnail") or ((a.get("images") or [{}])[0] or {}).get("original", "")
+            item = anuncio(f["nome"], titulo, link, a.get("price") or a.get("priceValue"), a.get("oldPrice"), foto, True)
+            loc = a.get("location") or a.get("locationDetails") or ""
+            if isinstance(loc, dict):
+                loc = ", ".join(x for x in (loc.get("municipality"), loc.get("uf")) if x)
+            item["local"] = loc if isinstance(loc, str) else ""
+            itens.append(item)
+        time.sleep(3)
+    return itens
+
+
+def token_mercadolivre():
+    cid, segredo = os.environ.get("ML_CLIENT_ID"), os.environ.get("ML_CLIENT_SECRET")
+    if not cid or not segredo:
+        return None
+    r = requests.post("https://api.mercadolibre.com/oauth/token", timeout=25, data={
+        "grant_type": "client_credentials", "client_id": cid, "client_secret": segredo,
+    })
+    if r.status_code != 200:
+        raise RuntimeError(f"Mercado Livre recusou a chave (HTTP {r.status_code})")
+    return r.json().get("access_token")
+
+
+def ler_mercadolivre(f):
+    token = token_mercadolivre()
+    if not token:
+        raise RuntimeError("aguardando as chaves do Mercado Livre")
+    itens, vistos = [], set()
+    for termo in f.get("buscas", []):
+        for inicio in (0, 50, 100):
+            r = requests.get(
+                "https://api.mercadolibre.com/sites/MLB/search",
+                params={"q": termo, "offset": inicio, "limit": 50},
+                headers={"Authorization": f"Bearer {token}"}, timeout=25,
+            )
+            if r.status_code != 200:
+                raise RuntimeError(f"busca do Mercado Livre recusada (HTTP {r.status_code})")
+            resultados = r.json().get("results", [])
+            for p in resultados:
+                if p.get("permalink") in vistos or not e_do_vitoria(p.get("title", "")):
+                    continue
+                vistos.add(p.get("permalink"))
+                foto = (p.get("thumbnail") or "").replace("-I.jpg", "-O.jpg").replace("http://", "https://")
+                item = anuncio(f["nome"], p.get("title"), p.get("permalink"), p.get("price"),
+                               p.get("original_price"), foto, True)
+                if p.get("condition") == "used" and not item["tipo"]:
+                    item["tipo"] = "Usada"
+                itens.append(item)
+            if len(resultados) < 50:
+                break
+    return itens
+
+
+LEITORES = {
+    "shopify": ler_shopify, "woocommerce": ler_woocommerce, "nuvemshop": ler_paginas,
+    "pagina": ler_paginas, "wix": ler_wix, "olx": ler_olx, "mercadolivre": ler_mercadolivre,
+}
+
+
+# ---------------------------------------------------------------- juntar com o histórico
+
+def chave(url):
+    p = urlparse(url or "")
+    return (p.netloc.replace("www.", "") + p.path).rstrip("/").lower()
+
+
+def juntar(antigos, novos_por_fonte, fontes_ok, agora):
+    hoje = agora.strftime("%Y-%m-%d")
+    mapa = {chave(a["url"]): a for a in antigos}
+    for loja, itens in novos_por_fonte.items():
+        for n in itens:
+            k = chave(n["url"])
+            velho = mapa.get(k)
+            if velho:
+                n["desde"] = velho.get("desde", hoje)
+                n["foto"] = n["foto"] or velho.get("foto", "")
+                if velho.get("preco") and n.get("preco") and abs(velho["preco"] - n["preco"]) > 0.01:
+                    n["preco_anterior"] = velho["preco"]
+                elif velho.get("preco_anterior"):
+                    n["preco_anterior"] = velho["preco_anterior"]
+                if n["disponivel"]:
+                    n.pop("vendida_em", None)
+                else:
+                    n["vendida_em"] = velho.get("vendida_em") or hoje
+            else:
+                n["desde"] = hoje
+                if not n["disponivel"]:
+                    n["vendida_em"] = hoje
+            n["visto_em"] = hoje
+            mapa[k] = n
+    limite = (agora - timedelta(days=DIAS_GUARDAR_VENDIDAS)).strftime("%Y-%m-%d")
+    resultado = []
+    for k, a in mapa.items():
+        # Sumiu de uma loja que foi lida com sucesso hoje: considera vendida
+        if a["loja"] in fontes_ok and a.get("visto_em") != hoje and a.get("disponivel"):
+            a["disponivel"] = False
+            a["vendida_em"] = hoje
+        if not a["disponivel"] and a.get("vendida_em", hoje) < limite:
+            continue
+        resultado.append(a)
+    resultado.sort(key=lambda a: (not a["disponivel"], a.get("desde", "")), reverse=False)
+    return resultado
+
+
+def main():
+    agora = datetime.now(FUSO)
+    fontes = json.load(open(ARQ_FONTES, encoding="utf-8"))["fontes"]
+    antigos = {}
+    if os.path.exists(ARQ_DADOS):
+        antigos = json.load(open(ARQ_DADOS, encoding="utf-8"))
+    status_antigo = {s["nome"]: s for s in antigos.get("fontes", [])}
+
+    novos, fontes_ok, status = {}, set(), []
+    so = set(sys.argv[1:])
+    for f in fontes:
+        if so and f["nome"] not in so:
+            continue
+        leitor = LEITORES.get(f["tipo"])
+        info = {"nome": f["nome"], "tipo": f["tipo"], "site": f.get("site", "")}
+        try:
+            itens = leitor(f)
+            tinha = sum(1 for a in antigos.get("anuncios", []) if a.get("loja") == f["nome"] and a.get("disponivel"))
+            if not itens and tinha >= 2:
+                # Loja que tinha várias camisas e hoje voltou vazia: provável mudança no site.
+                # Não marca nada como vendido; mantém a lista de ontem.
+                raise RuntimeError("leitura voltou vazia; mantida a lista anterior")
+            novos[f["nome"]] = itens
+            fontes_ok.add(f["nome"])
+            info.update(estado="ok", qtd=len(itens), ultima_leitura=agora.strftime("%d/%m/%Y %H:%M"))
+            print(f"OK   {f['nome']}: {len(itens)} anúncios")
+        except Exception as e:  # noqa: BLE001
+            ant = status_antigo.get(f["nome"], {})
+            info.update(estado="erro", erro=str(e)[:160], qtd=ant.get("qtd", 0),
+                        ultima_leitura=ant.get("ultima_leitura", ""))
+            print(f"ERRO {f['nome']}: {e}")
+        status.append(info)
+
+    anuncios = juntar(antigos.get("anuncios", []), novos, fontes_ok, agora)
+    saida = {
+        "atualizado_em": agora.strftime("%d/%m/%Y às %H:%M"),
+        "fontes": status,
+        "anuncios": anuncios,
+    }
+    os.makedirs(os.path.dirname(ARQ_DADOS), exist_ok=True)
+    with open(ARQ_DADOS, "w", encoding="utf-8") as fh:
+        json.dump(saida, fh, ensure_ascii=False, indent=1)
+    disp = sum(1 for a in anuncios if a["disponivel"])
+    print(f"\nTotal: {len(anuncios)} anúncios ({disp} disponíveis). Fontes ok: {len(fontes_ok)}/{len(status)}")
+
+
+if __name__ == "__main__":
+    main()
