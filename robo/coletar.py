@@ -469,6 +469,7 @@ def via_buscador(f, dominio, padrao):
             url = (res.get("url") or "").split("#")[0].split("?")[0]
             titulo = re.sub(r"\s*[\|\-–]\s*(OLX|Mercado Livre).*$", "", res.get("title") or "", flags=re.I)
             if not padrao.search(url) or url in vistos or not e_do_vitoria(titulo):
+                print(f"     ignorado ({dominio}): {url[:90]} | {titulo[:50]}")
                 continue
             vistos.add(url)
             m = PRECO_RE.search((res.get("content") or "") + " " + (res.get("title") or ""))
