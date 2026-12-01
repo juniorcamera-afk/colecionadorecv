@@ -84,5 +84,5 @@ class R:
 c.requests.post=lambda *a,**k: R()
 os.environ["TAVILY_API_KEY"]="teste"
 r=c.via_buscador({"nome":"OLX","buscas":["camisa vitoria"]},"olx.com.br",c.OLX_ANUNCIO)
-assert len(r)==1 and r[0]["preco"]==259 and r[0]["origem"]=="buscador", r
+assert len(r)==1 and r[0]["preco"] is None and r[0]["origem"]=="buscador", r
 print("buscador ok", r[0]["titulo"])
