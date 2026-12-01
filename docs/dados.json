@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/12/2026 às 07:46",
+ "atualizado_em": "01/12/2026 às 08:23",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "01/12/2026 07:46"
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 17,
-   "ultima_leitura": "01/12/2026 07:46"
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "01/12/2026 07:46"
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 8,
-   "ultima_leitura": "01/12/2026 07:46"
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 20,
-   "ultima_leitura": "01/12/2026 07:46"
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "01/12/2026 07:46"
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "Chanti Sports",
@@ -55,7 +55,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 7,
-   "ultima_leitura": "01/12/2026 07:46"
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "Arara de Jogo",
@@ -63,7 +63,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 10,
-   "ultima_leitura": "01/12/2026 07:46"
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "Atrox Casual Club",
@@ -71,7 +71,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "01/12/2026 07:46"
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "Originais do Fut",
@@ -79,7 +79,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/12/2026 07:46"
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -87,7 +87,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "01/12/2026 07:46"
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -95,7 +95,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "01/12/2026 07:46"
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "Futclassics",
@@ -103,7 +103,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/12/2026 07:46"
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "BK Camisas",
@@ -120,30 +120,28 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "01/12/2026 07:46"
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
-   "qtd": 76,
-   "ultima_leitura": "01/12/2026 00:10"
+   "estado": "ok",
+   "qtd": 75,
+   "ultima_leitura": "01/12/2026 08:23"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
-   "qtd": 4,
-   "ultima_leitura": "01/12/2026 00:06"
+   "estado": "ok",
+   "qtd": 2,
+   "ultima_leitura": "01/12/2026 08:23"
   }
  ],
  "buscador_uso": {
   "mes": "2026-12",
-  "creditos": 22
+  "creditos": 28
  },
  "anuncios": [
   {
@@ -398,7 +396,7 @@
    "url": "https://www.futclassics.com.br/product-page/vitoria-2018-home-11-erick",
    "preco": 229.9,
    "preco_de": null,
-   "foto": "",
+   "foto": "https://static.wixstatic.com/media/625184_33e212779fb74d56b45fe0c77379eec0~mv2.png/v1/fit/w_500,h_500,q_90/file.png",
    "disponivel": true,
    "ano": 2018,
    "tamanho": "",
@@ -1074,7 +1072,7 @@
    "url": "https://www.futclassics.com.br/product-page/vitoria-2009-home-9",
    "preco": 349.9,
    "preco_de": null,
-   "foto": "",
+   "foto": "https://static.wixstatic.com/media/625184_fa4b32abf4654265923b74fbe1563232~mv2.png/v1/fit/w_500,h_500,q_90/file.png",
    "disponivel": true,
    "ano": 2009,
    "tamanho": "",
@@ -1089,7 +1087,7 @@
    "url": "https://www.futclassics.com.br/product-page/vitoria-2018-home-9-bou",
    "preco": 249.9,
    "preco_de": null,
-   "foto": "",
+   "foto": "https://static.wixstatic.com/media/625184_86df2d0448384ad89422fe7c4780c70d~mv2.png/v1/fit/w_500,h_500,q_90/file.png",
    "disponivel": true,
    "ano": 2018,
    "tamanho": "",
@@ -1104,7 +1102,7 @@
    "url": "https://www.futclassics.com.br/product-page/vitoria-2024-copa-do-nordeste",
    "preco": 289.9,
    "preco_de": null,
-   "foto": "",
+   "foto": "https://static.wixstatic.com/media/625184_379c291a249f4b0e8f28feec50ad80a0~mv2.png/v1/fit/w_500,h_500,q_90/file.png",
    "disponivel": true,
    "ano": 2024,
    "tamanho": "",
@@ -1119,7 +1117,7 @@
    "url": "https://www.futclassics.com.br/product-page/vitoria-2024-home",
    "preco": 239.9,
    "preco_de": null,
-   "foto": "",
+   "foto": "https://static.wixstatic.com/media/625184_1616c57f9fd84080b9d8d2663061ecb5~mv2.png/v1/fit/w_500,h_500,q_90/file.png",
    "disponivel": true,
    "ano": 2024,
    "tamanho": "",
@@ -2051,7 +2049,7 @@
    "titulo": "Camisa do Vitoria de Jogo Dellerba,Número Pintado",
    "loja": "OLX",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/roupas/camisa-do-vitoria-de-jogo-dellerba-numero-pintado-1551350462",
-   "preco": 1499,
+   "preco": 1499.0,
    "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/59/594607107742095.webp",
    "disponivel": true,
@@ -2511,6 +2509,36 @@
    "visto_em": "2026-12-01"
   },
   {
+   "titulo": "Camisa Vitória Volt 2025 Home Copa Do Nordeste Original",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-volt-2025-home-copa-do-nordeste-original/up/MLBU3757998082",
+   "preco": null,
+   "preco_de": null,
+   "foto": "",
+   "disponivel": true,
+   "ano": 2025,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "desde": "2026-12-01",
+   "visto_em": "2026-12-01"
+  },
+  {
+   "titulo": "Camisa Futebol Iguaçu União Da Vitoria Pr Jogo Antiga ...",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-futebol-iguacu-uniao-da-vitoria-pr-jogo-antiga-1285/up/MLBU1403854246",
+   "preco": null,
+   "preco_de": null,
+   "foto": "",
+   "disponivel": true,
+   "ano": null,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "desde": "2026-12-01",
+   "visto_em": "2026-12-01"
+  },
+  {
    "titulo": "VITÓRIA M 2024-25",
    "loja": "Chanti Sports",
    "url": "https://www.chantisports.com.br/produtos/vitoria-m-2024-251/",
@@ -2869,7 +2897,7 @@
    "url": "https://www.futclassics.com.br/product-page/vitoria-2017-home-de-jogo-4-alan-costa",
    "preco": 289.9,
    "preco_de": null,
-   "foto": "",
+   "foto": "https://static.wixstatic.com/media/625184_e8979af0477a4a35ab26049a56cc5723~mv2.png/v1/fit/w_500,h_500,q_90/file.png",
    "disponivel": false,
    "ano": 2017,
    "tamanho": "",
