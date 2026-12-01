@@ -1,4 +1,4 @@
-"""Lê os posts do próprio @colecionadorecv marcados com #noticia1899 (Notícias) e #colecao1899 (Minha coleção),
+"""Lê os posts do próprio @colecionador_1899 marcados com #noticia1899 (Notícias) e #colecao1899 (Minha coleção),
 guarda uma cópia das fotos e gera as páginas do site: lista, página de cada item e o JSON da amostra da home."""
 import html, json, os, re, sys, unicodedata
 from datetime import datetime, timezone
@@ -91,7 +91,7 @@ def topo(secao, titulo, desc, canon, og, tipo="website", extra=""):
 '''
 
 
-RODAPE = '''<footer class="g"><div class="w"><a href="/">Voltar às camisas</a> · <a href="/termos.html">Termos e privacidade</a> · <a href="https://www.instagram.com/colecionadorecv/" target="_blank" rel="noopener">@colecionadorecv</a></div></footer>
+RODAPE = '''<footer class="g"><div class="w"><a href="/">Voltar às camisas</a> · <a href="/termos.html">Termos e privacidade</a> · <a href="https://www.instagram.com/colecionador_1899/" target="_blank" rel="noopener">@colecionador_1899</a></div></footer>
 </body></html>
 '''
 
