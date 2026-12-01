@@ -265,6 +265,11 @@ footer a{color:#fff}
   <div class="mais" id="mais" hidden><button type="button" id="maisbt">Ver mais camisas</button><small id="maistx"></small></div>
 </div></section>
 
+<section class="sec g" id="noticias" hidden><div class="w">
+  <div class="ttl"><h2>Notícias</h2><div class="ln"><span></span></div><p>O que o Colecionador 1899 anda contando no Instagram.</p></div>
+  <div class="grid" id="ngrid"></div>
+</div></section>
+
 <section class="sec g" id="insta" hidden><div class="w">
   <div class="ttl"><h2>Lojas no Instagram</h2><div class="ln"><span></span></div><p>Peças que lojas de colecionismo postaram agora. Chame a loja direto no perfil dela.</p></div>
   <div class="grid" id="igrid"></div>
@@ -396,6 +401,12 @@ fetch("instagram.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   $("igrid").innerHTML=ps.map(x=>`<a class="card${x.vendida?" sold":""}" href="${esc(x.link)}" target="_blank" rel="noopener"><div class="im"><div class="ph"><span>1899</span></div><img src="${esc(x.foto)}" alt="Post de @${esc(x.perfil)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="pr">${x.vendida?"Vendida":(x.preco?esc(brl(x.preco)):"Ver no perfil")}</span></div><div class="cb"><h3>@${esc(x.perfil)}</h3><p>Ver no Instagram</p></div></a>`).join("");
   $("insta").hidden=false;
   const m=document.querySelector(".menu");if(m&&!m.querySelector('[href="#insta"]'))m.insertAdjacentHTML("beforeend",'<a href="#insta">Instagram</a>');
+}).catch(()=>{});
+fetch("noticias.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
+  if(!d||!d.noticias||!d.noticias.length)return;
+  $("ngrid").innerHTML=d.noticias.slice(0,12).map(x=>`<a class="card" href="${esc(x.link)}" target="_blank" rel="noopener"><div class="im"><div class="ph"><span>1899</span></div>${x.foto?`<img src="${esc(x.foto)}" alt="${esc(x.titulo)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}</div><div class="cb"><h3>${esc(x.titulo)}</h3><p>${esc(x.resumo)}</p></div></a>`).join("");
+  $("noticias").hidden=false;
+  const m=document.querySelector(".menu");if(m&&!m.querySelector('[href="#noticias"]'))m.insertAdjacentHTML("beforeend",'<a href="#noticias">Notícias</a>');
 }).catch(()=>{});
 }
 </script>
