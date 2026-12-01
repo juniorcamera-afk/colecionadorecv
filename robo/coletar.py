@@ -49,7 +49,9 @@ OUTROS_CLUBES = [
 
 
 def e_do_vitoria(titulo, texto_extra=""):
-    t = " " + normalizar(titulo) + " "
+    t = " " + re.sub(r"[\u2010-\u2015\-]+", "-", normalizar(titulo)) + " "
+    if re.search(r"vitoria\s*-\s*es\b|vitoria\s*\(es\)", t):
+        return False
     if "vitoria" not in t and "victoria" not in t:
         return False
     tudo = t + " " + normalizar(texto_extra)
