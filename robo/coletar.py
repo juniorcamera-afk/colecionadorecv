@@ -366,10 +366,41 @@ def token_mercadolivre():
     return r.json().get("access_token")
 
 
+def ler_mercadolivre_site(f):
+    """Sem chave da API: lê as páginas de busca públicas (lista.mercadolivre.com.br)."""
+    itens, vistos = [], set()
+    for termo in f.get("buscas", []):
+        url = "https://lista.mercadolivre.com.br/" + quote_plus(normalizar(termo)).replace("+", "-")
+        texto = baixar(url)
+        achou = 0
+        for p in produtos_jsonld(texto):
+            a = de_jsonld(f["nome"], p, url)
+            if a["titulo"] and a["url"] not in vistos and e_do_vitoria(a["titulo"]):
+                vistos.add(a["url"]); itens.append(a); achou += 1
+        if not achou:
+            # Formato alternativo: cartões "poly-card" com título, link e preço
+            for bloco in re.findall(r'<li class="ui-search-layout__item.*?</li>', texto, re.S)[:60]:
+                m = re.search(r'<a[^>]+href="(https://[^"]+)"[^>]*>([^<]{6,200})</a>', bloco)
+                if not m:
+                    continue
+                link, titulo = m.group(1).split("#")[0], html.unescape(m.group(2))
+                preco = re.search(r'andes-money-amount__fraction[^>]*>([\d\.]+)<', bloco)
+                foto = re.search(r'<img[^>]+(?:data-src|src)="(https://http2\.mlstatic[^"]+)"', bloco)
+                if link in vistos or not e_do_vitoria(titulo):
+                    continue
+                vistos.add(link)
+                itens.append(anuncio(f["nome"], titulo, link, preco.group(1) if preco else None, None,
+                                     foto.group(1) if foto else "", True))
+        time.sleep(3)
+    if not itens:
+        raise RuntimeError("página do Mercado Livre sem anúncios legíveis (provável bloqueio)")
+    return itens
+
+
 def ler_mercadolivre(f):
     token = token_mercadolivre()
     if not token:
-        raise RuntimeError("aguardando as chaves do Mercado Livre")
+        return ler_mercadolivre_site(f)
     itens, vistos = [], set()
     for termo in f.get("buscas", []):
         for inicio in (0, 50, 100):
