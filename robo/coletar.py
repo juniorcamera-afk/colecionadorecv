@@ -542,8 +542,9 @@ def via_buscador(f, dominio, padrao):
                 print(f"     ignorado ({dominio}): {url[:90]} | {titulo[:50]}")
                 continue
             vistos.add(url)
-            m = PRECO_RE.search((res.get("content") or "") + " " + (res.get("title") or ""))
-            itens.append(anuncio(f["nome"], titulo, url, m.group(1) if m else None, None, "", True, "buscador"))
+            # o resumo do buscador costuma trazer parcelas ou preços de outros anúncios da página,
+            # então o preço fica em branco ("Ver preço") para não mostrar valor errado
+            itens.append(anuncio(f["nome"], titulo, url, None, None, "", True, "buscador"))
         time.sleep(1)
     return itens
 
