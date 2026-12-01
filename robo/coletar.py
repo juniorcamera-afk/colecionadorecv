@@ -453,6 +453,10 @@ def via_buscador(f, dominio, padrao):
     chave = os.environ.get("TAVILY_API_KEY")
     if not chave:
         return None
+    # Cota grátis do buscador: 1.000 por mês. Usa só 2 rodadas por dia (6h e 18h) ou quando rodar na mão.
+    hora = datetime.now(FUSO).hour
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and hora not in (6, 18):
+        raise RuntimeError("buscador só roda às 6h e às 18h (cota grátis)")
     itens, vistos = [], set()
     for termo in f.get("buscas", []):
         r = requests.post("https://api.tavily.com/search", timeout=40,
