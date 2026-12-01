@@ -60,7 +60,7 @@ print("olx ok", r[0]["titulo"])
 agora = datetime(2026, 12, 1, 6, tzinfo=c.FUSO)
 antigos = [{"titulo": "Velha", "loja": "Brechó FC", "url": "https://brechofc.com/products/velha", "preco": 100, "disponivel": True, "desde": "2026-11-20"},
            {"titulo": "Vitória 2013 M", "loja": "Brechó FC", "url": "https://brechofc.com/products/vitoria", "preco": 199.9, "disponivel": True, "desde": "2026-11-01", "foto": "f.jpg"},
-           {"titulo": "OLX velha", "loja": "OLX", "url": "https://olx/9", "preco": 50, "disponivel": True, "desde": "2026-11-01"}]
+           {"titulo": "OLX velha", "loja": "OLX", "url": "https://sp.olx.com.br/x/camisa-vitoria-1234567890", "preco": 50, "disponivel": True, "desde": "2026-11-01"}]
 novos = {"Brechó FC": c.ler_shopify({"nome": "Brechó FC", "site": "https://brechofc.com"})}
 j = {chave: a for a in c.juntar(antigos, novos, {"Brechó FC"}, agora) for chave in [a["titulo"]]}
 assert j["Velha"]["disponivel"] is False and j["Velha"]["vendida_em"] == "2026-12-01"
