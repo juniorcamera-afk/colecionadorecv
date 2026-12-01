@@ -411,8 +411,8 @@ fetch("instagram.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   const posts=(d.posts||[]).filter(x=>x.foto&&x.link);
   const comPost=new Set(posts.map(x=>x.perfil));
   const lojas=Object.entries(d.perfis).filter(([u,v])=>v.status==="ok"&&(v.bio_vitoria||comPost.has(u))).map(([u,v])=>({u,nome:v.nome||u,seg:v.seguidores||0,foto:v.foto||""})).sort((a,b)=>b.seg-a.seg);
-  if(!lojas.length&&!posts.length)return;
-  const ps=posts.sort((a,b)=>(a.vendida?1:0)-(b.vendida?1:0)||(b.data||"").localeCompare(a.data||"")).slice(0,24);
+  if(!lojas.length)return;
+  const top=new Set(lojas.slice(0,30).map(l=>l.u));const ps=posts.filter(p=>top.has(p.perfil)).sort((a,b)=>(a.vendida?1:0)-(b.vendida?1:0)||(b.data||"").localeCompare(a.data||"")).slice(0,24);
   $("igrid").innerHTML=ps.map(x=>`<a class="card${x.vendida?" sold":""}" href="${esc(x.link)}" target="_blank" rel="noopener"><div class="im"><div class="ph"><span>1899</span></div><img src="${esc(x.foto)}" alt="Post de @${esc(x.perfil)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="pr">${x.vendida?"Vendida":(x.preco?esc(brl(x.preco)):"Ver no perfil")}</span></div><div class="cb"><h3>@${esc(x.perfil)}</h3><p>Ver no Instagram</p></div></a>`).join("");
   const fmt=n=>n>=1000?(n/1000).toFixed(n>=10000?0:1).replace(".",",")+" mil":String(n);
   const lk=l=>`https://www.instagram.com/${encodeURIComponent(l.u)}/`;
