@@ -267,7 +267,7 @@ def de_jsonld(loja, p, base):
     if isinstance(foto, list):
         foto = foto[0] if foto else ""
     if isinstance(foto, dict):
-        foto = foto.get("url", "")
+        foto = foto.get("url") or foto.get("contentUrl") or ""
     url = p.get("url") or o.get("url") or p.get("@id") or base
     return anuncio(loja, p.get("name", ""), urljoin(base, url), preco, None, foto or "", disponivel)
 
@@ -329,6 +329,9 @@ def ler_wix(f):
         if prods:
             a = de_jsonld(f["nome"], prods[0], loc)
             a["url"] = loc
+            if not a["foto"]:
+                og = re.search(r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"', texto)
+                a["foto"] = html.unescape(og.group(1)) if og else ""
             if e_do_vitoria(a["titulo"]):
                 itens.append(a)
         time.sleep(1)

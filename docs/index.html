@@ -328,7 +328,11 @@ const card=(a,big)=>{
     ${flag}<span class="pr">${a.preco?esc(brl(a.preco)):"Ver preço"}${de&&a.disponivel?`<s>${esc(brl(de))}</s>`:""}</span></div>
    <div class="cb"><h3>${esc(a.titulo)}</h3><p>${esc(sub)}</p></div></a>`;
 };
-const fix=root=>root.querySelectorAll(".im img").forEach(i=>i.addEventListener("error",()=>i.remove(),{once:true}));
+// se a loja bloquear a foto, tenta de novo por um espelho público de imagens; se falhar de novo, mostra o fundo provisório
+const fix=root=>root.querySelectorAll(".im img").forEach(i=>i.addEventListener("error",function f(){
+  if(!i.dataset.esp){i.dataset.esp=1;i.src="https://images.weserv.nl/?w=800&url="+encodeURIComponent(i.src.replace(/^https?:\/\//,""));}
+  else{i.removeEventListener("error",f);i.remove();}
+}));
 
 const render=()=>{
   const q=norm($("q").value.trim()),tm=$("tam").value,o=$("ord").value;st.v=$("vend").checked;
