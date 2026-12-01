@@ -50,7 +50,7 @@ def normalizar(txt):
 OUTROS_CLUBES = [
     "setubal", "guimaraes", "vitoria sc", "vitoria sport", "espirito santo", "vitoria-es", "vitoria es ",
     "vitoria (es)", "capixaba", "conquista", "porto vitoria", "tabocas", "vitoria fc", "vitoria futebol clube",
-    "santo antao",
+    "santo antao", "rio branco",
 ]
 
 

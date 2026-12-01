@@ -115,7 +115,7 @@ nav.fix{position:sticky;top:0;z-index:30}
 .ttl p{color:var(--mut);margin:12px auto 0;max-width:56ch}
 
 .tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 22px;margin-bottom:26px}
-.tab{border:0;background:none;padding:8px 2px;font:600 14px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#444;cursor:pointer;border-bottom:2px solid transparent}
+.tab{flex:0 0 auto;border:0;background:none;padding:8px 2px;white-space:nowrap;font:600 14px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#444;cursor:pointer;border-bottom:2px solid transparent}
 .tab.on{color:var(--red);border-color:var(--red)}
 .tab small{color:#9b9b9b;font-family:Inter,sans-serif;margin-left:3px}
 
@@ -138,9 +138,18 @@ nav.fix{position:sticky;top:0;z-index:30}
 .sold .pr{background:#555}
 
 .tools{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:26px}
-input,select{font:16px Inter,sans-serif;height:44px;border:1px solid #cfcfcf;background:#fff;color:var(--ink);padding:0 14px}
+input,select{font:16px Inter,sans-serif;height:44px;border:1px solid #cfcfcf;border-radius:2px;background:#fff;color:var(--ink);padding:0 14px;transition:border-color .2s}
+input:hover,select:hover,.chk:hover{border-color:#8c8c8c}
+select{appearance:none;padding-right:38px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23dc0f2c' stroke-width='2'%3E%3Cpath d='m1 1 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center;cursor:pointer}
 input{flex:1 1 260px;max-width:420px}
 input:focus-visible,select:focus-visible,.tab:focus-visible,.btn:focus-visible,.card:focus-visible,.arr:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--vivo);outline-offset:3px}
+::selection{background:var(--red);color:#fff}
+html{accent-color:var(--red);scrollbar-color:#9b9b9b #f0f0f0}
+.mais{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:38px}
+.mais button{display:inline-flex;align-items:center;gap:12px;height:52px;padding:0 30px;border:2px solid var(--blk);background:#fff;color:var(--blk);font:600 15px/1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.12em;cursor:pointer;transition:background .2s,color .2s}
+.mais button:hover{background:var(--blk);color:#fff}
+.mais small{color:var(--mut);font-size:13px}
 .chk{display:flex;align-items:center;gap:8px;height:44px;padding:0 12px;border:1px solid #cfcfcf;font-size:15px;cursor:pointer;white-space:nowrap}
 .chk input{height:18px;width:18px;flex:none;accent-color:var(--red)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:30px 16px}
@@ -150,8 +159,8 @@ input:focus-visible,select:focus-visible,.tab:focus-visible,.btn:focus-visible,.
 .band{margin-top:clamp(50px,7vw,90px);background:var(--blk);color:#fff;padding-block:clamp(40px,5vw,64px)}
 .band .ttl h2{color:#fff}
 .band .ttl p{color:#bdbdbd}
-.lst{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1px;background:#262626;border:1px solid #262626}
-.lst a,.lst div{background:var(--blk);padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.lst{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));border-top:1px solid #262626;border-left:1px solid #262626}
+.lst a,.lst div{background:var(--blk);border-right:1px solid #262626;border-bottom:1px solid #262626;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
 .lst a:hover{background:#1a1a1a}
 .lst small{display:block;color:#8c8c8c;font-size:13px}
 .lst b{font:700 24px/1 Oswald,sans-serif;color:var(--red)}
@@ -193,7 +202,8 @@ footer a{color:#fff}
  .feat{grid-template-columns:minmax(0,1fr)}.feat .card:nth-child(3){display:flex}
  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 10px}
  .cb h3{font-size:15px}.pr{font-size:17px}.pr s{display:none}
- .tabs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}
+ .tabs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px;gap:4px 20px}
+ .tools{display:grid;grid-template-columns:1fr 1fr;gap:8px}.tools input{grid-column:1/-1;max-width:none}.tools select{width:100%;min-width:0}.tools .chk{grid-column:1/-1;justify-content:center}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sl{transition:none}.im img{transition:none}}
 </style>
@@ -226,7 +236,7 @@ footer a{color:#fff}
 <div class="num" id="num"></div>
 
 <section class="sec g" id="destaques"><div class="w">
-  <div class="ttl"><h2>Destaques do garimpo</h2><div class="ln"><span></span></div><p>As peças mais raras anunciadas agora nas lojas.</p></div>
+  <div class="ttl"><h2>Destaques do garimpo</h2><div class="ln"><span></span></div><p>As peças originais de maior valor anunciadas agora.</p></div>
   <div class="feat" id="feat"></div>
 </div></section>
 
@@ -242,6 +252,7 @@ footer a{color:#fff}
   <p class="note">Os links abrem o anúncio no site de quem vende. Não vendemos nada e não intermediamos compras. <a href="#aviso">Saiba mais</a></p>
   <p class="count" id="count"></p>
   <div class="grid" id="grid"></div>
+  <div class="mais" id="mais" hidden><button type="button" id="maisbt">Ver mais camisas</button><small id="maistx"></small></div>
 </div></section>
 
 <section class="band g" id="lojas"><div class="w">
@@ -281,7 +292,7 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const brl=v=>v==null?"":v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 const norm=s=>String(s??"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 const TABS=[["","Todas",()=>true],["80","Anos 80",a=>a.ano>=1900&&a.ano<1990],["90","Anos 90",a=>a.ano>=1990&&a.ano<2000],["00","Anos 2000",a=>a.ano>=2000&&a.ano<2010],["10","Anos 2010",a=>a.ano>=2010&&a.ano<2020],["20","Atuais",a=>a.ano>=2020],["jogo","De jogo",a=>/jogo|jogador/i.test(a.tipo||"")]];
-const st={tab:"",v:false};
+const PAG=24;const RETRO=/retr[oô]|r[eé]plica|inspirad|tailandes|1:1|n[aã]o original|similar/i;const st={tab:"",v:false,n:PAG};
 let D={anuncios:[],fontes:[]},FIRST="";
 const dias=d=>d?Math.floor((Date.now()-new Date(d+"T06:00:00-03:00"))/864e5):999;
 
@@ -305,7 +316,7 @@ const hero=$("topo");hero.addEventListener("mouseenter",()=>clearInterval(timer)
 let tx=null;hero.addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});
 hero.addEventListener("touchend",e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>40){go(cur+(d<0?1:-1));play()}tx=null});
 refazDots();go(0);play();
-document.querySelectorAll("[data-era]").forEach(b=>b.addEventListener("click",()=>{st.tab=b.dataset.era;render()}));
+document.querySelectorAll("[data-era]").forEach(b=>b.addEventListener("click",()=>{st.tab=b.dataset.era;st.n=PAG;render()}));
 
 const card=(a,big)=>{
   const novo=a.disponivel&&a.desde>FIRST&&dias(a.desde)<=5;
@@ -326,21 +337,23 @@ const render=()=>{
   r.sort({novo:(a,b)=>(b.disponivel-a.disponivel)||String(b.desde).localeCompare(String(a.desde))||(a.ano||9999)-(b.ano||9999),
     p:(a,b)=>(a.preco??1e9)-(b.preco??1e9),P:(a,b)=>(b.preco??-1)-(a.preco??-1),a:(a,b)=>(a.ano||9999)-(b.ano||9999)}[o]);
   $("count").textContent=`${r.length} ${r.length===1?"camisa":"camisas"}`;
-  $("grid").innerHTML=r.length?r.map(a=>card(a)).join(""):`<div class="empty">Nenhuma camisa nessa seleção agora.</div>`;fix($("grid"));
+  const vis=r.slice(0,st.n);
+  $("grid").innerHTML=r.length?vis.map(a=>card(a)).join(""):`<div class="empty">Nenhuma camisa nessa seleção agora. Tente outra época ou limpe a busca.</div>`;fix($("grid"));
+  $("mais").hidden=r.length<=st.n;$("maistx").textContent=`Mostrando ${vis.length} de ${r.length}`;
   [...$("tabs").children].forEach(b=>{b.classList.toggle("on",b.dataset.t===st.tab);b.setAttribute("aria-selected",b.dataset.t===st.tab)});
 };
 
 const montar=d=>{
   D=d;const A=d.anuncios,disp=A.filter(a=>a.disponivel);
   FIRST=A.map(a=>a.desde||"").filter(Boolean).sort()[0]||"";
-  const precos=disp.map(a=>a.preco).filter(Boolean),anos=disp.map(a=>a.ano).filter(Boolean);
+  const precos=disp.map(a=>a.preco).filter(Boolean),anos=disp.filter(a=>!RETRO.test(a.titulo)).map(a=>a.ano).filter(Boolean);
   $("vivo").textContent=disp.length;
   $("num").innerHTML=[[disp.length,"anúncios ativos"],[d.fontes.length,"lojas acompanhadas"],[anos.length?Math.min(...anos):"—","a mais antiga"],[precos.length?brl(Math.min(...precos)).replace(",00",""):"—","a partir de"]]
     .map(([b,s])=>`<div><b>${String(b).startsWith("R$")?"<small>R$</small>"+esc(String(b).replace(/^R\$\s?/,"")):esc(b)}</b><span>${s}</span></div>`).join("");
-  const feat=[...disp].sort((a,b)=>(!!b.foto-!!a.foto)||(/jogo|jogador/i.test(b.tipo||"")-/jogo|jogador/i.test(a.tipo||""))||(a.ano||9999)-(b.ano||9999)).slice(0,3);
+  const feat=disp.filter(a=>!RETRO.test(a.titulo)&&a.preco).sort((a,b)=>(!!b.foto-!!a.foto)||(b.preco-a.preco)).slice(0,3);
   $("feat").innerHTML=feat.map(a=>card(a,1)).join("");fix($("feat"));
   $("tabs").innerHTML=TABS.map(([k,n,f])=>{const c=disp.filter(f).length;return c||!k?`<button class="tab" type="button" role="tab" data-t="${k}">${n}<small>${c}</small></button>`:""}).join("");
-  $("tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){st.tab=b.dataset.t;render()}});
+  $("tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){st.tab=b.dataset.t;st.n=PAG;render()}});
   const tams=["PP","P","M","G","GG","XG","EG","EXG","Infantil"].filter(t=>A.some(a=>a.tamanho===t));
   $("tam").insertAdjacentHTML("beforeend",tams.map(t=>`<option>${esc(t)}</option>`).join(""));
   $("lst").innerHTML=d.fontes.map(f=>{const n=A.filter(a=>a.loja===f.nome&&a.disponivel).length;
@@ -348,7 +361,8 @@ const montar=d=>{
     const inn=`<span>${esc(f.nome)}<small>${esc(s)}</small></span><b>${n}</b>`;
     return f.site?`<a href="${esc(f.site)}" target="_blank" rel="noopener">${inn}</a>`:`<div>${inn}</div>`}).join("");
   $("upd").textContent="Atualizado em "+(d.atualizado_em||"");
-  ["q","tam","ord","vend"].forEach(id=>$(id).addEventListener("input",render));
+  ["q","tam","ord","vend"].forEach(id=>$(id).addEventListener("input",()=>{st.n=PAG;render()}));
+  $("maisbt").addEventListener("click",()=>{st.n+=PAG;render()});
   render();
 };
 
