@@ -580,6 +580,10 @@
    "status": "ok",
    "nome": "Donfut_store reserva",
    "lido_em": "2026-12-01"
+  },
+  "camisasaoeternas": {
+   "status": "erro",
+   "motivo": "(#4) Application request limit reached"
   }
  },
  "posts": [
@@ -593,6 +597,6 @@
    "vendida": true
   }
  ],
- "cursor": 120,
- "atualizado": "2026-12-01 14:07"
+ "cursor": 240,
+ "atualizado": "2026-12-01 14:23"
 }
