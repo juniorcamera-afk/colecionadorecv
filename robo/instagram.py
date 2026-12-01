@@ -41,7 +41,7 @@ def meu_id(tok):
 
 
 def ler_perfil(tok, ig, usuario):
-    campos = ("business_discovery.username(%s){username,name,media.limit(30)"
+    campos = ("business_discovery.username(%s){username,name,biography,followers_count,profile_picture_url,media.limit(30)"
               "{caption,media_url,thumbnail_url,permalink,timestamp,media_type,children{media_url}}}" % usuario)
     r = requests.get(f"{API}/{ig}", params={"fields": campos, "access_token": tok}, timeout=40)
     if r.status_code != 200:
@@ -77,7 +77,9 @@ def main():
             if cod in (4, 17, 32, 613):          # limite da Meta: para e continua na próxima rodada
                 print("limite da Meta atingido; paro por aqui"); break
             continue
-        st.update(status="ok", nome=info.get("name") or u, lido_em=agora.strftime("%Y-%m-%d"))
+        st.update(status="ok", nome=info.get("name") or u, lido_em=agora.strftime("%Y-%m-%d"),
+                  bio=(info.get("biography") or "")[:200], seguidores=info.get("followers_count"), foto=info.get("profile_picture_url") or "",
+                  bio_vitoria=bool(VITORIA.search(normalizar(info.get("biography") or ""))))
         for m in (info.get("media") or {}).get("data", []):
             leg = m.get("caption") or ""
             quando = datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00"))
