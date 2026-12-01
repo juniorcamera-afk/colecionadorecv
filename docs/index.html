@@ -6,7 +6,7 @@
 <title>Colecionador ECV</title>
 <meta name="description" content="Buscador de anúncios de camisas do Esporte Clube Vitória nas lojas de colecionismo. Não vendemos nada: só levamos você até o anúncio original.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE  site de clube esportivo: energia de campanha, títulos fortes, nada de enfeite infantil
    IDEA   capa de campanha que gira sozinha com modelos vestindo os mantos, faixa de menu inclinada, vitrine por abas
@@ -14,7 +14,7 @@
    COLOUR preto, branco, vermelho Vitória #E4002B nas faixas e botões
    TYPE   Oswald (condensada, maiúscula, de esporte) + Inter
    LAYOUT carrossel no topo, faixa vermelha com logo em bloco inclinado, destaques, vitrine com abas, lojas, rodapé */
-:root{--red:#e4002b;--red2:#b10022;--blk:#0b0b0b;--ink:#141414;--mut:#6b6b6b;--line:#e3e3e3;--bg:#fff;--soft:#f4f4f4}
+:root{--red:#ff1238;--red2:#d4002a;--hot:linear-gradient(100deg,#ff1238 0%,#ff4d2e 100%);--blk:#0b0b0b;--ink:#141414;--mut:#6b6b6b;--line:#e3e3e3;--bg:#fff;--soft:#f4f4f4}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -32,19 +32,29 @@ img{max-width:100%;display:block}
 .sl .bg b{position:absolute;right:-1vw;bottom:-4vw;font:700 clamp(160px,30vw,440px)/.8 Oswald,sans-serif;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.12)}
 .sl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 20%}
 .sl::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.35) 45%,transparent 70%)}
-.sl .tx{position:absolute;z-index:2;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;padding:56px 0 110px}
-.sl h1,.sl h2{margin:0;font:700 clamp(36px,min(6.4vw,9svh),84px)/.95 Oswald,sans-serif;text-transform:uppercase;max-width:11ch}
-.sl h1 em,.sl h2 em{font-style:normal;color:var(--red)}
-.sl p{max-width:42ch;color:#e6e6e6;margin:14px 0 24px;font-size:17px}
-.btn{display:inline-flex;align-items:center;height:48px;padding:0 28px;background:var(--red);color:#fff;font:600 15px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
-.btn:hover{background:var(--red2)}
-.btn.o{background:#fff;color:var(--blk)}
+.sl .tx{position:absolute;z-index:2;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;padding:48px max(5vw,76px) 84px}
+.sl .tx>.w{width:100%}
+.sl h1,.sl h2{margin:0;font:400 clamp(44px,min(7.2vw,11vh),104px)/.9 Anton,Oswald,sans-serif;text-transform:uppercase;letter-spacing:.005em;max-width:12ch;text-shadow:0 6px 40px rgba(0,0,0,.45)}
+.sl h1 em,.sl h2 em{font-style:normal;background:var(--hot);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(255,30,60,.55))}
+.sl p{max-width:40ch;color:#fff;opacity:.92;margin:18px 0 26px;font:500 clamp(15px,1.25vw,18px)/1.5 Inter,sans-serif}
+.kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;padding:7px 14px 7px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(255,255,255,.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font:600 12px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.kick i{width:8px;height:8px;border-radius:50%;background:#ff1238;box-shadow:0 0 0 4px rgba(255,18,56,.25),0 0 14px #ff1238;animation:pul 1.8s infinite}
+@keyframes pul{50%{box-shadow:0 0 0 7px rgba(255,18,56,0),0 0 14px #ff1238}}
+.sl.on .kick,.sl.on h1,.sl.on h2,.sl.on p,.sl.on .btn{animation:sobe .8s cubic-bezier(.2,.7,.2,1) both}
+.sl.on h1,.sl.on h2{animation-delay:.08s}.sl.on p{animation-delay:.18s}.sl.on .btn{animation-delay:.28s}
+@keyframes sobe{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 30px;background:var(--hot);box-shadow:0 10px 30px rgba(255,18,56,.35);transition:transform .2s,box-shadow .2s;color:#fff;font:600 15px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(255,18,56,.5)}
+.sl .btn::after{content:"→";font-family:Inter,sans-serif}
+.btn.o{background:#fff;color:var(--blk);box-shadow:0 10px 30px rgba(0,0,0,.3)}
 .arr{position:absolute;z-index:3;top:50%;transform:translateY(-50%);width:44px;height:64px;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px;cursor:pointer}
 .arr:hover{background:var(--red)}
 .arr.l{left:0}.arr.r{right:0}
-.dots{position:absolute;z-index:3;left:50%;transform:translateX(-50%);bottom:76px;display:flex;gap:8px}
-.dots button{width:28px;height:4px;border:0;padding:0;background:rgba(255,255,255,.4);cursor:pointer}
-.dots button.on{background:var(--red)}
+.dots{position:absolute;z-index:3;left:50%;transform:translateX(-50%);bottom:28px;display:flex;gap:8px}
+.dots button{position:relative;overflow:hidden;width:24px;height:4px;border:0;border-radius:4px;padding:0;background:rgba(255,255,255,.35);cursor:pointer;transition:width .4s}
+.dots button.on{width:60px}
+.dots button.on::after{content:"";position:absolute;inset:0;background:var(--hot);transform-origin:left;animation:enche 5.5s linear both}
+@keyframes enche{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 
 /* faixa do menu, sobreposta à base do carrossel */
 .strip{position:relative;z-index:4;margin-top:-56px;display:flex;align-items:stretch;height:56px}
@@ -129,10 +139,11 @@ footer a{color:#fff}
 @media(max-width:600px){
  .hero{height:78svh;min-height:520px}
  .sl::after{background:linear-gradient(0deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.72) 38%,rgba(0,0,0,.2) 62%,transparent 80%)}
- .sl .tx{align-items:flex-end;padding:40px 0 96px}
+ .sl .tx{align-items:flex-end;padding:40px 20px 96px}
  .sl img{object-position:80% 20%}
  .sl p{font-size:15px;margin:10px 0 18px}
- .arr{display:none}.dots{bottom:70px}
+ .arr{display:none}.dots{bottom:30px}
+ .sl .tx{padding-bottom:64px}
  .strip{height:50px;margin-top:-50px}
  .logo{font-size:18px;padding-right:26px}.logo b{font-size:15px}
  .menu{font-size:13px;gap:16px;padding-left:34px;justify-content:flex-end}.menu a:not(.m1){display:none}
@@ -148,17 +159,17 @@ footer a{color:#fff}
 <body>
 <header class="hero" id="topo" aria-roledescription="carrossel">
   <div class="sl on" data-img="img/slide1.jpg" style="--c1:#6b0016"><div class="bg"><b>1899</b></div>
-    <div class="tx g"><div class="w"><h1>Vista a <em>história</em> do Leão</h1><p>Os anúncios de camisas do Vitória das lojas de colecionismo do Brasil, reunidos num lugar só para facilitar a sua busca.</p><a class="btn" href="#vitrine">Ver camisas</a></div></div></div>
+    <div class="tx g"><div class="w"><span class="kick"><i></i>Garimpo diário</span><h1>Vista a <em>história</em> do Leão</h1><p>Os anúncios de camisas do Vitória das lojas de colecionismo do Brasil, reunidos num lugar só para facilitar a sua busca.</p><a class="btn" href="#vitrine">Ver camisas</a></div></div></div>
   <div class="sl" data-img="img/slide2.jpg" style="--c1:#4a0010"><div class="bg"><b>1999</b></div>
-    <div class="tx g"><div class="w"><h2>Os anos 90 <em>voltaram</em></h2><p>Os mantos que marcaram época, de Dell'erba a Topper, garimpados todo dia.</p><a class="btn" href="#vitrine" data-era="90">Anos 90</a></div></div></div>
+    <div class="tx g"><div class="w"><span class="kick"><i></i>Era Dell'erba e Topper</span><h2>Os anos 90 <em>voltaram</em></h2><p>Os mantos que marcaram época, de Dell'erba a Topper, garimpados todo dia.</p><a class="btn" href="#vitrine" data-era="90">Anos 90</a></div></div></div>
   <div class="sl" data-img="img/slide3.jpg" style="--c1:#5c0014"><div class="bg"><b>DE JOGO</b></div>
-    <div class="tx g"><div class="w"><h2>Camisa <em>de jogo</em></h2><p>Com número, nome e história. Direto do vestiário para a sua coleção.</p><a class="btn" href="#vitrine" data-era="jogo">Ver camisas de jogo</a></div></div></div>
+    <div class="tx g"><div class="w"><span class="kick"><i></i>Direto do vestiário</span><h2>Camisa <em>de jogo</em></h2><p>Com número, nome e história. Direto do vestiário para a sua coleção.</p><a class="btn" href="#vitrine" data-era="jogo">Ver camisas de jogo</a></div></div></div>
   <div class="sl" data-img="img/slide4.jpg" style="--c1:#3d000c"><div class="bg"><b>ECV</b></div>
-    <div class="tx g"><div class="w"><h2>Cada um com <em>seu manto</em></h2><p>Das listradas clássicas às de hoje. A lista se atualiza sozinha de 2 em 2 horas.</p><a class="btn o" href="#vitrine">Ver todas as épocas</a></div></div></div>
+    <div class="tx g"><div class="w"><span class="kick"><i></i>Todas as épocas</span><h2>Cada um com <em>seu manto</em></h2><p>Das listradas clássicas às de hoje. A lista se atualiza sozinha de 2 em 2 horas.</p><a class="btn o" href="#vitrine">Ver todas as épocas</a></div></div></div>
   <div class="sl" data-img="img/slide5.jpg" style="--c1:#55000f"><div class="bg"><b>MANTO</b></div>
-    <div class="tx g"><div class="w"><h2>Coleção <em>450 anos</em></h2><p>O manto que celebrou os 450 anos de Salvador e outras raridades, garimpadas todo dia.</p><a class="btn" href="#vitrine" data-era="90">Anos 90</a></div></div></div>
+    <div class="tx g"><div class="w"><span class="kick"><i></i>Edição histórica</span><h2>Coleção <em>450 anos</em></h2><p>O manto que celebrou os 450 anos de Salvador e outras raridades, garimpadas todo dia.</p><a class="btn" href="#vitrine" data-era="90">Anos 90</a></div></div></div>
   <div class="sl" data-img="img/slide6.jpg" style="--c1:#470010"><div class="bg"><b>LEÃO</b></div>
-    <div class="tx g"><div class="w"><h2>De pai <em>pra filho</em></h2><p>Camisa do Vitória passa de geração em geração. Ache a sua e a de quem vem depois.</p><a class="btn" href="#vitrine">Ver camisas</a></div></div></div>
+    <div class="tx g"><div class="w"><span class="kick"><i></i>Geração Leão</span><h2>De pai <em>pra filho</em></h2><p>Camisa do Vitória passa de geração em geração. Ache a sua e a de quem vem depois.</p><a class="btn" href="#vitrine">Ver camisas</a></div></div></div>
   <button class="arr l" type="button" aria-label="Anterior">‹</button>
   <button class="arr r" type="button" aria-label="Próxima">›</button>
   <div class="dots" role="tablist" aria-label="Escolher imagem"></div>
