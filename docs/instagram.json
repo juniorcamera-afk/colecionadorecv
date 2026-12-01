@@ -1,0 +1,706 @@
+{
+ "perfis": {
+  "sportynetbrasil": {
+   "status": "ok",
+   "nome": "SportyNet",
+   "lido_em": "2026-12-01"
+  },
+  "varalacervo": {
+   "status": "ok",
+   "nome": "Varal Acervo",
+   "lido_em": "2026-12-01"
+  },
+  "futebolinterativobr": {
+   "status": "ok",
+   "nome": "Futebol Interativo | A Faculdade do Futebol",
+   "lido_em": "2026-12-01"
+  },
+  "mantoalvirrubro": {
+   "status": "ok",
+   "nome": "Manto Alvirrubro | Camisas Antigas e atuais do Náutico",
+   "lido_em": "2026-12-01"
+  },
+  "camisaquecontaofc": {
+   "status": "ok",
+   "nome": "Camisa Que Conta | Futebol Mundial",
+   "lido_em": "2026-12-01"
+  },
+  "futuroscraquessa": {
+   "status": "ok",
+   "nome": "ESCOLINHA DE FUTEBOL ⚽︎",
+   "lido_em": "2026-12-01"
+  },
+  "brechomarsalla": {
+   "status": "ok",
+   "nome": "Marsalla Brechó.",
+   "lido_em": "2026-12-01"
+  },
+  "museu_vivo_do_garimpo": {
+   "status": "ok",
+   "nome": "#Mucugê #histórias#diamantes #bahia.",
+   "lido_em": "2026-12-01"
+  },
+  "centraldascamisasfut": {
+   "status": "ok",
+   "nome": "Central das Camisas",
+   "lido_em": "2026-12-01"
+  },
+  "raracamisa": {
+   "status": "ok",
+   "nome": "Rara Camisa - Sempre Original",
+   "lido_em": "2026-12-01"
+  },
+  "olivercamisas": {
+   "status": "ok",
+   "nome": "Oliver Camisas Futebol",
+   "lido_em": "2026-12-01"
+  },
+  "bedstuy_brecho": {
+   "status": "ok",
+   "nome": "Bedstuy Brechó",
+   "lido_em": "2026-12-01"
+  },
+  "reliquiaf.c": {
+   "status": "ok",
+   "nome": "Relíquia F.C.",
+   "lido_em": "2026-12-01"
+  },
+  "sportv": {
+   "status": "ok",
+   "nome": "sportv",
+   "lido_em": "2026-12-01"
+  },
+  "asdonasdoesporte": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "aguante.camisas": {
+   "status": "ok",
+   "nome": "Aguante",
+   "lido_em": "2026-12-01"
+  },
+  "pitimport_futt": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "brecho_alavonte": {
+   "status": "ok",
+   "nome": "Brechó Alavon’te",
+   "lido_em": "2026-12-01"
+  },
+  "yellowsoccerstore": {
+   "status": "ok",
+   "nome": "Yellow's Soccer Store",
+   "lido_em": "2026-12-01"
+  },
+  "ch_camisascolecao": {
+   "status": "ok",
+   "nome": "Ch_venda de camisas",
+   "lido_em": "2026-12-01"
+  },
+  "camisas_dobruno": {
+   "status": "ok",
+   "nome": "Camisas do Bruno",
+   "lido_em": "2026-12-01"
+  },
+  "setemcamisatemhistoria": {
+   "status": "ok",
+   "nome": "Se Tem Camisa Tem História",
+   "lido_em": "2026-12-01"
+  },
+  "camisasalternativas01": {
+   "status": "ok",
+   "nome": "Colecionador camisas de futebol, noticias de clubes estaduais",
+   "lido_em": "2026-12-01"
+  },
+  "pichetticolecaocamisas": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "colecao_camisasdefutebol": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "fc_futebol_camisas": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "henp_umacamisapordia": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "camisasdotaka": {
+   "status": "ok",
+   "nome": "Takayama Jr | Redirecione Camisas da gringa",
+   "lido_em": "2026-12-01"
+  },
+  "bolafut10": {
+   "status": "ok",
+   "nome": "Bola Fut 10",
+   "lido_em": "2026-12-01"
+  },
+  "rei_dos_brechos_": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "museo_tandilense_de_futbol": {
+   "status": "ok",
+   "nome": "museo_tandilense_de_futbol",
+   "lido_em": "2026-12-01"
+  },
+  "futbol_argentino_y_del_mundo": {
+   "status": "ok",
+   "nome": "@futbol_argentino_y_del_mundo",
+   "lido_em": "2026-12-01"
+  },
+  "gdrsport": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "psveindhoven_shirts": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "mundovintagebrecho2": {
+   "status": "ok",
+   "nome": "Mundo Vintage - brechó masculino e feminino",
+   "lido_em": "2026-12-01"
+  },
+  "mundocamisasdo": {
+   "status": "ok",
+   "nome": "Camisas do Mundo",
+   "lido_em": "2026-12-01"
+  },
+  "edufut.bh": {
+   "status": "ok",
+   "nome": "Edu Fut",
+   "lido_em": "2026-12-01"
+  },
+  "futeboldascamisas": {
+   "status": "ok",
+   "nome": "Camisas de Futebol",
+   "lido_em": "2026-12-01"
+  },
+  "camisasdoparaense": {
+   "status": "ok",
+   "nome": "Camisas do Paraense 🇹🇹",
+   "lido_em": "2026-12-01"
+  },
+  "sidn.eicolecaoflamengo": {
+   "status": "ok",
+   "nome": "Coleção Flamengo ⚫🔴",
+   "lido_em": "2026-12-01"
+  },
+  "garimposdopanda": {
+   "status": "ok",
+   "nome": "Panda Garimpos",
+   "lido_em": "2026-12-01"
+  },
+  "camisasdetimes.colecao": {
+   "status": "ok",
+   "nome": "Coleção - Camisas de times",
+   "lido_em": "2026-12-01"
+  },
+  "mercado_dos_mantos": {
+   "status": "ok",
+   "nome": "Mercado dos Mantos",
+   "lido_em": "2026-12-01"
+  },
+  "rccolecoes": {
+   "status": "ok",
+   "nome": "RC Coleções Vendas e Compras",
+   "lido_em": "2026-12-01"
+  },
+  "brechodofutebolfsa": {
+   "status": "ok",
+   "nome": "Brechó do Futebol FSA",
+   "lido_em": "2026-12-01"
+  },
+  "mantoconsagrado": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "brechodofutebol.moinhos": {
+   "status": "ok",
+   "nome": "Bar do Brechó - Moinhos",
+   "lido_em": "2026-12-01"
+  },
+  "camisa_de_jogo": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "camisasdoagostinho2": {
+   "status": "ok",
+   "nome": "Camisas do Agostinho",
+   "lido_em": "2026-12-01"
+  },
+  "reidascamisasdefutebol": {
+   "status": "ok",
+   "nome": "Rei das Camisas de Futebol",
+   "lido_em": "2026-12-01"
+  },
+  "lojamuseudotorcedor": {
+   "status": "ok",
+   "nome": "Loja Museu do Torcedor",
+   "lido_em": "2026-12-01"
+  },
+  "fanaticos_sports_camisasfut": {
+   "status": "ok",
+   "nome": "Fanáticos Sports - Camisas de Futebol",
+   "lido_em": "2026-12-01"
+  },
+  "mundodascamisasshop": {
+   "status": "ok",
+   "nome": "MUNDO DAS CAMISAS SHOP",
+   "lido_em": "2026-12-01"
+  },
+  "timeria.futebol": {
+   "status": "ok",
+   "nome": "Coleção de Camisas de Futebol | Timeria",
+   "lido_em": "2026-12-01"
+  },
+  "colefut_ce": {
+   "status": "ok",
+   "nome": "Colefut | 1.200+ Camisas ⭐",
+   "lido_em": "2026-12-01"
+  },
+  "gknesportes": {
+   "status": "ok",
+   "nome": "GKN ESPORTES",
+   "lido_em": "2026-12-01"
+  },
+  "william.camisas": {
+   "status": "ok",
+   "nome": "William Camisas de Futebol",
+   "lido_em": "2026-12-01"
+  },
+  "camisasdejogosoficiais": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "grafitalcamisasreliquias": {
+   "status": "ok",
+   "nome": "GRAFITAL RELÍQUIAS ® FUTEBOL",
+   "lido_em": "2026-12-01"
+  },
+  "maniadecamisafut": {
+   "status": "ok",
+   "nome": "Mania de Camisa e Futebol",
+   "lido_em": "2026-12-01"
+  },
+  "colecao5estrelas": {
+   "status": "ok",
+   "nome": "Coleção 5 Estrelas",
+   "lido_em": "2026-12-01"
+  },
+  "camisas_do_sul": {
+   "status": "ok",
+   "nome": "Coleção Sulista",
+   "lido_em": "2026-12-01"
+  },
+  "anticolecionador": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "colecionadorxavante": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "camisanet": {
+   "status": "ok",
+   "nome": "CAMISANET",
+   "lido_em": "2026-12-01"
+  },
+  "charuto_futebol_clube": {
+   "status": "ok",
+   "nome": "𝙇𝙪𝙞𝙨 𝙌𝙪𝙚𝙙𝙞𝙣𝙝𝙤 / 𝘾𝙤𝙡𝙚𝙘𝙞𝙤𝙣𝙖𝙙𝙤𝙧",
+   "lido_em": "2026-12-01"
+  },
+  "camisas.por.ai": {
+   "status": "ok",
+   "nome": "Camisas Por Aí",
+   "lido_em": "2026-12-01"
+  },
+  "fanatico.store": {
+   "status": "ok",
+   "nome": "Fanático",
+   "lido_em": "2026-12-01"
+  },
+  "championsshirts.cs": {
+   "status": "ok",
+   "nome": "Champions Shirts",
+   "lido_em": "2026-12-01"
+  },
+  "inboxcamisas": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "brechofutebolesporte": {
+   "status": "ok",
+   "nome": "Brexofutebolesportes",
+   "lido_em": "2026-12-01"
+  },
+  "armadurasdabola": {
+   "status": "ok",
+   "nome": "Armaduras da bola | Camisas de Futebol",
+   "lido_em": "2026-12-01"
+  },
+  "colecaocoringao": {
+   "status": "ok",
+   "nome": "Coleção de Camisas do S.C.C.P. Com Um Pouco de Rock n' Roll.",
+   "lido_em": "2026-12-01"
+  },
+  "supermantosagrado": {
+   "status": "ok",
+   "nome": "Super Manto Sagrado",
+   "lido_em": "2026-12-01"
+  },
+  "augustocolecionador": {
+   "status": "ok",
+   "nome": "Augusto Colecionador",
+   "lido_em": "2026-12-01"
+  },
+  "museuhistoricodofutebol": {
+   "status": "ok",
+   "nome": "Museu Histórico do Futebol",
+   "lido_em": "2026-12-01"
+  },
+  "colecionismofc": {
+   "status": "ok",
+   "nome": "Colecionismo FC",
+   "lido_em": "2026-12-01"
+  },
+  "shonokaclassicshirts": {
+   "status": "ok",
+   "nome": "Shonoka Classic Shirts 👕 ⚽",
+   "lido_em": "2026-12-01"
+  },
+  "garimpofc": {
+   "status": "ok",
+   "nome": "Garimpo Futebol Clube",
+   "lido_em": "2026-12-01"
+  },
+  "rmkcolecoes": {
+   "status": "ok",
+   "nome": "RMK Coleções - Rafael Mois",
+   "lido_em": "2026-12-01"
+  },
+  "acervoglorioso": {
+   "status": "ok",
+   "nome": "ACERVO GLORIOSO ★彡",
+   "lido_em": "2026-12-01"
+  },
+  "camisas_felippao": {
+   "status": "ok",
+   "nome": "Camisas Do Felippao",
+   "lido_em": "2026-12-01"
+  },
+  "camisasdobelem": {
+   "status": "ok",
+   "nome": "Camisas do Belém",
+   "lido_em": "2026-12-01"
+  },
+  "canalvestiario": {
+   "status": "ok",
+   "nome": "Vestiário",
+   "lido_em": "2026-12-01"
+  },
+  "garimpo_ec": {
+   "status": "ok",
+   "nome": "𝕲𝖆𝖗𝖎𝖒𝖕𝖔 𝕰𝖘𝖕𝖔𝖗𝖙𝖊 𝕮𝖑𝖚𝖇𝖊",
+   "lido_em": "2026-12-01"
+  },
+  "bkcamisas": {
+   "status": "ok",
+   "nome": "Bruno BK | Bkcamisas.com",
+   "lido_em": "2026-12-01"
+  },
+  "quintino_futebol_clube": {
+   "status": "ok",
+   "nome": "𝚀𝚞𝚒𝚗𝚝𝚒𝚗𝚘 𝙵𝚞𝚝𝚎𝚋𝚘𝚕 𝙲𝚕𝚞𝚋𝚎",
+   "lido_em": "2026-12-01"
+  },
+  "arena_camisas_de_futebol": {
+   "status": "ok",
+   "nome": "Ivo Tofolo",
+   "lido_em": "2026-12-01"
+  },
+  "arenadascamisas.fc": {
+   "status": "ok",
+   "nome": "ARENA DAS CAMISAS",
+   "lido_em": "2026-12-01"
+  },
+  "jinfutebol": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "futebolcomalma": {
+   "status": "ok",
+   "nome": "Futebol com Alma | Onde o futebol vira memória",
+   "lido_em": "2026-12-01"
+  },
+  "colecionadores.camisas": {
+   "status": "ok",
+   "nome": "GRUPO COLECIONADORES DE CAMISAS",
+   "lido_em": "2026-12-01"
+  },
+  "oclubedomanto": {
+   "status": "ok",
+   "nome": "Clube do Manto",
+   "lido_em": "2026-12-01"
+  },
+  "mdsjerseys": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "matchwornshirt.official": {
+   "status": "ok",
+   "nome": "MWS",
+   "lido_em": "2026-12-01"
+  },
+  "colecaodafirma": {
+   "status": "ok",
+   "nome": "Coleção da Firma",
+   "lido_em": "2026-12-01"
+  },
+  "camisas90classicas": {
+   "status": "ok",
+   "nome": "Camisas Clássicas de Futebol",
+   "lido_em": "2026-12-01"
+  },
+  "ernestoreisfh": {
+   "status": "ok",
+   "nome": "Ernesto Reis",
+   "lido_em": "2026-12-01"
+  },
+  "sportclubecamacariense": {
+   "status": "ok",
+   "nome": "Sport Clube Camaçariense",
+   "lido_em": "2026-12-01"
+  },
+  "andreoliveirafutebol": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "junior_colecao": {
+   "status": "ok",
+   "nome": "Junior Oliveira",
+   "lido_em": "2026-12-01"
+  },
+  "camisa14design": {
+   "status": "ok",
+   "nome": "Camisa 14 - Design Esportivo",
+   "lido_em": "2026-12-01"
+  },
+  "cellshoppeletro": {
+   "status": "ok",
+   "nome": "celsinho.com",
+   "lido_em": "2026-12-01"
+  },
+  "vintage_football_vault": {
+   "status": "ok",
+   "nome": "Vintage Football Vault - Match Worn",
+   "lido_em": "2026-12-01"
+  },
+  "fut_retroo": {
+   "status": "ok",
+   "nome": "Fut Retrô / Futebol Retrô",
+   "lido_em": "2026-12-01"
+  },
+  "mantosememorias": {
+   "status": "ok",
+   "nome": "Por @jorginhopeixoto",
+   "lido_em": "2026-12-01"
+  },
+  "missaosports": {
+   "status": "ok",
+   "nome": "Missão Sports",
+   "lido_em": "2026-12-01"
+  },
+  "carioca_sport": {
+   "status": "ok",
+   "nome": "Carioca Sport | Uniformes personalizados",
+   "lido_em": "2026-12-01"
+  },
+  "camisetaemoldurada": {
+   "status": "ok",
+   "nome": "Camiseta Emoldurada",
+   "lido_em": "2026-12-01"
+  },
+  "sportrecifecamisas": {
+   "status": "ok",
+   "nome": "Camisas Sport Club do Recife",
+   "lido_em": "2026-12-01"
+  },
+  "vintagetimebr": {
+   "status": "ok",
+   "nome": "Vintage Time Br",
+   "lido_em": "2026-12-01"
+  },
+  "lojasguaibim": {
+   "status": "ok",
+   "nome": "Lojas Guaibim",
+   "lido_em": "2026-12-01"
+  },
+  "343camisasdefutebol": {
+   "status": "ok",
+   "nome": "343 Camisas de Futebol ⚽️",
+   "lido_em": "2026-12-01"
+  },
+  "sportrecifemantos": {
+   "status": "erro",
+   "motivo": "Invalid user id"
+  },
+  "historianosmantos": {
+   "status": "ok",
+   "nome": "História nos mantos",
+   "lido_em": "2026-12-01"
+  },
+  "mantoshistoricos_fc": {
+   "status": "ok",
+   "nome": "Mantos Históricos FC",
+   "lido_em": "2026-12-01"
+  },
+  "mantoshistoricospalmeiras": {
+   "status": "ok",
+   "nome": "Fabio Severo",
+   "lido_em": "2026-12-01"
+  },
+  "monumentalmantoshistoricos": {
+   "status": "ok",
+   "nome": "MONUMENTAL MANTOS HISTÓRICOS",
+   "lido_em": "2026-12-01"
+  },
+  "paulistas_shirts": {
+   "status": "ok",
+   "nome": "PAULISTAS SHIRTS",
+   "lido_em": "2026-12-01"
+  },
+  "donfut__store_reserva": {
+   "status": "ok",
+   "nome": "Donfut_store reserva",
+   "lido_em": "2026-12-01"
+  }
+ },
+ "posts": [
+  {
+   "perfil": "sportynetbrasil",
+   "link": "https://www.instagram.com/p/DgYgWKvM6nX/",
+   "foto": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/939728707_18035803757918188_74413097912726922_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yN52wjIBHicQ7kNvwH9hwHB&_nc_oc=Ado-4RBoVq4k3XtnruvjifJqYsgbRzgJoHUrTbpDgARblMp87hrdDIeOgv1hIfIULdE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=UgbcP_9h2pWG6nNO-Oup0g&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUS-Uv31k2iwVZNTyNyBO8ZYxS8ZScgjchqTq5HDHJYvA&oe=6B149C80",
+   "legenda": "O PESO DESSA FOTO É DIFÍCIL DE MENSURAR.\n\nÉ uma imagem que simboliza muito bem o que representa o Neymar.\n\nTrês senhores santistas presentes no setor visitante do Barradão. Com tanta coisa que os seus olhos já viram no futebol, a camisa que eles usam é de Neymar Júnior. Acompanharam todos os passos do menino da Baixada Santista e, depois de tantos anos, em uma possível reta final de carreira, lá e",
+   "preco": null,
+   "data": "2026-12-01",
+   "vendida": false
+  },
+  {
+   "perfil": "bedstuy_brecho",
+   "link": "https://www.instagram.com/p/DgYcjqjmyoU/",
+   "foto": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939068108_18173406916486629_7604234712671783207_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=dJVYR5WLbrsQ7kNvwFK5dlN&_nc_oc=AdoUkUq7ugUJs_UoE2SCD_eE6yiYqVhdcAA5JOpmHfD1QNIM4ITpnGkd9q1XSki_6Uc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=HDjZPq7LdWIA9p89xjQ_9w&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXQJSrN5w1H82y-brnkwnur33gMw-SIO_K8YEgz757S6g&oe=6B148D59",
+   "legenda": "❌(VENDIDO)❌\nVITÓRIA 2003\n\n• Camisa original da época em excelente estado de conservação \n• Tamanho\nG\n\nR$385\n\n• Medidas\n73cm Comprimento \n57cm Largura",
+   "preco": 385.0,
+   "data": "2026-11-30",
+   "vendida": true
+  },
+  {
+   "perfil": "camisa14design",
+   "link": "https://www.instagram.com/p/DgX3tGxFKG2/",
+   "foto": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/933562876_18083147582758133_3339755961635333653_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=5g3I5Kvr6M0Q7kNvwE0y6fp&_nc_oc=AdqNlWojkcD8rziI05T2lwxei2ApLQLOsjR0r-ExoQR-uKNZugV2Qb6mHnqdQiic6iQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PTCxWLzhgcRT639PYBVlpQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUCfAztgUGBOxsX7cCNFPx0p_bUpZ7SYf4wAtxT4BJpRQ&oe=6B14AC4D",
+   "legenda": "ARANHA RUBRO-NEGRO: PRONTO PARA O DOOMSDAY 🕷️🔴\n\nOs fãs especulam a volta do herói da teia no Doomsday, que chega aos cinemas em dezembro. Pensando nisso, a C14, em collab com a Kaizzen, criou um conceito que mistura futebol e cultura pop, inspirado no Spider e na maior torcida do Brasil.\n\nSiga o perfil camisa14design e comente \"EU QUERO\" para receber o link direto com FRETE GRÁTIS! 🕷️🔴\n\nDisponível",
+   "preco": 79.9,
+   "data": "2026-11-30",
+   "vendida": false
+  },
+  {
+   "perfil": "shonokaclassicshirts",
+   "link": "https://www.instagram.com/p/DgQYX45DeMw/",
+   "foto": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/926531462_1849612486690167_2420847683841362525_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=cAp1ZiMwKQcQ7kNvwGbn_S7&_nc_oc=AdpMlehiefQ6R5-TA8nRbrLm8Y6XLyfyeGIhbVbVszvQWpXQD_j25LyxqF0YpNld890&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1edW8XfqpYV3jtplsHWAIA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQW0EBVWn00L7MIZ8WHfl9r2Y_b2WWS3UDmi1tzfnPUkfA&oe=6B14B20B",
+   "legenda": "CAMISA BRASIL DE PELOTAS 2018\nModelo - HOME\nTamanho - G\nNota - 9,5\nPreço - R$ 150,00\nFormas de pagamento: Pix, depósito bancário (Banco do Brasil, Caixa e Nubank) e boleto. PicPay e Mercado Livre com taxa.\nEnvio: Correios.\n#BrasildePelotas \n#PelotasRS \n#SerieD \n#CampeonatoGaucho \n#Xavante \n#RubroNegro \n#ColecionadoresdeCamisasdeFutebol \n#shonokaclassicshirts \n#colecionadoresdecamisas \n #futebol \n#",
+   "preco": 150.0,
+   "data": "2026-11-27",
+   "vendida": false
+  },
+  {
+   "perfil": "shonokaclassicshirts",
+   "link": "https://www.instagram.com/p/DgQRwObFXy7/",
+   "foto": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/929316083_1851293809855368_7139659835897602898_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=M06GABEUYUEQ7kNvwGMS9uc&_nc_oc=Adp2YPrqNNlMM4-ZvIPiI5zYJDtfsW6vPhnW3E8w_tcgSzMlvhXDtvoCQhM1tg2xxgk&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1edW8XfqpYV3jtplsHWAIA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWEMAworZQg1rWG6VozkMJT9AynKkD_SnGilRNqHtd3fg&oe=6B149AF3",
+   "legenda": "🔥 **BLACK FRIDAY SHONOKA - XAVANTE!** 🔴⚫\n\nÉ hora de vestir o manto rubro-negro e garantir aquela camisa especial do nosso Xavante!\n\nCamisas históricas do **Brasil de Pelotas** com preços especiais nesta Black Friday. Uma oportunidade imperdível para os apaixonados pelo clube e colecionadores da história xavante!\n\n🛍️ Confira as ofertas e aproveite!\n\n⚠️ Promoções por tempo limitado e sujeitas à disp",
+   "preco": null,
+   "data": "2026-11-27",
+   "vendida": false
+  },
+  {
+   "perfil": "shonokaclassicshirts",
+   "link": "https://www.instagram.com/p/DgL3ruVFWnl/",
+   "foto": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/926564856_1849081856743230_5686565964186289352_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2eSSpsDRhpIQ7kNvwFc8AMF&_nc_oc=AdqwdJew5uMmZgsmecHj3N3Z2ka5LOUzX5ThN98dS2pDl2OzKq4GyxxDAHJDrTnw-ok&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1edW8XfqpYV3jtplsHWAIA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWA6oVBSd9Ud7Ti6kX5FbDFC56FLtPKCQpqAZPkkiBzIg&oe=6B14C24E",
+   "legenda": "CAMISA BRASIL DE PELOTAS 2015 \nCamisa utilizada e autografada pelo artilheiro Nena durante a histórica campanha que garantiu o acesso à Série B. Uma peça especial, carregada de história e significado para os colecionadores.\nModelo - AWAY\nTamanho - M\nNota - 9,5\nPreço - R$ 200,00\nFormas de pagamento: Pix, depósito bancário (Banco do Brasil, Caixa e Nubank) e boleto. PicPay e Mercado Livre com taxa.\n",
+   "preco": 200.0,
+   "data": "2026-11-26",
+   "vendida": false
+  },
+  {
+   "perfil": "shonokaclassicshirts",
+   "link": "https://www.instagram.com/p/DgFtgjylovD/",
+   "foto": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/925783674_1846109977040418_6085367750901172482_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=czfgSpT7HVoQ7kNvwGcjQHk&_nc_oc=AdqM6ctUHYsVVRwFSMBsAF6h6zBbUcXzz-gwB_-N_0Hmesbr7SGYW6fsV9_keDun-5o&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1edW8XfqpYV3jtplsHWAIA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWolJu94EHHSRVA0hO9I54nmxSyMip4vRJo51zTPeIWAA&oe=6B14AEDE",
+   "legenda": "BLACK NOVEMBER XAVANTE! \n\nChegaram as ofertas especiais para quem carrega o Xavante no peito! 🔥\n\nA Black November do Brasil de Pelotas está com promoções imperdíveis para você garantir aquela camisa, renovar sua coleção ou presentear um amigo que também vive o amor pelo Rubro-Negro.\n\nÉ a hora de aproveitar os descontos, vestir o manto e mostrar que a paixão pelo Xavante não tem preço — mas agora e",
+   "preco": null,
+   "data": "2026-11-23",
+   "vendida": false
+  },
+  {
+   "perfil": "supermantosagrado",
+   "link": "https://www.instagram.com/p/Df01dqtkUSY/",
+   "foto": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/910883691_18109752914251591_6279356839160627798_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=cw51QQXPiMsQ7kNvwHkDP1z&_nc_oc=AdrYHndp7EOJMnWxou-iHrMgrEbPECBOJ-VKdtemeSGdnNWZq5FnS6EoGfe_U4o1QnA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=dW-Fbnhmjiw-hwxSVNyUUw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVGo8acqd--Ko06vcKxnZHmEnEIhUeI4RRQd9C3QzjjDA&oe=6B14A6CC",
+   "legenda": "Em novembro de 2011, o Flamengo anunciou uma parceria sem fins lucrativos com a UNICEF, o Fundo das Nações Unidas para a Infância. Essa parceria era até então uma ação inédita no futebol brasileiro e colocou o Flamengo no seleto grupo de grandes clubes parceiros da entidade, como Barcelona e Boca Juniors.\n\nCom isso, o rubro-negro passou a estampar a logomarca da UNICEF no Manto Sagrado e a promove",
+   "preco": null,
+   "data": "2026-11-17",
+   "vendida": false
+  },
+  {
+   "perfil": "futeboldascamisas",
+   "link": "https://www.instagram.com/p/DfiUxkSFBwG/",
+   "foto": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/900661323_18125801126286238_3653435806077433796_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nZK7uSB_dJoQ7kNvwH0OHPz&_nc_oc=AdqnqnujvacRQMUGaCOQ5_HSs6ADsJI1ynDcaw3p8gJtf1VLqmNHX4_jOwGa6pws4gs&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=VRV-4DCClTxQQ88dg9LP6Q&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWAjrZooMyXUvb-qb1YM_SiOUJkj9ToWEqvKp-6e7dl9g&oe=6B14B7B9",
+   "legenda": "Disponível p/ Venda ✔️\nCamisa: Milan ✔️\nPersonalização: Rafa Leão  10✔️\nAno:  2025/26 ✔️\nOriginal ✔️\nModelo Jogador ✔️ \nNova e na etiqueta ✔️\nPatch: Série A Tim ✔️\nPreço: 450,00 💰\nMedidas: 80x54 📐\nTamanho: GG (Modelo Jogador) ✔️\nEntrega no metrô (SP) ✔️\nEntrega para todo o Brasil ✔️\nFrete por conta do comprador 💰",
+   "preco": null,
+   "data": "2026-11-09",
+   "vendida": false
+  },
+  {
+   "perfil": "lojamuseudotorcedor",
+   "link": "https://www.instagram.com/p/DfIf3jYj_6E/",
+   "foto": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/870038687_18337072192302561_3042561109809493202_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_MM0SqJy_mUQ7kNvwHm651m&_nc_oc=AdqoxUZiw-MugxbY4rHrW1DdixQ5v8Ziw5UCLILeRrdch1FdxTFb5PO37WmkJYQLY7s&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=m1NFG0qZ7lw_-rfh_fJSKw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVZoT6TmFpHGeLAUy--eYKGmTbVy_tIou3VDa7Q_q34mA&oe=6B14ACC4",
+   "legenda": "🔥❤️🖤🎶🎵”Oh, meu Mengão\nEu gosto de você\nQuero cantar ao mundo inteiro\nA alegria de ser Rubro-Negro\n\nConte comigo, Mengão\nAcima de tudo Rubro-Negro\nConte comigo, Mengão\nAcima de tudo Rubro-Negro\n\nOh, Meu Mengão\nEu gosto de você\nQuero cantar ao mundo inteiro\nA alegria de ser Rubro-Negro”🎵🎶🖤❤️🔥\n\nSerá que é MOSCA BRANCA 🪰 que se fala ?! \nOu uma “Relíquia Sagrada” Perdida ?! \nSIMPLESMENTE uma das camisa",
+   "preco": null,
+   "data": "2026-10-30",
+   "vendida": true
+  },
+  {
+   "perfil": "rccolecoes",
+   "link": "https://www.instagram.com/p/De2LBpjFT2t/",
+   "foto": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/861402062_18192578443408740_532434050475415953_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QZFbz39bPBgQ7kNvwEGhxgz&_nc_oc=AdoTdN9KCocyE_WW_4FanUfOgsQVpGyxTevFKfDcQFfFtdsKE_8LuC2HHVQzS-78yw8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=FIEs3Or1UMh3ff-4tq9MEQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXs1k_iPmXRcGPunruRCCsXYpQhmhJtwFYhYCucBE0U7g&oe=6B14B9C5",
+   "legenda": "Camisa Flamengo \n🔖  2008\n👕Tamanho G\n📏  Medidas: ( 75 x 51 :\nOBS: Camisa modelo Jogador mais justo na cintura.\n⚠Camisa em bom estado de Conservação.\n⚽Flamengo \n📲 Disponível no Site.\n🗣Dúvidas e Negociações (Direct).\n📦Entregamos p/todo Brasil\n\n#flamengo #naçãorubronegra#mengo #mengoépaixão #futebolalémdocampo",
+   "preco": null,
+   "data": "2026-10-23",
+   "vendida": false
+  },
+  {
+   "perfil": "supermantosagrado",
+   "link": "https://www.instagram.com/p/DexAK4fGumK/",
+   "foto": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/857189109_18106833584251591_3601773408278583351_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FZ5E1CuQ7l4Q7kNvwGi9Q1m&_nc_oc=Adpb-ON07x_FgDiHpGY2JXbpZC9uPA6l__LtTAIpKrRxHknrILZRBOCewZub9ipuFts&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=dW-Fbnhmjiw-hwxSVNyUUw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXY5-SsHzcXPyHQUrIolaScC90HNVcDLg9NrMtd2KN17Q&oe=6B14ACF8",
+   "legenda": "Com a criação da Copa do Mundo de Clubes, a FIFA reformulou o tradicional Mundial de Clubes, visando torná-lo mais atrativo aos clubes europeus. Dessa forma, a competição passou a contar com torneios paralelos disputados por clubes de todos os continentes, exceto o europeu, que passou a ter o seu representante classificado diretamente para a final da competição, que passou a se chamar “Copa Interc",
+   "preco": null,
+   "data": "2026-10-21",
+   "vendida": false
+  },
+  {
+   "perfil": "supermantosagrado",
+   "link": "https://www.instagram.com/p/Desm97hEfWB/",
+   "foto": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/857699816_18106642394251591_2101899220563081284_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GMmSE6Jk1BkQ7kNvwG8pNr0&_nc_oc=Adorz44U_9mEFkCd-YH2b6RK79gjj70fCgeLEyagaKciRRdBuQZQbYpcYzJVeXM3sEk&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=dW-Fbnhmjiw-hwxSVNyUUw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQV66VS80vxisL32ObeveOPnV32syMCGcmwZ-D5MKA26YQ&oe=6B14982E",
+   "legenda": "Em 2011 ocorreu o 4° locaute da história da NBA, motivado por um impasse relativo à distribuição de lucros e direitos de imagem entre as franquias e os atletas, o que acabou atrasando o início de temporada da liga.\n\nEssa situação fez com que diversos atletas renomados buscassem contratos pontuais com equipes do basquete internacional, a fim de manter-se em atividade durante a paralisação. Um dos a",
+   "preco": null,
+   "data": "2026-10-20",
+   "vendida": false
+  }
+ ],
+ "cursor": 120,
+ "atualizado": "2026-12-01 14:07"
+}
