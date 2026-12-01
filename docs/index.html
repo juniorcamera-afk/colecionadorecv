@@ -246,6 +246,7 @@ footer a{color:#fff}
   <div class="tools">
     <input type="search" id="q" placeholder="Buscar: 1994, Topper, Juninho…" aria-label="Buscar">
     <select id="tam" aria-label="Tamanho"><option value="">Tamanho</option></select>
+    <select id="orig" aria-label="Tipo"><option value="">Todas</option><option value="o">Só originais</option><option value="r">Retrô e réplicas</option></select>
     <select id="ord" aria-label="Ordenar"><option value="novo">Mais recentes</option><option value="p">Menor preço</option><option value="P">Maior preço</option><option value="a">Mais antigas</option></select>
     <label class="chk"><input type="checkbox" id="vend"> Encerrados</label>
   </div>
@@ -335,9 +336,9 @@ const fix=root=>root.querySelectorAll(".im img").forEach(i=>i.addEventListener("
 }));
 
 const render=()=>{
-  const q=norm($("q").value.trim()),tm=$("tam").value,o=$("ord").value;st.v=$("vend").checked;
+  const q=norm($("q").value.trim()),tm=$("tam").value,o=$("ord").value,ot=$("orig").value;st.v=$("vend").checked;
   const T=TABS.find(t=>t[0]===st.tab)||TABS[0];
-  let r=D.anuncios.filter(a=>(st.v||a.disponivel)&&(!tm||a.tamanho===tm)&&T[2](a)&&(!q||norm(`${a.titulo} ${a.loja} ${a.tipo} ${a.ano||""} ${a.tamanho}`).includes(q)));
+  let r=D.anuncios.filter(a=>(st.v||a.disponivel)&&(!tm||a.tamanho===tm)&&(!ot||(ot==="r")===RETRO.test(a.titulo))&&T[2](a)&&(!q||norm(`${a.titulo} ${a.loja} ${a.tipo} ${a.ano||""} ${a.tamanho}`).includes(q)));
   r.sort({novo:(a,b)=>(b.disponivel-a.disponivel)||String(b.desde).localeCompare(String(a.desde))||(a.ano||9999)-(b.ano||9999),
     p:(a,b)=>(a.preco??1e9)-(b.preco??1e9),P:(a,b)=>(b.preco??-1)-(a.preco??-1),a:(a,b)=>(a.ano||9999)-(b.ano||9999)}[o]);
   $("count").textContent=`${r.length} ${r.length===1?"camisa":"camisas"}`;
@@ -365,7 +366,7 @@ const montar=d=>{
     const inn=`<span>${esc(f.nome)}<small>${esc(s)}</small></span><b>${n}</b>`;
     return f.site?`<a href="${esc(f.site)}" target="_blank" rel="noopener">${inn}</a>`:`<div>${inn}</div>`}).join("");
   $("upd").textContent="Atualizado em "+(d.atualizado_em||"");
-  ["q","tam","ord","vend"].forEach(id=>$(id).addEventListener("input",()=>{st.n=PAG;render()}));
+  ["q","tam","orig","ord","vend"].forEach(id=>$(id).addEventListener("input",()=>{st.n=PAG;render()}));
   $("maisbt").addEventListener("click",()=>{st.n+=PAG;render()});
   render();
 };
