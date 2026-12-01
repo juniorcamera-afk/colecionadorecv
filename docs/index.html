@@ -33,7 +33,7 @@ img{max-width:100%;display:block}
 .sl .bg b{position:absolute;right:-1vw;bottom:-4vw;font:700 clamp(160px,30vw,440px)/.8 Oswald,sans-serif;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.12)}
 .sl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 20%}
 .sl::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.35) 45%,transparent 70%)}
-.sl .tx{position:absolute;z-index:2;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;padding:30px max(4vw,72px) 50px}
+.sl .tx{position:absolute;z-index:2;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;padding:30px max(4vw,72px) 40px}
 .sl .tx>.w{width:100%;max-width:none;margin:0}
 @media(min-width:601px){.sl img{left:auto;right:0;width:auto;max-width:100%;height:100%;object-fit:cover;object-position:right center;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 30%);mask-image:linear-gradient(90deg,transparent 0%,#000 30%)}.sl::after{background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.75) 35%,rgba(0,0,0,.2) 62%,transparent 75%)}}
 .sl .tx .w{display:flex;flex-direction:column;align-items:flex-start}
@@ -53,23 +53,35 @@ img{max-width:100%;display:block}
 .arr{position:absolute;z-index:3;top:50%;transform:translateY(-50%);width:44px;height:64px;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px;cursor:pointer}
 .arr:hover{background:var(--red)}
 .arr.l{left:0}.arr.r{right:0}
-.dots{position:absolute;z-index:3;left:50%;transform:translateX(-50%);bottom:86px;display:flex;gap:8px}
+.dots{position:absolute;z-index:3;left:50%;transform:translateX(-50%);bottom:24px;display:flex;gap:8px}
 .dots button{position:relative;overflow:hidden;width:24px;height:4px;border:0;border-radius:4px;padding:0;background:rgba(255,255,255,.35);cursor:pointer;transition:width .4s}
 .dots button.on{width:60px}
 .dots button.on::after{content:"";position:absolute;inset:0;background:var(--hot);transform-origin:left;animation:enche 5.5s linear both}
 @keyframes enche{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 
-/* faixa do menu, sobreposta à base do carrossel */
-.strip{position:relative;z-index:4;margin-top:-64px;display:flex;align-items:stretch;height:64px}
-.logo{flex:0 0 auto;display:flex;align-items:center;background:#0b0b0b;padding:0 44px 0 max(4vw,16px);clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,0 100%);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+/* barra do menu */
+.strip{position:relative;z-index:4;display:flex;align-items:center;gap:clamp(16px,2.6vw,40px);height:72px;padding:0 max(4vw,16px);background:repeating-linear-gradient(115deg,rgba(255,31,61,.07) 0 18px,transparent 18px 36px),linear-gradient(180deg,#141414,#0a0a0a);border-top:3px solid var(--red);border-bottom:1px solid rgba(255,255,255,.06);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.logo{flex:0 0 auto;display:flex;align-items:center;padding-right:clamp(16px,2.6vw,40px);border-right:1px solid rgba(255,255,255,.12);height:44px}
 .ass{display:inline-flex;flex-direction:column;align-items:center;line-height:1;text-decoration:none}
 .ass b{font:700 21px/1 Oswald,sans-serif;color:#fff;transform:skewX(-9deg);letter-spacing:.005em}
 .ass i{display:block;width:100%;margin-top:2px;background:#d7192f;color:#fff;font:700 11px/1 Oswald,sans-serif;font-style:normal;text-align:center;letter-spacing:1.1em;padding:3px 0 3px 1.1em;transform:skewX(-12deg)}
-.ass small{margin-top:4px;font:500 9px/1 Oswald,sans-serif;color:#d4d4d4;letter-spacing:.03em}
-.menu{flex:1;display:flex;align-items:center;justify-content:flex-end;gap:clamp(14px,2.4vw,34px);background:var(--red);margin-left:-22px;padding:0 max(4vw,16px) 0 44px;clip-path:polygon(22px 0,100% 0,100% 100%,0 100%);color:#fff;font:600 14px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.08em;overflow-x:auto;scrollbar-width:none}
-.menu::-webkit-scrollbar{display:none}
-.menu a{white-space:nowrap;opacity:.92}
-.menu a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.ass small{margin-top:4px;font:500 9px/1 Oswald,sans-serif;color:#cfcfcf;letter-spacing:.03em}
+.menu{flex:1;display:flex;align-items:center;gap:clamp(18px,2.6vw,38px);font:600 15px/1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.14em}
+.menu a{position:relative;display:flex;align-items:center;height:72px;color:#cfcfcf;white-space:nowrap;transition:color .2s}
+.menu a::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.menu a:hover{color:#fff}.menu a:hover::after{transform:scaleX(1)}
+.acoes{display:flex;align-items:center;gap:14px;flex:0 0 auto}
+.vivo{display:flex;align-items:center;gap:9px;padding:9px 14px;border:1px solid rgba(255,255,255,.14);border-radius:999px;color:#e6e6e6;font:500 13px/1 Inter,sans-serif;white-space:nowrap}
+.vivo b{color:#fff;font-weight:700}
+.vivo i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:vivo 2s infinite}
+@keyframes vivo{70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.ig{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.18);color:#fff;transition:background .2s,border-color .2s}
+.ig:hover{background:var(--red);border-color:var(--red)}
+.ig svg{width:18px;height:18px}
+.cta{display:inline-flex;align-items:center;gap:10px;height:42px;padding:0 20px;background:var(--red);color:#fff;font:600 14px/1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.12em;border-radius:2px;transition:background .2s}
+.cta:hover{background:var(--red2)}.cta::after{content:"→";font:500 16px/1 Inter,sans-serif}
+@media(max-width:1100px){.vivo{display:none}}
+@media(max-width:860px){.menu{display:none}.acoes{margin-left:auto}}
 nav.fix{position:sticky;top:0;z-index:30}
 
 .num{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
@@ -148,10 +160,10 @@ footer a{color:#fff}
  .sl img{object-position:80% 20%}
  .sl p{font-size:15px;margin:10px 0 18px}
  .arr{display:none}.dots{bottom:30px}
- .sl .tx{padding-bottom:64px}
- .strip{height:50px;margin-top:-50px}
- .logo{padding-right:30px}.ass b{font-size:17px}.ass i{font-size:9px}.ass small{display:none}
- .menu{font-size:13px;gap:16px;padding-left:34px;justify-content:flex-end}.menu a:not(.m1){display:none}
+ .sl .tx{padding-bottom:56px}
+ .strip{height:60px;gap:12px}
+ .logo{padding-right:12px;height:38px}.ass b{font-size:16px}.ass i{font-size:9px}.ass small{display:none}
+ .cta{height:38px;padding:0 14px;font-size:13px}.ig{width:36px;height:36px}
  .num{grid-template-columns:repeat(2,minmax(0,1fr))}.num div:nth-child(2){border-right:0}.num div:nth-child(-n+2){border-bottom:1px solid var(--line)}
  .feat{grid-template-columns:minmax(0,1fr)}.feat .card:nth-child(3){display:flex}
  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 10px}
@@ -182,7 +194,8 @@ footer a{color:#fff}
 
 <nav class="fix"><div class="strip">
   <a class="logo" href="https://www.instagram.com/colecionadorecv/" target="_blank" rel="noopener" aria-label="Instagram do Colecionador ECV"><span class="ass"><b>@COLECIONADOR</b><i>ECV</i><small>camisas • história • memória</small></span></a>
-  <div class="menu"><a href="#destaques">Destaques</a><a class="m1" href="#vitrine">Camisas</a><a href="#lojas">Lojas</a><a href="https://www.instagram.com/colecionadorecv/" target="_blank" rel="noopener">Instagram</a></div>
+  <div class="menu"><a href="#destaques">Destaques</a><a href="#vitrine">Camisas</a><a href="#lojas">Lojas</a><a href="#aviso">Como funciona</a></div>
+  <div class="acoes"><span class="vivo"><i></i><span><b id="vivo">—</b> anúncios no ar</span></span><a class="ig" href="https://www.instagram.com/colecionadorecv/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a class="cta" href="#vitrine">Ver camisas</a></div>
 </div></nav>
 
 <div class="num" id="num"></div>
@@ -285,6 +298,7 @@ const montar=d=>{
   D=d;const A=d.anuncios,disp=A.filter(a=>a.disponivel);
   FIRST=A.map(a=>a.desde||"").filter(Boolean).sort()[0]||"";
   const precos=disp.map(a=>a.preco).filter(Boolean),anos=disp.map(a=>a.ano).filter(Boolean);
+  $("vivo").textContent=disp.length;
   $("num").innerHTML=[[disp.length,"anúncios ativos"],[d.fontes.length,"lojas acompanhadas"],[anos.length?Math.min(...anos):"—","a mais antiga"],[precos.length?brl(Math.min(...precos)).replace(",00",""):"—","a partir de"]]
     .map(([b,s])=>`<div><b>${esc(b)}</b><span>${s}</span></div>`).join("");
   const feat=[...disp].sort((a,b)=>(!!b.foto-!!a.foto)||(/jogo|jogador/i.test(b.tipo||"")-/jogo|jogador/i.test(a.tipo||""))||(a.ano||9999)-(b.ano||9999)).slice(0,3);
