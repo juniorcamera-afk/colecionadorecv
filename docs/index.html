@@ -265,6 +265,11 @@ footer a{color:#fff}
   <div class="mais" id="mais" hidden><button type="button" id="maisbt">Ver mais camisas</button><small id="maistx"></small></div>
 </div></section>
 
+<section class="sec g" id="colecao" hidden><div class="w">
+  <div class="ttl"><h2>Minha coleção</h2><div class="ln"><span></span></div><p>As camisas do acervo do Colecionador 1899.</p></div>
+  <div class="grid" id="cgrid"></div>
+</div></section>
+
 <section class="sec g" id="noticias" hidden><div class="w">
   <div class="ttl"><h2>Notícias</h2><div class="ln"><span></span></div><p>O que o Colecionador 1899 anda contando no Instagram.</p></div>
   <div class="grid" id="ngrid"></div>
@@ -407,6 +412,12 @@ fetch("noticias.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   $("ngrid").innerHTML=d.noticias.slice(0,12).map(x=>`<a class="card" href="${esc(x.link)}" target="_blank" rel="noopener"><div class="im"><div class="ph"><span>1899</span></div>${x.foto?`<img src="${esc(x.foto)}" alt="${esc(x.titulo)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}</div><div class="cb"><h3>${esc(x.titulo)}</h3><p>${esc(x.resumo)}</p></div></a>`).join("");
   $("noticias").hidden=false;
   const m=document.querySelector(".menu");if(m&&!m.querySelector('[href="#noticias"]'))m.insertAdjacentHTML("beforeend",'<a href="#noticias">Notícias</a>');
+}).catch(()=>{});
+fetch("colecao.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
+  if(!d||!d.posts||!d.posts.length)return;
+  $("cgrid").innerHTML=d.posts.slice(0,12).map(x=>`<a class="card" href="${esc(x.link)}" target="_blank" rel="noopener"><div class="im"><div class="ph"><span>1899</span></div><img src="${esc(x.foto)}" alt="${esc(x.titulo)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div><div class="cb"><h3>${esc(x.titulo)}</h3><p>Ver no Instagram</p></div></a>`).join("");
+  $("colecao").hidden=false;
+  const m=document.querySelector(".menu");if(m&&!m.querySelector('[href="#colecao"]'))m.insertAdjacentHTML("beforeend",'<a href="#colecao">Coleção</a>');
 }).catch(()=>{});
 }
 </script>

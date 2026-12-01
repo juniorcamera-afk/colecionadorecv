@@ -9,7 +9,14 @@ from instagram import meu_id, API  # noqa: E402
 
 SAIDA = Path(__file__).resolve().parent.parent / "docs" / "noticias.json"
 MARCA = re.compile(r"#not[ií]cias?\b", re.I)
+COLECAO = re.compile(r"#(minha)?cole[cç][aã]o\b", re.I)
+CAMISA = re.compile(r"camisa|manto|camiseta")
 HASH = re.compile(r"#\w+", re.U)
+
+
+def sem_acento(t):
+    import unicodedata
+    return unicodedata.normalize("NFD", t.lower()).encode("ascii", "ignore").decode()
 
 
 def limpar(txt):
@@ -21,14 +28,25 @@ def main():
     if not tok:
         print("sem token; não mexo em nada"); return
     ig = meu_id(tok)
-    r = requests.get(f"{API}/{ig}/media", params={
-        "fields": "caption,media_url,thumbnail_url,permalink,timestamp,media_type", "limit": 50, "access_token": tok}, timeout=40)
-    if r.status_code != 200:
-        print("erro da Meta; não mexo em nada:", r.text[:200]); return
-    itens = []
-    for m in r.json().get("data", []):
+    posts, url = [], f"{API}/{ig}/media"
+    params = {"fields": "caption,media_url,thumbnail_url,permalink,timestamp,media_type", "limit": 50, "access_token": tok}
+    for _ in range(3):  # até 150 posts mais recentes
+        r = requests.get(url, params=params, timeout=40)
+        if r.status_code != 200:
+            print("erro da Meta; não mexo em nada:", r.text[:200]); return
+        j = r.json(); posts += j.get("data", [])
+        url = j.get("paging", {}).get("next"); params = None
+        if not url:
+            break
+    itens, colecao = [], []
+    for m in posts:
         leg = m.get("caption") or ""
         if not MARCA.search(leg):
+            if CAMISA.search(sem_acento(leg)) or COLECAO.search(leg):
+                linhas = [l for l in limpar(leg).split("\n") if l.strip()]
+                foto = m.get("thumbnail_url") if m.get("media_type") == "VIDEO" else m.get("media_url")
+                if linhas and foto:
+                    colecao.append({"titulo": linhas[0][:140], "foto": foto, "link": m.get("permalink"), "data": (m.get("timestamp") or "")[:10]})
             continue
         linhas = [l for l in limpar(leg).split("\n") if l.strip()]
         if not linhas:
@@ -40,7 +58,10 @@ def main():
     itens.sort(key=lambda x: x["data"], reverse=True)
     SAIDA.write_text(json.dumps({"atualizado": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"), "noticias": itens[:30]},
                                 ensure_ascii=False, indent=1), encoding="utf-8")
-    print("notícias:", len(itens))
+    colecao.sort(key=lambda x: x["data"], reverse=True)
+    (SAIDA.parent / "colecao.json").write_text(json.dumps({"atualizado": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"), "posts": colecao[:60]},
+                                                      ensure_ascii=False, indent=1), encoding="utf-8")
+    print("notícias:", len(itens), "| posts de coleção:", len(colecao), "de", len(posts))
 
 
 if __name__ == "__main__":
