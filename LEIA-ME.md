@@ -1,4 +1,4 @@
-# Colecionador ECV · Garimpo de camisas do Vitória
+# Colecionador 1899 · Garimpo de camisas do Vitória
 
 Site que reúne todas as camisas do Esporte Clube Vitória à venda nas lojas de colecionismo.
 Um robô passa nas lojas de 2 em 2 horas e atualiza a lista sozinho. Custo: zero.
