@@ -419,8 +419,8 @@ fetch("dados.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.statu
 fetch("instagram.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   if(!d||!d.perfis)return;
   const posts=(d.posts||[]).filter(x=>x.foto&&x.link);
-  const comPost=new Set(posts.map(x=>x.perfil));
-  const lojas=Object.entries(d.perfis).filter(([u,v])=>v.status==="ok"&&(v.bio_vitoria||comPost.has(u))).map(([u,v])=>({u,nome:v.nome||u,seg:v.seguidores||0,foto:v.foto||""})).sort((a,b)=>b.seg-a.seg);
+  const sa=t=>t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");const LOJA=/camisa|manto|brech|loja|vintage|original|colec|retro/;const comPost=new Set(posts.map(x=>x.perfil));
+  const lojas=Object.entries(d.perfis).filter(([u,v])=>v.status==="ok"&&(v.bio_vitoria||comPost.has(u)||LOJA.test(sa((v.bio||"")+" "+(v.nome||""))))).map(([u,v])=>({u,nome:v.nome||u,seg:v.seguidores||0,foto:v.foto||""})).sort((a,b)=>b.seg-a.seg);
   if(!lojas.length)return;
   const top=new Set(lojas.slice(0,30).map(l=>l.u));const ps=posts.filter(p=>top.has(p.perfil)).sort((a,b)=>(a.vendida?1:0)-(b.vendida?1:0)||(b.data||"").localeCompare(a.data||"")).slice(0,24);
   $("igrid").innerHTML=ps.map(x=>`<a class="card${x.vendida?" sold":""}" href="${esc(x.link)}" target="_blank" rel="noopener"><div class="im"><div class="ph"><span>1899</span></div><img src="${esc(x.foto)}" alt="Post de @${esc(x.perfil)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="pr">${x.vendida?"Vendida":(x.preco?esc(brl(x.preco)):"Ver no perfil")}</span></div><div class="cb"><h3>@${esc(x.perfil)}</h3><p>Ver no Instagram</p></div></a>`).join("");
