@@ -69,13 +69,15 @@ def main():
     ini = dados.get("cursor", 0) % len(perfis)
     fila = [perfis[(ini + i) % len(perfis)] for i in range(min(LOTE, len(perfis)))]
     posts = {p["link"]: p for p in dados["posts"]}
+    feitos = 0
     for u in fila:
         info, erro, cod = ler_perfil(tok, ig, u)
+        if erro and cod in (4, 17, 32, 613):          # limite da Meta: para e retoma deste mesmo perfil
+            print("limite da Meta atingido; paro por aqui"); break
+        feitos += 1
         st = dados["perfis"].setdefault(u, {})
         if erro:
             st.update(status="erro", motivo=erro[:120])
-            if cod in (4, 17, 32, 613):          # limite da Meta: para e continua na próxima rodada
-                print("limite da Meta atingido; paro por aqui"); break
             continue
         st.update(status="ok", nome=info.get("name") or u, lido_em=agora.strftime("%Y-%m-%d"),
                   bio=(info.get("biography") or "")[:200], seguidores=info.get("followers_count"), foto=info.get("profile_picture_url") or "",
@@ -92,7 +94,7 @@ def main():
                 "vendida": bool(VENDIDA.search(normalizar(leg))),
             }
         time.sleep(1.2)
-    dados["cursor"] = (ini + len(fila)) % len(perfis)
+    dados["cursor"] = (ini + feitos) % len(perfis)
     dados["posts"] = sorted((p for p in posts.values() if p["data"] >= limite.strftime("%Y-%m-%d")), key=lambda p: p["data"], reverse=True)
     dados["atualizado"] = agora.strftime("%Y-%m-%d %H:%M")
     SAIDA.write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")
