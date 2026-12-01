@@ -116,6 +116,8 @@ def para_numero(v):
         return None
     if "," in s:
         s = s.replace(".", "").replace(",", ".")
+    elif re.fullmatch(r"\d{1,3}(\.\d{3})+", s):
+        s = s.replace(".", "")  # "1.499" é mil quatrocentos e noventa e nove
     try:
         return float(s)
     except ValueError:
