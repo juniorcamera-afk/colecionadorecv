@@ -384,7 +384,9 @@ def ler_olx_extract(f):
     for fr in corpo.get("failed_results", []):
         print(f"     página OLX falhou: {fr}")
     if not itens and corpo.get("results"):
-        print("     amostra:", (corpo["results"][0].get("raw_content") or "")[:1500].replace("\n", " | "))
+        t0 = corpo["results"][0].get("raw_content") or ""
+        i = t0.find("R$")
+        print("     amostra:", t0[max(0, i - 1500):i + 600].replace("\n", " | "))
     return itens
 
 
