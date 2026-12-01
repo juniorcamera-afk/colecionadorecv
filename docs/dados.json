@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/12/2026 às 08:23",
+ "atualizado_em": "01/12/2026 às 11:18",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 17,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 8,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 20,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "Chanti Sports",
@@ -55,7 +55,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 7,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "Arara de Jogo",
@@ -63,7 +63,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 10,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "Atrox Casual Club",
@@ -71,7 +71,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "Originais do Fut",
@@ -79,7 +79,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -87,7 +87,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -95,7 +95,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "Futclassics",
@@ -103,7 +103,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "BK Camisas",
@@ -120,7 +120,7 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "OLX",
@@ -128,20 +128,20 @@
    "site": "",
    "estado": "ok",
    "qtd": 75,
-   "ultima_leitura": "01/12/2026 08:23"
+   "ultima_leitura": "01/12/2026 11:18"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
    "estado": "ok",
-   "qtd": 2,
-   "ultima_leitura": "01/12/2026 08:23"
+   "qtd": 1,
+   "ultima_leitura": "01/12/2026 11:18"
   }
  ],
  "buscador_uso": {
   "mes": "2026-12",
-  "creditos": 28
+  "creditos": 34
  },
  "anuncios": [
   {
@@ -2482,6 +2482,21 @@
    "titulo": "Camisa Vitória Volt 2025 Home Copa Do Nordeste Original",
    "loja": "Mercado Livre",
    "url": "https://www.mercadolivre.com.br/camisa-vitoria-volt-2025-home-copa-do-nordeste-original/up/MLBU3757998082",
+   "preco": null,
+   "preco_de": null,
+   "foto": "",
+   "disponivel": true,
+   "ano": 2025,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "desde": "2026-12-01",
+   "visto_em": "2026-12-01"
+  },
+  {
+   "titulo": "Camisa Vitória 2025 Uniforme 2 Jogo Masculino Original",
+   "loja": "Mercado Livre",
+   "url": "https://produto.mercadolivre.com.br/MLB-4092847171-camisa-vitoria-2025-uniforme-2-jogo-masculino-original-_JM",
    "preco": null,
    "preco_de": null,
    "foto": "",
