@@ -6,7 +6,7 @@
 <title>Colecionador ECV</title>
 <meta name="description" content="Buscador de anúncios de camisas do Esporte Clube Vitória nas lojas de colecionismo. Não vendemos nada: só levamos você até o anúncio original.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@800;900&family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE  site de clube esportivo: energia de campanha, títulos fortes, nada de enfeite infantil
    IDEA   capa de campanha que gira sozinha com modelos vestindo os mantos, faixa de menu inclinada, vitrine por abas
@@ -59,9 +59,11 @@ img{max-width:100%;display:block}
 
 /* faixa do menu, sobreposta à base do carrossel */
 .strip{position:relative;z-index:4;margin-top:-56px;display:flex;align-items:stretch;height:56px}
-.logo{flex:0 0 auto;display:flex;align-items:center;gap:8px;background:#fff;color:var(--blk);padding:0 34px 0 max(4vw,16px);clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,0 100%);box-shadow:0 8px 20px rgba(0,0,0,.18);font:700 22px/1 Oswald,sans-serif;text-transform:uppercase;font-style:italic}
-.logo i{color:var(--red);font-style:italic}
-.logo b{background:var(--red);color:#fff;padding:3px 7px 2px;font-size:18px}
+.logo{flex:0 0 auto;display:flex;align-items:center;background:#fff;padding:0 40px 0 max(4vw,16px);clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,0 100%);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.marca{display:inline-flex;flex-direction:column;align-items:center;gap:3px;line-height:1;text-decoration:none}
+.marca span{font:900 20px/1 Montserrat,sans-serif;letter-spacing:.12em;color:#0F172A}
+.marca b{display:block;width:100%;text-align:center;background:#BE123C;color:#fff;font:600 12px/1 Oswald,sans-serif;letter-spacing:.5em;padding:3px 0 3px .5em}
+.marca.esc span{color:#fff}
 .menu{flex:1;display:flex;align-items:center;justify-content:flex-end;gap:clamp(14px,2.4vw,34px);background:var(--red);margin-left:-22px;padding:0 max(4vw,16px) 0 44px;clip-path:polygon(22px 0,100% 0,100% 100%,0 100%);color:#fff;font:600 14px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.08em;overflow-x:auto;scrollbar-width:none}
 .menu::-webkit-scrollbar{display:none}
 .menu a{white-space:nowrap;opacity:.92}
@@ -146,7 +148,7 @@ footer a{color:#fff}
  .arr{display:none}.dots{bottom:30px}
  .sl .tx{padding-bottom:64px}
  .strip{height:50px;margin-top:-50px}
- .logo{font-size:18px;padding-right:26px}.logo b{font-size:15px}
+ .logo{padding-right:30px}.marca span{font-size:13px}.marca b{font-size:9px}
  .menu{font-size:13px;gap:16px;padding-left:34px;justify-content:flex-end}.menu a:not(.m1){display:none}
  .num{grid-template-columns:repeat(2,minmax(0,1fr))}.num div:nth-child(2){border-right:0}.num div:nth-child(-n+2){border-bottom:1px solid var(--line)}
  .feat{grid-template-columns:minmax(0,1fr)}.feat .card:nth-child(3){display:flex}
@@ -177,7 +179,7 @@ footer a{color:#fff}
 </header>
 
 <nav class="fix"><div class="strip">
-  <a class="logo" href="#topo" aria-label="Colecionador ECV"><span><i>@</i>colecionador</span><b>ECV</b></a>
+  <a class="logo" href="#topo" aria-label="Colecionador ECV"><span class="marca"><span>@COLECIONADOR</span><b>E ★ C ★ V</b></span></a>
   <div class="menu"><a href="#destaques">Destaques</a><a class="m1" href="#vitrine">Camisas</a><a href="#lojas">Lojas</a><a href="https://www.instagram.com/colecionadorecv/" target="_blank" rel="noopener">Instagram</a></div>
 </div></nav>
 
