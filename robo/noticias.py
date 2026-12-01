@@ -8,8 +8,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 from instagram import meu_id, API  # noqa: E402
 
 SAIDA = Path(__file__).resolve().parent.parent / "docs" / "noticias.json"
-MARCA = re.compile(r"#not[ií]cias?\b", re.I)
-COLECAO = re.compile(r"#(minha)?cole[cç][aã]o\b", re.I)
+MARCA = re.compile(r"#noticia1899\b", re.I)
+COLECAO = re.compile(r"#colecao1899\b", re.I)
 CAMISA = re.compile(r"camisa|manto|camiseta")
 HASH = re.compile(r"#\w+", re.U)
 
