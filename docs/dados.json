@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/12/2026 às 00:10",
+ "atualizado_em": "01/12/2026 às 03:33",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "01/12/2026 00:10"
+   "ultima_leitura": "01/12/2026 03:33"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 17,
-   "ultima_leitura": "01/12/2026 00:10"
+   "ultima_leitura": "01/12/2026 03:33"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "01/12/2026 00:10"
+   "ultima_leitura": "01/12/2026 03:33"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 8,
-   "ultima_leitura": "01/12/2026 00:10"
+   "ultima_leitura": "01/12/2026 03:33"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 20,
-   "ultima_leitura": "01/12/2026 00:10"
+   "ultima_leitura": "01/12/2026 03:33"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "01/12/2026 00:10"
+   "ultima_leitura": "01/12/2026 03:33"
   },
   {
    "nome": "Chanti Sports",
@@ -55,7 +55,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 7,
-   "ultima_leitura": "01/12/2026 00:10"
+   "ultima_leitura": "01/12/2026 03:33"
   },
   {
    "nome": "Arara de Jogo",
@@ -63,15 +63,15 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 9,
-   "ultima_leitura": "01/12/2026 00:10"
+   "ultima_leitura": "01/12/2026 03:33"
   },
   {
    "nome": "Atrox Casual Club",
    "tipo": "nuvemshop",
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
-   "qtd": 2,
-   "ultima_leitura": "01/12/2026 00:10"
+   "qtd": 7,
+   "ultima_leitura": "01/12/2026 03:33"
   },
   {
    "nome": "Originais do Fut",
@@ -79,7 +79,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/12/2026 00:10"
+   "ultima_leitura": "01/12/2026 03:33"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -87,7 +87,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "01/12/2026 00:10"
+   "ultima_leitura": "01/12/2026 03:33"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -95,7 +95,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "01/12/2026 00:10"
+   "ultima_leitura": "01/12/2026 03:33"
   },
   {
    "nome": "Futclassics",
@@ -103,7 +103,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/12/2026 00:10"
+   "ultima_leitura": "01/12/2026 03:33"
   },
   {
    "nome": "BK Camisas",
@@ -120,13 +120,14 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "01/12/2026 00:10"
+   "ultima_leitura": "01/12/2026 03:33"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
    "qtd": 76,
    "ultima_leitura": "01/12/2026 00:10"
   },
@@ -135,7 +136,7 @@
    "tipo": "mercadolivre",
    "site": "",
    "estado": "erro",
-   "erro": "leitura voltou vazia; mantida a lista anterior",
+   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
    "qtd": 4,
    "ultima_leitura": "01/12/2026 00:06"
   }
@@ -2855,6 +2856,86 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
+   "visto_em": "2026-12-01"
+  },
+  {
+   "titulo": "Vitória 2022 Home Volt (G)",
+   "loja": "Atrox Casual Club",
+   "url": "https://www.atroxcasualclub.com/produtos/vitoria-2022-home-volt-g/",
+   "preco": 399.9,
+   "preco_de": null,
+   "foto": "https://acdn-us.mitiendanube.com/stores/271/954/products/vitoria-2022-home-volt-g-1-d591c1affa9b38e2c917720467030180-480-0.webp",
+   "disponivel": false,
+   "ano": 2022,
+   "tamanho": "G",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-01",
+   "vendida_em": "2026-12-01",
+   "visto_em": "2026-12-01"
+  },
+  {
+   "titulo": "Vitória 2017 Home Topper (GG)",
+   "loja": "Atrox Casual Club",
+   "url": "https://www.atroxcasualclub.com/produtos/vitoria-2017-home-topper-qjc/",
+   "preco": 349.9,
+   "preco_de": null,
+   "foto": "https://acdn-us.mitiendanube.com/stores/271/954/products/vitoria-2017-home-topper-1-c78fa6259d45ef302317641797367838-480-0.webp",
+   "disponivel": false,
+   "ano": 2017,
+   "tamanho": "GG",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-01",
+   "vendida_em": "2026-12-01",
+   "visto_em": "2026-12-01"
+  },
+  {
+   "titulo": "Vitória 2018 Home (Arouca) Topper (P)",
+   "loja": "Atrox Casual Club",
+   "url": "https://www.atroxcasualclub.com/produtos/vitoria-2018-home-arouca-topper-p/",
+   "preco": 499.9,
+   "preco_de": null,
+   "foto": "https://acdn-us.mitiendanube.com/stores/271/954/products/vitoria-2018-home-arouca-topper-2-652eab0319d5d750f217222890086468-480-0.webp",
+   "disponivel": false,
+   "ano": 2018,
+   "tamanho": "P",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-01",
+   "vendida_em": "2026-12-01",
+   "visto_em": "2026-12-01"
+  },
+  {
+   "titulo": "Vitória 2012 Away3 Penalty (M)",
+   "loja": "Atrox Casual Club",
+   "url": "https://www.atroxcasualclub.com/produtos/vitoria-2012-away3-penalty-m-zld/",
+   "preco": 449.9,
+   "preco_de": null,
+   "foto": "https://acdn-us.mitiendanube.com/stores/271/954/products/vitoria-2012-away3-penalty-m-1-549b59af6bb893259817737017625542-480-0.webp",
+   "disponivel": false,
+   "ano": 2012,
+   "tamanho": "M",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-01",
+   "vendida_em": "2026-12-01",
+   "visto_em": "2026-12-01"
+  },
+  {
+   "titulo": "Vitória 1995/1996 Home Dellerba (G)",
+   "loja": "Atrox Casual Club",
+   "url": "https://www.atroxcasualclub.com/produtos/vitoria-1995-1996-home-dellerba-g/",
+   "preco": 1199.9,
+   "preco_de": null,
+   "foto": "https://acdn-us.mitiendanube.com/stores/271/954/products/vitoria-1995-1996-home-dellerba-g-1-ecc23febd2b25db1e617788867679699-480-0.webp",
+   "disponivel": false,
+   "ano": 1995,
+   "tamanho": "G",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-01",
+   "vendida_em": "2026-12-01",
    "visto_em": "2026-12-01"
   }
  ]
