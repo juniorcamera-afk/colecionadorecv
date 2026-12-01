@@ -30,7 +30,7 @@
 
     {"nome": "OLX", "tipo": "olx", "buscas": ["camisa vitória original", "camisa vitória antiga", "camisa vitória de jogo"]},
 
-    {"nome": "Mercado Livre", "tipo": "mercadolivre", "buscas": ["camisa vitoria original", "camisa vitoria usada", "camisa vitoria antiga"],
+    {"nome": "Mercado Livre", "tipo": "mercadolivre", "buscas": ["camisa vitoria original", "camisa vitoria antiga"],
      "_obs": "Só funciona depois de criar a aplicação no Mercado Livre e cadastrar as chaves no GitHub (veja o LEIA-ME)."}
   ]
 }

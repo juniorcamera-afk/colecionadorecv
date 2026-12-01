@@ -360,13 +360,13 @@ def ler_olx_extract(f):
         raise RuntimeError("fora do horário do buscador")
     termo = f.get("busca_pagina", "camisa vitoria")
     urls = [f"https://www.olx.com.br/brasil?q={quote_plus(termo)}" + (f"&o={n}" if n > 1 else "")
-            for n in range(1, f.get("paginas", 5) + 1)]
+            for n in range(1, f.get("paginas", 10) + 1)]
     if USO_BUSCADOR["creditos"] + 1 > LIMITE_CREDITOS_MES:
         raise RuntimeError("cota do mês no fim")
-    r = requests.post("https://api.tavily.com/extract", timeout=90,
+    r = requests.post("https://api.tavily.com/extract", timeout=150,
                       headers={"Authorization": f"Bearer {chave_api}"},
                       json={"urls": urls, "extract_depth": "advanced", "format": "markdown"})
-    USO_BUSCADOR["creditos"] += 2
+    USO_BUSCADOR["creditos"] += 2 * ((len(urls) + 4) // 5)
     if r.status_code != 200:
         raise RuntimeError(f"leitor recusou (HTTP {r.status_code})")
     corpo = r.json()
@@ -374,13 +374,22 @@ def ler_olx_extract(f):
     for res in corpo.get("results", []):
         txt = res.get("raw_content") or ""
         print(f"     página OLX lida: {res.get('url')} ({len(txt)} letras)")
-        for m in re.finditer(r"\[([^\]]{4,200})\]\((https?://[^)\s]*olx\.com\.br/[^)\s]+)\)", txt):
-            titulo, link = re.sub(r"[#*!]|\s+", " ", m.group(1)).strip(), m.group(2).split("?")[0]
+        blocos = re.split(r"\n#{1,3} (?=\[)", txt)
+        for bl in blocos[1:]:
+            m = re.match(r"\[([^\]]{3,200})\]\((https?://[^)\s]*olx\.com\.br/[^)\s]+)(?:\s+\"[^\"]*\")?\)", bl)
+            if not m:
+                continue
+            titulo, link = re.sub(r"\s+", " ", m.group(1)).strip(), m.group(2).split("?")[0]
             if not OLX_ANUNCIO.search(link) or link in vistos or not e_do_vitoria(titulo):
                 continue
             vistos.add(link)
-            pm = PRECO_RE.search(txt[m.end():m.end() + 400])
-            itens.append(anuncio(f["nome"], titulo, link, pm.group(1) if pm else None, None, "", True, "buscador"))
+            pm = PRECO_RE.search(bl[:600])
+            fm = re.search(r"!\[[^\]]*\]\((https://img\.olx\.com\.br/[^)\s]+)", bl)
+            item = anuncio(f["nome"], titulo, link, pm.group(1) if pm else None, None,
+                           fm.group(1) if fm else "", True, "buscador")
+            lm = re.search(r"R\$[^\n]*\n(?:[^\n]*(?:sem juros|x de)[^\n]*\n)?\s*\n?([^\n#\[!]{3,60}, [^\n#\[!]{2,60})\n", bl)
+            item["local"] = lm.group(1).strip() if lm else ""
+            itens.append(item)
     for fr in corpo.get("failed_results", []):
         print(f"     página OLX falhou: {fr}")
     if not itens and corpo.get("results"):
