@@ -1,5 +1,5 @@
 {
- "atualizado_em": "02/12/2026 às 13:30",
+ "atualizado_em": "02/12/2026 às 17:06",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "02/12/2026 13:30"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 17,
-   "ultima_leitura": "02/12/2026 13:30"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "02/12/2026 13:30"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 8,
-   "ultima_leitura": "02/12/2026 13:30"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 20,
-   "ultima_leitura": "02/12/2026 13:30"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "02/12/2026 13:30"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "Chanti Sports",
@@ -55,7 +55,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 7,
-   "ultima_leitura": "02/12/2026 13:30"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "Arara de Jogo",
@@ -63,7 +63,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "02/12/2026 13:30"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "Atrox Casual Club",
@@ -71,7 +71,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "02/12/2026 13:30"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "Originais do Fut",
@@ -79,7 +79,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "02/12/2026 13:30"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -87,7 +87,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "02/12/2026 13:30"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -95,7 +95,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "02/12/2026 13:30"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "Futclassics",
@@ -103,7 +103,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "02/12/2026 13:30"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "BK Camisas",
@@ -120,30 +120,29 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "02/12/2026 13:30"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
+   "estado": "ok",
    "qtd": 75,
-   "ultima_leitura": "02/12/2026 05:52"
+   "ultima_leitura": "02/12/2026 17:06"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
    "estado": "erro",
-   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
+   "erro": "leitura voltou vazia; mantida a lista anterior",
    "qtd": 1,
    "ultima_leitura": "01/12/2026 17:15"
   }
  ],
  "buscador_uso": {
   "mes": "2026-12",
-  "creditos": 52
+  "creditos": 58
  },
  "anuncios": [
   {
@@ -892,7 +891,7 @@
    "titulo": "Vitória 2018 Home Topper (M)",
    "loja": "Atrox Casual Club",
    "url": "https://www.atroxcasualclub.com/produtos/vitoria-2018-home-topper-m-MtBG/",
-   "preco": 263.92,
+   "preco": 329.9,
    "preco_de": null,
    "foto": "https://acdn-us.mitiendanube.com/stores/271/954/products/vitoria-2018-home-topper-1-dc1261cd23fb75756517413577164234-480-0.webp",
    "disponivel": true,
@@ -901,6 +900,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
+   "preco_anterior": 263.92,
    "visto_em": "2026-12-02"
   },
   {
