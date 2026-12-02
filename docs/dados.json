@@ -1,5 +1,5 @@
 {
- "atualizado_em": "02/12/2026 às 03:16",
+ "atualizado_em": "02/12/2026 às 05:52",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "02/12/2026 03:16"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 17,
-   "ultima_leitura": "02/12/2026 03:16"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "02/12/2026 03:16"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 8,
-   "ultima_leitura": "02/12/2026 03:16"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 20,
-   "ultima_leitura": "02/12/2026 03:16"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "02/12/2026 03:16"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "Chanti Sports",
@@ -55,7 +55,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 7,
-   "ultima_leitura": "02/12/2026 03:16"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "Arara de Jogo",
@@ -63,7 +63,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "02/12/2026 03:16"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "Atrox Casual Club",
@@ -71,7 +71,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "02/12/2026 03:16"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "Originais do Fut",
@@ -79,7 +79,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "02/12/2026 03:16"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -87,7 +87,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "02/12/2026 03:16"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -95,7 +95,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "02/12/2026 03:16"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "Futclassics",
@@ -103,7 +103,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "02/12/2026 03:16"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "BK Camisas",
@@ -120,30 +120,29 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "02/12/2026 03:16"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
+   "estado": "ok",
    "qtd": 75,
-   "ultima_leitura": "01/12/2026 23:25"
+   "ultima_leitura": "02/12/2026 05:52"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
    "estado": "erro",
-   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
+   "erro": "leitura voltou vazia; mantida a lista anterior",
    "qtd": 1,
    "ultima_leitura": "01/12/2026 17:15"
   }
  ],
  "buscador_uso": {
   "mes": "2026-12",
-  "creditos": 46
+  "creditos": 52
  },
  "anuncios": [
   {
@@ -1113,7 +1112,7 @@
    "local": "Salvador, São Rafael",
    "desde": "2026-11-30",
    "preco_anterior": 150.0,
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "camisa original nova na etiqueta vitória ec branca tamanho m 2024 2025",
@@ -1129,7 +1128,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória Atleta Concentração Original Volt Dry Ray",
@@ -1175,7 +1174,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Monumento",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "camisa original 2025 2026 vitória ec tamanho gg vermelha preta",
@@ -1191,7 +1190,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitoria away 2025 original - tamanho M",
@@ -1268,7 +1267,7 @@
    "local": "Ribeirão Preto, Centro",
    "desde": "2026-12-01",
    "preco_anterior": 400.0,
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa original na etiqueta Vitória 2026",
@@ -1359,7 +1358,7 @@
    "origem": "buscador",
    "local": "Salvador, Tancredo Neves",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "CAMISA DA BAHIA E CAMISA DO VITÓRIA",
@@ -1375,7 +1374,7 @@
    "origem": "buscador",
    "local": "Salvador, Cosme de Farias",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa oficial do vitória GG 2026",
@@ -1391,7 +1390,7 @@
    "origem": "buscador",
    "local": "Salvador, Acupe de Brotas",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "camisa oficial do vitória, marca volt, edição especial mufasa o rei leão, tamanho p",
@@ -1407,7 +1406,7 @@
    "origem": "buscador",
    "local": "São Paulo, Brooklin Paulista",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa infantil Vitória",
@@ -1423,7 +1422,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisas Bahia e Vitória - Versão Torcedor Premium 1.1",
@@ -1439,7 +1438,7 @@
    "origem": "buscador",
    "local": "Salvador, Barra",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "CAMISA BAHIA E VITÓRIA",
@@ -1455,7 +1454,7 @@
    "origem": "buscador",
    "local": "Salvador, Pernambués",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "camisa original nova na etiqueta vitória ec tamanho gg 2025 2026",
@@ -1471,7 +1470,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Oficial Vitória 2026 - Tamanho M",
@@ -1487,7 +1486,7 @@
    "origem": "buscador",
    "local": "Juazeiro, Maringá",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa EC Vitória - Especial Lampions League - Oficial Volt",
@@ -1503,7 +1502,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Joaniza",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Retrô Vitória 1985",
@@ -1519,7 +1518,7 @@
    "origem": "buscador",
    "local": "Salvador, Trobogy",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa retrô Vitória 1999",
@@ -1535,7 +1534,7 @@
    "origem": "buscador",
    "local": "Salvador, Trobogy",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa retrô Vitória 1997 Bebeto",
@@ -1551,7 +1550,7 @@
    "origem": "buscador",
    "local": "Salvador, Trobogy",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa de Treino Vitória Penalty 2011-2013 OAS Imóveis - Tamanho M",
@@ -1567,7 +1566,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa de Treino Vitória Penalty 2011-2013 OAS Imóveis - Tamanho P 10/10 - Nunca Usada",
@@ -1583,7 +1582,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Feminina original Vitória M",
@@ -1599,7 +1598,7 @@
    "origem": "buscador",
    "local": "Salvador, Monte Serrat",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "camisa original 2024 vitória ec branca volt tamanho m 2025",
@@ -1615,7 +1614,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa longa vitória",
@@ -1631,7 +1630,7 @@
    "origem": "buscador",
    "local": "Salvador, Caixa D'Água",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "camisa retrô do vitória 1972",
@@ -1647,7 +1646,7 @@
    "origem": "buscador",
    "local": "Salvador, Santo Antônio",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "CAMISA DO VITORIA OFF WITH NO PRECINHO",
@@ -1663,7 +1662,7 @@
    "origem": "buscador",
    "local": "Salvador, Engenho Velho de Brotas",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitória 2024 Volt Third",
@@ -1679,7 +1678,7 @@
    "origem": "buscador",
    "local": "São Caetano do Sul, Nova Gerty",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Do Vitoria II 2026",
@@ -1695,7 +1694,7 @@
    "origem": "buscador",
    "local": "Salvador, Cabula",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitória Brasileirão 1993 Raridade - Retrô Nova",
@@ -1711,7 +1710,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Fernandes",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitória",
@@ -1727,7 +1726,7 @@
    "origem": "buscador",
    "local": "Salvador, Lobato",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitória 2024 Volt Tamanho G zerada",
@@ -1743,7 +1742,7 @@
    "origem": "buscador",
    "local": "Abreu e Lima, Caetés III",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória Centenário Oficial",
@@ -1759,7 +1758,7 @@
    "origem": "buscador",
    "local": "Fortaleza, Messejana",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitória Original 2018 Topper",
@@ -1775,7 +1774,7 @@
    "origem": "buscador",
    "local": "Salvador, Brotas",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitória autografada",
@@ -1791,7 +1790,7 @@
    "origem": "buscador",
    "local": "Salvador, Sete de Abril",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitória 2026",
@@ -1807,7 +1806,7 @@
    "origem": "buscador",
    "local": "Salvador, Cabula",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do vitória autografada pelos jogadores",
@@ -1823,7 +1822,7 @@
    "origem": "buscador",
    "local": "Salvador, Campinas de Pirajá",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória Retrô Masculina",
@@ -1839,7 +1838,7 @@
    "origem": "buscador",
    "local": "Salvador, Trobogy",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitória feminina 2026",
@@ -1855,7 +1854,7 @@
    "origem": "buscador",
    "local": "Salvador, Pau da Lima",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória Volt 2023 III Doação de Órgãos - Tamanho GG",
@@ -1871,7 +1870,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória Volt 2023 II Reserva - Tamanho GG",
@@ -1887,7 +1886,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória Volt Roxa Goleiro/Especial - Tamanho G",
@@ -1903,7 +1902,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória Umbro Titular Sou Mais Vitória 2004 Padrão I - Tamanho G",
@@ -1919,7 +1918,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória Topper 2002 Titular Novo Marea - Tamanho G",
@@ -1935,7 +1934,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória Penalty 2013 Titular OAS Imóveis Feminina - Tamanho GG",
@@ -1951,7 +1950,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória Campanha de Sangue 2012 - Tamanho M",
@@ -1967,7 +1966,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitória Modelo Novo",
@@ -1983,7 +1982,7 @@
    "origem": "buscador",
    "local": "Salvador, São Rafael",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória Kappa",
@@ -1999,7 +1998,7 @@
    "origem": "buscador",
    "local": "Santa Maria, Nossa Senhora de Fátima",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória gola Polo tamanho P. 29,00",
@@ -2015,7 +2014,7 @@
    "origem": "buscador",
    "local": "Fortaleza, Jardim Guanabara",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitoria de Jogo Dellerba,Número Pintado",
@@ -2031,7 +2030,7 @@
    "origem": "buscador",
    "local": "São Paulo, Jardim Adelfiore",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória BA Original Volt 2024 Pequeno Defeito Futebol",
@@ -2047,7 +2046,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Monumento",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "camisa original vitória volt 2025 tamanho gg",
@@ -2063,7 +2062,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Nova York",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória BA Original Volt 2022 Futebol",
@@ -2079,7 +2078,7 @@
    "origem": "buscador",
    "local": "São Paulo, Cambuci",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "CAMISA DA VITÓRIA",
@@ -2095,7 +2094,7 @@
    "origem": "buscador",
    "local": "Fortaleza, Prefeito José Walter",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória 2 Masculina",
@@ -2111,7 +2110,7 @@
    "origem": "buscador",
    "local": "Salvador, São Gonçalo",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória- Muriel 10- infantil tamanho P",
@@ -2127,7 +2126,7 @@
    "origem": "buscador",
    "local": "Rio de Janeiro, Botafogo",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "CAMISA DO VITÓRIA 2026",
@@ -2143,7 +2142,7 @@
    "origem": "buscador",
    "local": "Salvador, Jardim das Margaridas",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitória da consciência negra",
@@ -2159,7 +2158,7 @@
    "origem": "buscador",
    "local": "Salvador, Caminho das Árvores",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitória de viagem",
@@ -2175,7 +2174,7 @@
    "origem": "buscador",
    "local": "Salvador, Caminho das Árvores",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "CAMISA DO VITÓRIA 2026/27",
@@ -2191,7 +2190,7 @@
    "origem": "buscador",
    "local": "Lauro de Freitas, Vila Praiana",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória Masculina",
@@ -2207,7 +2206,7 @@
    "origem": "buscador",
    "local": "Salvador, Ribeira",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisas Vitória dryfit Premium sublimada, top!",
@@ -2223,7 +2222,7 @@
    "origem": "buscador",
    "local": "Salvador, Novo Marotinho",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitória",
@@ -2239,7 +2238,7 @@
    "origem": "buscador",
    "local": "Salvador, Águas Claras",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória 3D Premium top",
@@ -2255,7 +2254,7 @@
    "origem": "buscador",
    "local": "Camaçari, Barra do Jacuípe",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitória outubro Rosa 2023",
@@ -2271,7 +2270,7 @@
    "origem": "buscador",
    "local": "Salvador, Caminho das Árvores",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do Vitória (GG)",
@@ -2287,7 +2286,7 @@
    "origem": "buscador",
    "local": "Salvador, Amaralina",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória Puma modelo 2014",
@@ -2303,7 +2302,7 @@
    "origem": "buscador",
    "local": "Salvador, Santo Antônio",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa do vitória ?",
@@ -2319,7 +2318,7 @@
    "origem": "buscador",
    "local": "Salvador, Beiru/ Tancredo Neves",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Feminina EC Vitória Branca Oficial Volt - Tam. G - 149",
@@ -2335,7 +2334,7 @@
    "origem": "buscador",
    "local": "Salvador, Itaigara",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa I oficial Vitória 2026",
@@ -2351,7 +2350,7 @@
    "origem": "buscador",
    "local": "Joinville, Boa Vista",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "camisa original 2025 2026 lampions vitória tamanho m vermelha preto copa nordeste",
@@ -2367,7 +2366,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "blusa polo preta feminina esporte clube vitória tam p",
@@ -2383,7 +2382,7 @@
    "origem": "buscador",
    "local": "Salvador, Costa Azul",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisas tailandesas do bahia e vitoria",
@@ -2399,7 +2398,7 @@
    "origem": "buscador",
    "local": "Salvador, Imbuí",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa esporte clube vitória 25/26",
@@ -2415,7 +2414,7 @@
    "origem": "buscador",
    "local": "Salvador, Sussuarana",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa esporte clube Vitória 3D",
@@ -2431,7 +2430,7 @@
    "origem": "buscador",
    "local": "Salvador, Sussuarana",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Vitória camisas",
@@ -2447,7 +2446,7 @@
    "origem": "buscador",
    "local": "Salvador, Graça",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "2ª CAMISA DO VITÓRIA",
@@ -2463,7 +2462,7 @@
    "origem": "buscador",
    "local": "Salvador, Brotas",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01"
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Camisa Vitória - 23",
