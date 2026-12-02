@@ -1,5 +1,5 @@
 {
- "atualizado_em": "02/12/2026 às 09:20",
+ "atualizado_em": "02/12/2026 às 13:30",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "02/12/2026 09:20"
+   "ultima_leitura": "02/12/2026 13:30"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 17,
-   "ultima_leitura": "02/12/2026 09:20"
+   "ultima_leitura": "02/12/2026 13:30"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "02/12/2026 09:20"
+   "ultima_leitura": "02/12/2026 13:30"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 8,
-   "ultima_leitura": "02/12/2026 09:20"
+   "ultima_leitura": "02/12/2026 13:30"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 20,
-   "ultima_leitura": "02/12/2026 09:20"
+   "ultima_leitura": "02/12/2026 13:30"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "02/12/2026 09:20"
+   "ultima_leitura": "02/12/2026 13:30"
   },
   {
    "nome": "Chanti Sports",
@@ -55,7 +55,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 7,
-   "ultima_leitura": "02/12/2026 09:20"
+   "ultima_leitura": "02/12/2026 13:30"
   },
   {
    "nome": "Arara de Jogo",
@@ -63,7 +63,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "02/12/2026 09:20"
+   "ultima_leitura": "02/12/2026 13:30"
   },
   {
    "nome": "Atrox Casual Club",
@@ -71,7 +71,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "02/12/2026 09:20"
+   "ultima_leitura": "02/12/2026 13:30"
   },
   {
    "nome": "Originais do Fut",
@@ -79,7 +79,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "02/12/2026 09:20"
+   "ultima_leitura": "02/12/2026 13:30"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -87,7 +87,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "02/12/2026 09:20"
+   "ultima_leitura": "02/12/2026 13:30"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -95,7 +95,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "02/12/2026 09:20"
+   "ultima_leitura": "02/12/2026 13:30"
   },
   {
    "nome": "Futclassics",
@@ -103,7 +103,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "02/12/2026 09:20"
+   "ultima_leitura": "02/12/2026 13:30"
   },
   {
    "nome": "BK Camisas",
@@ -120,7 +120,7 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "02/12/2026 09:20"
+   "ultima_leitura": "02/12/2026 13:30"
   },
   {
    "nome": "OLX",
@@ -318,14 +318,14 @@
    "visto_em": "2026-12-02"
   },
   {
-   "titulo": "Camisa Vitória - 1994",
+   "titulo": "Camisa Vitória - 94",
    "loja": "Arara de Jogo",
    "url": "https://araradejogo.lojavirtualnuvem.com.br/produtos/camisa-vitoria-1994-zvxwr/",
    "preco": 599.9,
    "preco_de": null,
    "foto": "https://acdn-us.mitiendanube.com/stores/006/774/307/products/sem-nome-1540-x-2050-px-096d756d200988823817877402298714-480-0.webp",
    "disponivel": true,
-   "ano": 1994,
+   "ano": null,
    "tamanho": "",
    "tipo": "",
    "origem": "loja",
@@ -378,14 +378,14 @@
    "visto_em": "2026-12-02"
   },
   {
-   "titulo": "Camisa Polo Vitória - 2026",
+   "titulo": "Camisa Polo Vitória - 26",
    "loja": "Arara de Jogo",
    "url": "https://araradejogo.lojavirtualnuvem.com.br/produtos/camisa-polo-vitoria-2026-37qga/",
    "preco": 99.9,
    "preco_de": null,
    "foto": "https://acdn-us.mitiendanube.com/stores/006/774/307/products/padrao-site-1024x1024-331c575228cb0d53f717889872767055-480-0.webp",
    "disponivel": true,
-   "ano": 2026,
+   "ano": null,
    "tamanho": "",
    "tipo": "",
    "origem": "loja",
