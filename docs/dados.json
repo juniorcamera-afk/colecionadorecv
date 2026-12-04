@@ -1,5 +1,5 @@
 {
- "atualizado_em": "04/12/2026 às 18:00",
+ "atualizado_em": "04/12/2026 às 20:05",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,15 +7,15 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "04/12/2026 18:00"
+   "ultima_leitura": "04/12/2026 20:05"
   },
   {
    "nome": "Brechó do Futebol",
    "tipo": "shopify",
    "site": "https://brechodofutebol.com",
    "estado": "ok",
-   "qtd": 15,
-   "ultima_leitura": "04/12/2026 18:00"
+   "qtd": 16,
+   "ultima_leitura": "04/12/2026 20:05"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "04/12/2026 18:00"
+   "ultima_leitura": "04/12/2026 20:05"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 8,
-   "ultima_leitura": "04/12/2026 18:00"
+   "ultima_leitura": "04/12/2026 20:05"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 20,
-   "ultima_leitura": "04/12/2026 18:00"
+   "ultima_leitura": "04/12/2026 20:05"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "04/12/2026 18:00"
+   "ultima_leitura": "04/12/2026 20:05"
   },
   {
    "nome": "Chanti Sports",
@@ -55,7 +55,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 7,
-   "ultima_leitura": "04/12/2026 18:00"
+   "ultima_leitura": "04/12/2026 20:05"
   },
   {
    "nome": "Arara de Jogo",
@@ -63,7 +63,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "04/12/2026 18:00"
+   "ultima_leitura": "04/12/2026 20:05"
   },
   {
    "nome": "Atrox Casual Club",
@@ -71,7 +71,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "04/12/2026 18:00"
+   "ultima_leitura": "04/12/2026 20:05"
   },
   {
    "nome": "Originais do Fut",
@@ -79,7 +79,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "04/12/2026 18:00"
+   "ultima_leitura": "04/12/2026 20:05"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -87,7 +87,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "04/12/2026 18:00"
+   "ultima_leitura": "04/12/2026 20:05"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -95,7 +95,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "04/12/2026 18:00"
+   "ultima_leitura": "04/12/2026 20:05"
   },
   {
    "nome": "Futclassics",
@@ -103,7 +103,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "04/12/2026 18:00"
+   "ultima_leitura": "04/12/2026 20:05"
   },
   {
    "nome": "BK Camisas",
@@ -120,13 +120,14 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "04/12/2026 18:00"
+   "ultima_leitura": "04/12/2026 20:05"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
    "qtd": 7,
    "ultima_leitura": "04/12/2026 18:00"
   },
@@ -134,7 +135,8 @@
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
    "qtd": 1,
    "ultima_leitura": "04/12/2026 18:00"
   }
@@ -2638,6 +2640,21 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
+   "desde": "2026-12-04",
+   "visto_em": "2026-12-04"
+  },
+  {
+   "titulo": "Vitória 2025 Primeira Camisa Tam M N 17.",
+   "loja": "Brechó do Futebol",
+   "url": "https://brechodofutebol.com/products/vitoria-2025-primeira-camisa-tam-m-n-17",
+   "preco": 265.0,
+   "preco_de": null,
+   "foto": "https://cdn.shopify.com/s/files/1/0940/8269/5487/files/IMG_4266-Photoroom_bfa7d727-9ca4-4c7f-861f-8be491291997.jpg?v=1796409879",
+   "disponivel": true,
+   "ano": 2025,
+   "tamanho": "M",
+   "tipo": "",
+   "origem": "loja",
    "desde": "2026-12-04",
    "visto_em": "2026-12-04"
   },
