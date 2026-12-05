@@ -10,6 +10,7 @@ from instagram import meu_id, API  # noqa: E402
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://colecionador1899.com.br"
+SHEET_CSV = "https://docs.google.com/spreadsheets/d/1IwUwQE7sXY7mMbOqz-r-j4uyGXJrNEGWk1CuOPutaww/export?format=csv"
 JUNK = re.compile(r"foto:|📸|📱|cupom|fullphone|https?://|cr[eé]dito", re.I)
 HASH = re.compile(r"#\w+", re.U)
 SECOES = {
@@ -196,9 +197,22 @@ def sitemap(todos):
 def main():
     csvf = Path(__file__).parent / "posts_make.csv"
     if csvf.exists():  # posts exportados pelo Make (planilha) — não precisa do token da Meta
-        import csv
-        with open(csvf, encoding="utf-8", newline="") as f:
-            posts = [{k: (v or None) for k, v in r.items()} for r in csv.DictReader(f)]
+        import csv, io
+        def ler(txt):
+            return [{k: (v or None) for k, v in r.items()} for r in csv.DictReader(io.StringIO(txt, newline=""))]
+        posts = ler(csvf.read_text(encoding="utf-8"))
+        try:  # versão mais nova, direto da planilha que o Make alimenta
+            r = requests.get(SHEET_CSV, timeout=40)
+            if r.status_code == 200 and r.text.startswith("id,"):
+                novos = ler(r.text)
+                ids = {p["id"] for p in novos}
+                posts = novos + [p for p in posts if p["id"] not in ids]
+                csvf.write_text(r.text, encoding="utf-8")
+                print("planilha lida:", len(novos), "posts")
+            else:
+                print("planilha ainda não está pública (HTTP", r.status_code, "); uso a cópia guardada")
+        except requests.RequestException as e:
+            print("planilha fora do ar; uso a cópia guardada:", e)
         todos = {"noticias": processar("noticias", posts), "colecao": processar("colecao", [])}
         sitemap(todos)
         print("[make] notícias:", len(todos["noticias"]), "| posts lidos:", len(posts))
