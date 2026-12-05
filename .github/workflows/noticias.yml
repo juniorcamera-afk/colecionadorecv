@@ -1,8 +1,8 @@
 name: Notícias do Instagram
 
 on:
-  schedule:
-    - cron: "15 */3 * * *"
+  # schedule:
+    # PAUSADO (Meta bloqueou a API) - cron: "15 */3 * * *"
   workflow_dispatch:
 
 permissions:

@@ -303,7 +303,6 @@ footer a{color:#fff}
 
 <section class="sec g" id="insta" hidden><div class="w">
   <div class="ttl"><h2>Lojas no Instagram</h2><div class="ln"><span></span></div><p>Peças que lojas de colecionismo postaram agora. Chame a loja direto no perfil dela.</p></div>
-  <div class="grid" id="igrid"></div>
   <div id="ilojas"></div>
   <p class="note">Posts públicos de cada loja, atualizados algumas vezes por dia. Não vendemos nada. Quem prefere não aparecer aqui pode avisar em contato.margempro@gmail.com e a loja sai.</p>
 </div></section>
@@ -440,12 +439,10 @@ fetch("instagram.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   const lojas=Object.entries(d.perfis).filter(([u,v])=>v.status==="ok"&&(!FORA.has(u)&&(comPost.has(u)||eLoja(u,v)))).map(([u,v])=>({u,nome:v.nome||u,seg:v.seguidores||0,foto:v.foto||""})).sort((a,b)=>b.seg-a.seg);
   if(!lojas.length)return;
   const top=new Set(lojas.slice(0,30).map(l=>l.u));const ps=posts.filter(p=>top.has(p.perfil)).sort((a,b)=>(a.vendida?1:0)-(b.vendida?1:0)||(b.data||"").localeCompare(a.data||"")).slice(0,24);
-  $("igrid").innerHTML=ps.map(x=>`<a class="card${x.vendida?" sold":""}" href="${esc(x.link)}" target="_blank" rel="noopener"><div class="im"><div class="ph"><span>1899</span></div><img src="${esc(x.foto)}" alt="Post de @${esc(x.perfil)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="pr">${x.vendida?"Vendida":(x.preco?esc(brl(x.preco)):"Ver no perfil")}</span></div><div class="cb"><h3>@${esc(x.perfil)}</h3><p>Ver no Instagram</p></div></a>`).join("");
   const fmt=n=>n>=1000?(n/1000).toFixed(n>=10000?0:1).replace(".",",")+" mil":String(n);
   const lk=l=>`https://www.instagram.com/${encodeURIComponent(l.u)}/`;
   const gr=lojas.slice(0,30),pq=lojas.slice(30);
-  $("ilojas").innerHTML=(gr.length?`<h3 class="sub">Lojas em destaque</h3><div class="ilj">${gr.map(l=>`<a href="${lk(l)}" target="_blank" rel="noopener"><b>@${esc(l.u)}</b><small>${esc(l.nome)}${l.seg?" · "+fmt(l.seg)+" seguidores":""}</small></a>`).join("")}</div>`:"")
-   +(pq.length?`<details class="mlj"><summary>Mais lojas <small>(${pq.length} perfis)</small></summary><div class="mgr">${pq.map(l=>`<a href="${lk(l)}" target="_blank" rel="noopener">@${esc(l.u)}</a>`).join("")}</div></details>`:"");
+  $("ilojas").innerHTML=(gr.length?`<h3 class="sub">Lojas em destaque</h3><div class="ilj">${gr.map(l=>`<a href="${lk(l)}" target="_blank" rel="noopener"><b>@${esc(l.u)}</b><small>${esc(l.nome)}${l.seg?" · "+fmt(l.seg)+" seguidores":""}</small></a>`).join("")}</div>`:"");
   $("insta").hidden=false;
   const m=document.querySelector(".menu");if(m&&!m.querySelector('[href="#insta"]'))m.insertAdjacentHTML("beforeend",'<a href="#insta">Instagram</a>');
 }).catch(()=>{});

@@ -1,8 +1,8 @@
 name: Ler Instagram dos colecionadores
 
 on:
-  schedule:
-    - cron: "40 */6 * * *"   # 4 vezes por dia, cada rodada lê um lote de perfis
+  # schedule:
+    # PAUSADO (Meta bloqueou a API) - cron: "40 */6 * * *"   # 4 vezes por dia, cada rodada lê um lote de perfis
   workflow_dispatch:
 
 permissions:
