@@ -29,6 +29,13 @@
     {"nome": "Grafital", "tipo": "pagina", "site": "https://www.grafital.com.br",
      "paginas": ["/buscar?q=vitoria"]},
 
+    {"nome": "Centauro", "tipo": "pagina", "site": "https://www.centauro.com.br",
+     "paginas": ["/nav/linha/vitoriaba", "/busca/vitoria"]},
+    {"nome": "Netshoes", "tipo": "pagina", "site": "https://www.netshoes.com.br",
+     "paginas": ["/busca/camisa-do-vitoria", "/vitoria"]},
+    {"nome": "Dafiti", "tipo": "pagina", "site": "https://www.dafiti.com.br",
+     "paginas": ["/esporte/retromania/", "/catalog/?q=camisa+vitoria"]},
+
     {"nome": "OLX", "tipo": "olx", "buscas": ["camisa vitória original", "camisa vitória antiga", "camisa vitória de jogo"]},
 
     {"nome": "Mercado Livre", "tipo": "mercadolivre", "buscas": ["camisa vitoria original", "camisa vitoria antiga"],
