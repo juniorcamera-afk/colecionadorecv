@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://colecionadorecv.com.br/sitemap.xml
+Sitemap: https://colecionador1899.com.br/sitemap.xml
