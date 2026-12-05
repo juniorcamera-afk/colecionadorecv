@@ -1,0 +1,12 @@
+name: Teste de foto (diagnóstico)
+on:
+  workflow_dispatch:
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: python robo/teste_foto.py
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
