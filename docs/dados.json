@@ -1,5 +1,5 @@
 {
- "atualizado_em": "05/12/2026 às 16:06",
+ "atualizado_em": "05/12/2026 às 16:27",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "05/12/2026 16:06"
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 15,
-   "ultima_leitura": "05/12/2026 16:06"
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "05/12/2026 16:06"
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 8,
-   "ultima_leitura": "05/12/2026 16:06"
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 20,
-   "ultima_leitura": "05/12/2026 16:06"
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,15 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "05/12/2026 16:06"
+   "ultima_leitura": "05/12/2026 16:27"
+  },
+  {
+   "nome": "Hall da Fama",
+   "tipo": "woocommerce",
+   "site": "https://halldafama.com.br",
+   "estado": "ok",
+   "qtd": 6,
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "Chanti Sports",
@@ -55,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 7,
-   "ultima_leitura": "05/12/2026 16:06"
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "Arara de Jogo",
@@ -63,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "05/12/2026 16:06"
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "Atrox Casual Club",
@@ -71,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "05/12/2026 16:06"
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "Originais do Fut",
@@ -79,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "05/12/2026 16:06"
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -87,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "05/12/2026 16:06"
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -95,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "05/12/2026 16:06"
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "Futclassics",
@@ -103,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "05/12/2026 16:06"
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "BK Camisas",
@@ -120,29 +128,28 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "05/12/2026 16:06"
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
-   "qtd": 15,
-   "ultima_leitura": "05/12/2026 11:55"
+   "estado": "ok",
+   "qtd": 6,
+   "ultima_leitura": "05/12/2026 16:27"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
    "estado": "ok",
-   "qtd": 28,
-   "ultima_leitura": "05/12/2026 16:06"
+   "qtd": 4,
+   "ultima_leitura": "05/12/2026 16:27"
   }
  ],
  "buscador_uso": {
   "mes": "2026-12",
-  "creditos": 160
+  "creditos": 170
  },
  "anuncios": [
   {
@@ -2478,8 +2485,8 @@
    "tipo": "",
    "origem": "buscador",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01",
-   "foto_tentativas": 2
+   "visto_em": "2026-12-05",
+   "foto_tentativas": 1
   },
   {
    "titulo": "Camisa Vitória Jacquard Preta E Dourada",
@@ -2573,8 +2580,7 @@
    "tipo": "",
    "origem": "buscador",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-05",
-   "foto_tentativas": 1
+   "visto_em": "2026-12-05"
   },
   {
    "titulo": "Camisa Vitória BA - Roupas Esportivas - Parque Cruzeiro do Sul, São Paulo 1556498199",
@@ -2589,8 +2595,7 @@
    "tipo": "",
    "origem": "buscador",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-05",
-   "foto_tentativas": 1
+   "visto_em": "2026-12-05"
   },
   {
    "titulo": "Camisa do Vitória treino 50R$ - Roupas Esportivas - Cosme de Farias, Salvador 1552925322",
@@ -2618,11 +2623,10 @@
    "disponivel": true,
    "ano": 2026,
    "tamanho": "",
-   "tipo": "",
+   "tipo": "Autografada",
    "origem": "buscador",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-05",
-   "foto_tentativas": 1
+   "visto_em": "2026-12-05"
   },
   {
    "titulo": "Camisa Vitória Volt 2023 Away Tamamho M Original (Usado)",
@@ -2842,17 +2846,17 @@
    "visto_em": "2026-12-05"
   },
   {
-   "titulo": "Camisa Vitória Retrô 1972 Vermelho - Gg",
+   "titulo": "Camisa Vitória Retrô 1972 | Parcelamento sem juros",
    "loja": "Mercado Livre",
    "url": "https://www.mercadolivre.com.br/camisa-vitoria-retro-1972/up/MLBU3706363858",
-   "preco": 161.25,
+   "preco": null,
    "preco_de": null,
    "foto": "http://http2.mlstatic.com/D_NQ_NP_695435-MLB103085891755_122025-F.jpg",
    "disponivel": true,
    "ano": 1972,
-   "tamanho": "GG",
+   "tamanho": "",
    "tipo": "Retrô",
-   "origem": "loja",
+   "origem": "buscador",
    "desde": "2026-12-05",
    "visto_em": "2026-12-05"
   },
@@ -3170,6 +3174,83 @@
    "origem": "loja",
    "desde": "2026-12-05",
    "visto_em": "2026-12-05"
+  },
+  {
+   "titulo": "Camisa Penalty Vitória 2012 autografada elenco",
+   "loja": "Hall da Fama",
+   "url": "https://halldafama.com.br/produto/camisa-penalty-vitoria-2012-autografada-elenco/",
+   "preco": 1250.0,
+   "preco_de": null,
+   "foto": "https://halldafama.com.br/wp-content/uploads/2020/09/HA0910-1.jpg",
+   "disponivel": true,
+   "ano": 2012,
+   "tamanho": "",
+   "tipo": "Autografada",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05"
+  },
+  {
+   "titulo": "Camisa Vitória (BA) autografada elenco",
+   "loja": "Hall da Fama",
+   "url": "https://halldafama.com.br/produto/camisa-vitoria-ba-autografada-elenco/",
+   "preco": 900.0,
+   "preco_de": null,
+   "foto": "https://halldafama.com.br/wp-content/uploads/2020/09/0684d7f8eaeef025fdb4740c87f3807f.jpg",
+   "disponivel": true,
+   "ano": null,
+   "tamanho": "",
+   "tipo": "Autografada",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05"
+  },
+  {
+   "titulo": "Camisa Topper Vitória autografada Edílson",
+   "loja": "Hall da Fama",
+   "url": "https://halldafama.com.br/produto/camisa-topper-vitoria-autografada-edilson/",
+   "preco": 1200.0,
+   "preco_de": null,
+   "foto": "https://halldafama.com.br/wp-content/uploads/2020/09/HA0863-1.jpg",
+   "disponivel": true,
+   "ano": null,
+   "tamanho": "",
+   "tipo": "Autografada",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05"
+  },
+  {
+   "titulo": "Camisa Vitória 2025 Uniforme 2 Jogo Masculino Original",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-2025-uniforme-2-jogo-masculino-original/up/MLBU3333259214",
+   "preco": null,
+   "preco_de": null,
+   "foto": "",
+   "disponivel": true,
+   "ano": 2025,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "foto_tentativas": 1
+  },
+  {
+   "titulo": "Camisa Vitória Volt 2024 Campanha Autismo Original (Usado)",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-volt-2024-campanha-autismo-original/up/MLBU4356414425",
+   "preco": null,
+   "preco_de": null,
+   "foto": "",
+   "disponivel": true,
+   "ano": 2024,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "foto_tentativas": 1
   },
   {
    "titulo": "Vitória 2024 Segunda Camisa Tam M.",
