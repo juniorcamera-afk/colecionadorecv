@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from instagram import meu_id, API  # noqa: E402
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
-SITE = "https://colecionador1899.com.br"
+SITE = "https://colecionadorecv.com.br"
 JUNK = re.compile(r"foto:|📸|📱|cupom|fullphone|https?://|cr[eé]dito", re.I)
 HASH = re.compile(r"#\w+", re.U)
 SECOES = {
