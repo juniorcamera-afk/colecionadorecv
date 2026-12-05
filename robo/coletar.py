@@ -621,11 +621,11 @@ def completar_fotos(anuncios, maximo=15):
         try:
             r = requests.post("https://api.tavily.com/extract", timeout=120,
                               headers={"Authorization": f"Bearer {chave_api}"},
-                              json={"urls": [a["url"] for a in lote], "extract_depth": "basic", "include_images": True})
+                              json={"urls": [a["url"] for a in lote], "extract_depth": "advanced" if any(a.get("foto_tentativas", 0) >= 1 for a in lote) else "basic", "include_images": True})
         except requests.RequestException as e:
             print("   fotos: falhou", e)
             return
-        USO_BUSCADOR["creditos"] += 1
+        USO_BUSCADOR["creditos"] += 2 if any(a.get("foto_tentativas", 0) >= 1 for a in lote) else 1
         for a in lote:
             a["foto_tentativas"] = a.get("foto_tentativas", 0) + 1
         if r.status_code != 200:
