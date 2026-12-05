@@ -194,6 +194,15 @@ def sitemap(todos):
 
 
 def main():
+    csvf = Path(__file__).parent / "posts_make.csv"
+    if csvf.exists():  # posts exportados pelo Make (planilha) — não precisa do token da Meta
+        import csv
+        with open(csvf, encoding="utf-8", newline="") as f:
+            posts = [{k: (v or None) for k, v in r.items()} for r in csv.DictReader(f)]
+        todos = {"noticias": processar("noticias", posts), "colecao": processar("colecao", [])}
+        sitemap(todos)
+        print("[make] notícias:", len(todos["noticias"]), "| posts lidos:", len(posts))
+        return
     tok = os.environ.get("INSTAGRAM_TOKEN", "").strip()
     if not tok:
         print("sem token; não mexo em nada"); return
