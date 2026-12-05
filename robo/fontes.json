@@ -1,44 +1,127 @@
 {
   "_explicacao": "Lista de lojas que o robô visita. Para incluir uma loja nova, copie um bloco, troque nome, tipo e endereço. Tipos aceitos: shopify, woocommerce, nuvemshop, wix, pagina, olx, mercadolivre.",
   "fontes": [
-    {"nome": "Brechó FC", "tipo": "shopify", "site": "https://brechofc.com"},
-    {"nome": "Brechó do Futebol", "tipo": "shopify", "site": "https://brechodofutebol.com"},
-    {"nome": "Garrincha Shirts", "tipo": "shopify", "site": "https://www.garrinchashirts.com"},
-
-    {"nome": "Vestiário Futebol", "tipo": "woocommerce", "site": "https://vestiariofutebol.com.br"},
-    {"nome": "Memórias do Esporte", "tipo": "woocommerce", "site": "https://memoriasdoesporteoficial.com.br"},
-    {"nome": "Minas Retrô", "tipo": "woocommerce", "site": "https://minasretro.com.br"},
-    {"nome": "Hall da Fama", "tipo": "woocommerce", "site": "https://halldafama.com.br"},
-
-    {"nome": "Chanti Sports", "tipo": "nuvemshop", "site": "https://www.chantisports.com.br",
-     "paginas": ["/nacional/norte-nordeste/bahia1/vitoria/", "/search/?q=vitoria"]},
-    {"nome": "Arara de Jogo", "tipo": "nuvemshop", "site": "https://araradejogo.lojavirtualnuvem.com.br",
-     "paginas": ["/brasileiros/nordeste/", "/search/?q=vitoria"]},
-    {"nome": "Atrox Casual Club", "tipo": "nuvemshop", "site": "https://www.atroxcasualclub.com",
-     "paginas": ["/search/?q=vitoria"]},
-    {"nome": "Originais do Fut", "tipo": "nuvemshop", "site": "https://www.originaisdofut.com",
-     "paginas": ["/search/?q=vitoria"]},
-    {"nome": "Camisas Fan Clube", "tipo": "nuvemshop", "site": "https://www.camisasfanclube.com.br",
-     "paginas": ["/search/?q=vitoria", "/times/brasileiros/vitoria/"]},
-    {"nome": "Arena Camisas de Futebol", "tipo": "nuvemshop", "site": "https://www.arenacamisasdefutebol.com",
-     "paginas": ["/search/?q=vitoria"]},
-
-    {"nome": "Futclassics", "tipo": "wix", "site": "https://www.futclassics.com.br"},
-    {"nome": "BK Camisas", "tipo": "wix", "site": "https://www.bkcamisas.com"},
-
-    {"nome": "Grafital", "tipo": "pagina", "site": "https://www.grafital.com.br",
-     "paginas": ["/buscar?q=vitoria"]},
-
-    {"nome": "Centauro", "tipo": "pagina", "site": "https://www.centauro.com.br",
-     "paginas": ["/nav/linha/vitoriaba", "/busca/vitoria"]},
-    {"nome": "Netshoes", "tipo": "pagina", "site": "https://www.netshoes.com.br",
-     "paginas": ["/busca/camisa-do-vitoria", "/vitoria"]},
-    {"nome": "Dafiti", "tipo": "pagina", "site": "https://www.dafiti.com.br",
-     "paginas": ["/esporte/retromania/", "/catalog/?q=camisa+vitoria"]},
-
-    {"nome": "OLX", "tipo": "olx", "buscas": ["camisa vitória original", "camisa vitória antiga", "camisa vitória de jogo"]},
-
-    {"nome": "Mercado Livre", "tipo": "mercadolivre", "buscas": ["camisa vitoria original", "camisa vitoria antiga"],
-     "_obs": "Só funciona depois de criar a aplicação no Mercado Livre e cadastrar as chaves no GitHub (veja o LEIA-ME)."}
+    {
+      "nome": "Brechó FC",
+      "tipo": "shopify",
+      "site": "https://brechofc.com"
+    },
+    {
+      "nome": "Brechó do Futebol",
+      "tipo": "shopify",
+      "site": "https://brechodofutebol.com"
+    },
+    {
+      "nome": "Garrincha Shirts",
+      "tipo": "shopify",
+      "site": "https://www.garrinchashirts.com"
+    },
+    {
+      "nome": "Vestiário Futebol",
+      "tipo": "woocommerce",
+      "site": "https://vestiariofutebol.com.br"
+    },
+    {
+      "nome": "Memórias do Esporte",
+      "tipo": "woocommerce",
+      "site": "https://memoriasdoesporteoficial.com.br"
+    },
+    {
+      "nome": "Minas Retrô",
+      "tipo": "woocommerce",
+      "site": "https://minasretro.com.br"
+    },
+    {
+      "nome": "Hall da Fama",
+      "tipo": "woocommerce",
+      "site": "https://halldafama.com.br"
+    },
+    {
+      "nome": "Chanti Sports",
+      "tipo": "nuvemshop",
+      "site": "https://www.chantisports.com.br",
+      "paginas": [
+        "/nacional/norte-nordeste/bahia1/vitoria/",
+        "/search/?q=vitoria"
+      ]
+    },
+    {
+      "nome": "Arara de Jogo",
+      "tipo": "nuvemshop",
+      "site": "https://araradejogo.lojavirtualnuvem.com.br",
+      "paginas": [
+        "/brasileiros/nordeste/",
+        "/search/?q=vitoria"
+      ]
+    },
+    {
+      "nome": "Atrox Casual Club",
+      "tipo": "nuvemshop",
+      "site": "https://www.atroxcasualclub.com",
+      "paginas": [
+        "/search/?q=vitoria"
+      ]
+    },
+    {
+      "nome": "Originais do Fut",
+      "tipo": "nuvemshop",
+      "site": "https://www.originaisdofut.com",
+      "paginas": [
+        "/search/?q=vitoria"
+      ]
+    },
+    {
+      "nome": "Camisas Fan Clube",
+      "tipo": "nuvemshop",
+      "site": "https://www.camisasfanclube.com.br",
+      "paginas": [
+        "/search/?q=vitoria",
+        "/times/brasileiros/vitoria/"
+      ]
+    },
+    {
+      "nome": "Arena Camisas de Futebol",
+      "tipo": "nuvemshop",
+      "site": "https://www.arenacamisasdefutebol.com",
+      "paginas": [
+        "/search/?q=vitoria"
+      ]
+    },
+    {
+      "nome": "Futclassics",
+      "tipo": "wix",
+      "site": "https://www.futclassics.com.br"
+    },
+    {
+      "nome": "BK Camisas",
+      "tipo": "wix",
+      "site": "https://www.bkcamisas.com"
+    },
+    {
+      "nome": "Grafital",
+      "tipo": "pagina",
+      "site": "https://www.grafital.com.br",
+      "paginas": [
+        "/buscar?q=vitoria"
+      ]
+    },
+    {
+      "nome": "OLX",
+      "tipo": "olx",
+      "buscas": [
+        "camisa vitória original",
+        "camisa vitória antiga",
+        "camisa vitória de jogo"
+      ]
+    },
+    {
+      "nome": "Mercado Livre",
+      "tipo": "mercadolivre",
+      "buscas": [
+        "camisa vitoria original",
+        "camisa vitoria antiga"
+      ],
+      "_obs": "Só funciona depois de criar a aplicação no Mercado Livre e cadastrar as chaves no GitHub (veja o LEIA-ME)."
+    }
   ]
 }
