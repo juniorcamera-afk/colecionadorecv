@@ -393,6 +393,7 @@ const render=()=>{
   let r=D.anuncios.filter(a=>(st.v||a.disponivel)&&(!tm||a.tamanho===tm)&&(!ot||(ot==="r")===RETRO.test(a.titulo))&&T[2](a)&&(!q||norm(`${a.titulo} ${a.loja} ${a.tipo} ${a.ano||""} ${a.tamanho}`).includes(q)));
   r.sort({novo:(a,b)=>(b.disponivel-a.disponivel)||String(b.desde).localeCompare(String(a.desde))||(a.ano||9999)-(b.ano||9999),
     p:(a,b)=>(a.preco??1e9)-(b.preco??1e9),P:(a,b)=>(b.preco??-1)-(a.preco??-1),a:(a,b)=>(a.ano||9999)-(b.ano||9999)}[o]);
+  r.sort((a,b)=>(!a.foto)-(!b.foto));
   $("count").textContent=`${r.length} ${r.length===1?"camisa":"camisas"}`;
   const vis=r.slice(0,st.n);
   $("grid").innerHTML=r.length?vis.map(a=>card(a)).join(""):`<div class="empty">Nenhuma camisa nessa seleção agora. Tente outra época ou limpe a busca.</div>`;fix($("grid"));
