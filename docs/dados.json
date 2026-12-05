@@ -1,5 +1,5 @@
 {
- "atualizado_em": "05/12/2026 às 04:26",
+ "atualizado_em": "05/12/2026 às 06:04",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "05/12/2026 04:26"
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "05/12/2026 04:26"
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "05/12/2026 04:26"
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 8,
-   "ultima_leitura": "05/12/2026 04:26"
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 20,
-   "ultima_leitura": "05/12/2026 04:26"
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "05/12/2026 04:26"
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "Chanti Sports",
@@ -55,7 +55,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 7,
-   "ultima_leitura": "05/12/2026 04:26"
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "Arara de Jogo",
@@ -63,7 +63,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "05/12/2026 04:26"
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "Atrox Casual Club",
@@ -71,7 +71,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "05/12/2026 04:26"
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "Originais do Fut",
@@ -79,7 +79,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "05/12/2026 04:26"
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -87,7 +87,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "05/12/2026 04:26"
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -95,7 +95,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "05/12/2026 04:26"
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "Futclassics",
@@ -103,7 +103,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "05/12/2026 04:26"
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "BK Camisas",
@@ -118,33 +118,30 @@
    "nome": "Grafital",
    "tipo": "pagina",
    "site": "https://www.grafital.com.br",
-   "estado": "erro",
-   "erro": "HTTPSConnectionPool(host='www.grafital.com.br', port=443): Max retries exceeded with url: /buscar?q=vitoria (Caused by N",
+   "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "05/12/2026 02:15"
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
-   "qtd": 15,
-   "ultima_leitura": "05/12/2026 00:12"
+   "estado": "ok",
+   "qtd": 14,
+   "ultima_leitura": "05/12/2026 06:04"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
+   "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "05/12/2026 00:12"
+   "ultima_leitura": "05/12/2026 06:04"
   }
  ],
  "buscador_uso": {
   "mes": "2026-12",
-  "creditos": 118
+  "creditos": 127
  },
  "anuncios": [
   {
@@ -1089,10 +1086,10 @@
    "visto_em": "2026-12-03"
   },
   {
-   "titulo": "camisa original nova na etiqueta vitória ec branca tamanho m 2024 2025",
+   "titulo": "camisa original nova na etiqueta vitória ec branca tamanho m 2024 2025 - Roupas - Vila Dona Sara, São Paulo 1544317769",
    "loja": "OLX",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/roupas/camisa-original-nova-na-etiqueta-vitoria-ec-branca-tamanho-m-2024-2025-1544317769",
-   "preco": 99.0,
+   "preco": null,
    "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/96/963675217951350.webp",
    "disponivel": true,
@@ -1100,9 +1097,8 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-03"
+   "visto_em": "2026-12-05"
   },
   {
    "titulo": "Camisa Vitória Atleta Concentração Original Volt Dry Ray",
@@ -1120,7 +1116,7 @@
    "visto_em": "2026-11-30"
   },
   {
-   "titulo": "Camisa original futebol Vitória topper 118 anos caixa tam. ...",
+   "titulo": "Camisa original futebol Vitória topper 118 anos caixa tam. GG - Roupas Esportivas - Flamengo, Rio de Janeiro 1521763910",
    "loja": "OLX",
    "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/esportes-e-lazer/roupas-esportivas/camisa-original-futebol-vitoria-topper-118-anos-caixa-tam-gg-1521763910",
    "preco": null,
@@ -1128,11 +1124,11 @@
    "foto": "",
    "disponivel": true,
    "ano": null,
-   "tamanho": "",
+   "tamanho": "GG",
    "tipo": "",
    "origem": "buscador",
    "desde": "2026-11-30",
-   "visto_em": "2026-11-30"
+   "visto_em": "2026-12-05"
   },
   {
    "titulo": "Camisa Vitória BA Original Volt Futebol Regata - Roupas - Vila Monumento, São Paulo 1470914262",
@@ -1165,7 +1161,7 @@
    "visto_em": "2026-12-05"
   },
   {
-   "titulo": "Camisa Vitoria away 2025 original - tamanho M",
+   "titulo": "Camisa Vitoria away 2025 original - tamanho M - com etiqueta sem uso - 100% original - Roupas Esportivas - Belvedere, Belo Horizonte 1554452448",
    "loja": "OLX",
    "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/esportes-e-lazer/roupas-esportivas/camisa-vitoria-away-2025-original-tamanho-m-com-etiqueta-sem-uso-100-original-1554452448",
    "preco": null,
@@ -1177,7 +1173,7 @@
    "tipo": "",
    "origem": "buscador",
    "desde": "2026-11-30",
-   "visto_em": "2026-11-30"
+   "visto_em": "2026-12-05"
   },
   {
    "titulo": "Camisa Original Volt Vitória - Roupas Esportivas - Imbuí, Salvador 1555919246",
@@ -2578,7 +2574,7 @@
    "tipo": "",
    "origem": "buscador",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-04"
+   "visto_em": "2026-12-05"
   },
   {
    "titulo": "Camisa do Vitória treino 50R$ - Roupas Esportivas - Cosme de Farias, Salvador 1552925322",
@@ -2666,6 +2662,36 @@
    "ano": 1990,
    "tamanho": "",
    "tipo": "Retrô",
+   "origem": "buscador",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05"
+  },
+  {
+   "titulo": "Camisa Vitória 2023 (Padrão 1) Oficial Na etiqueta",
+   "loja": "OLX",
+   "url": "https://sp.olx.com.br/baixada-santista-e-litoral-sul/esportes-e-lazer/roupas-esportivas/camisa-vitoria-2023-padrao-1-oficial-na-etiqueta-1552730812",
+   "preco": null,
+   "preco_de": null,
+   "foto": "",
+   "disponivel": true,
+   "ano": 2023,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05"
+  },
+  {
+   "titulo": "Camisa Vitória Jacquard Preta E Dourada",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-jacquard-preta-e-dourada/up/MLBU5113639992",
+   "preco": null,
+   "preco_de": null,
+   "foto": "",
+   "disponivel": true,
+   "ano": null,
+   "tamanho": "",
+   "tipo": "",
    "origem": "buscador",
    "desde": "2026-12-05",
    "visto_em": "2026-12-05"
