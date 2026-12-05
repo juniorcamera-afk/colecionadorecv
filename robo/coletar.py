@@ -95,6 +95,8 @@ def achar_tamanho(titulo):
 
 def achar_tipo(titulo):
     t = normalizar(titulo)
+    if "autografad" in t:
+        return "Autografada"
     if "usada em jogo" in t or "de jogo" in t or "match worn" in t:
         return "Usada em jogo"
     if "jogador" in t or re.search(r"(?:\bn[º°o]\.?|#)\s?\d", t):

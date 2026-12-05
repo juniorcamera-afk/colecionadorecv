@@ -8,6 +8,7 @@
     {"nome": "Vestiário Futebol", "tipo": "woocommerce", "site": "https://vestiariofutebol.com.br"},
     {"nome": "Memórias do Esporte", "tipo": "woocommerce", "site": "https://memoriasdoesporteoficial.com.br"},
     {"nome": "Minas Retrô", "tipo": "woocommerce", "site": "https://minasretro.com.br"},
+    {"nome": "Hall da Fama", "tipo": "woocommerce", "site": "https://halldafama.com.br"},
 
     {"nome": "Chanti Sports", "tipo": "nuvemshop", "site": "https://www.chantisports.com.br",
      "paginas": ["/nacional/norte-nordeste/bahia1/vitoria/", "/search/?q=vitoria"]},
