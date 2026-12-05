@@ -33,7 +33,9 @@ def preco_da(legenda):
 
 def meu_id(tok):
     r = requests.get(f"{API}/me/accounts", params={"fields": "instagram_business_account,name", "access_token": tok}, timeout=30)
-    r.raise_for_status()
+    if r.status_code != 200:
+        print("META RECUSOU /me/accounts:", r.status_code, r.text[:400])
+        r.raise_for_status()
     for p in r.json().get("data", []):
         if p.get("instagram_business_account"):
             return p["instagram_business_account"]["id"]

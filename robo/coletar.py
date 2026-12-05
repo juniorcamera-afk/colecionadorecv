@@ -605,6 +605,44 @@ def juntar(antigos, novos_por_fonte, fontes_ok, agora):
     return resultado
 
 
+def completar_fotos(anuncios, maximo=15):
+    """Anúncios da OLX e do Mercado Livre que vieram sem foto: pede ao Tavily para abrir a página de cada um
+    e pega a primeira foto. Tenta no máximo 2 vezes por anúncio e só gasta crédito se houver cota."""
+    chave_api = os.environ.get("TAVILY_API_KEY")
+    if not chave_api:
+        return
+    fila = [a for a in anuncios if a.get("disponivel") and not a.get("foto") and a.get("loja") in ("OLX", "Mercado Livre")
+            and a.get("foto_tentativas", 0) < 2][:maximo]
+    for i in range(0, len(fila), 5):
+        lote = fila[i:i + 5]
+        if USO_BUSCADOR["creditos"] + 1 > LIMITE_CREDITOS_MES:
+            print("   fotos: cota do mês no fim")
+            return
+        try:
+            r = requests.post("https://api.tavily.com/extract", timeout=120,
+                              headers={"Authorization": f"Bearer {chave_api}"},
+                              json={"urls": [a["url"] for a in lote], "extract_depth": "basic", "include_images": True})
+        except requests.RequestException as e:
+            print("   fotos: falhou", e)
+            return
+        USO_BUSCADOR["creditos"] += 1
+        for a in lote:
+            a["foto_tentativas"] = a.get("foto_tentativas", 0) + 1
+        if r.status_code != 200:
+            print("   fotos: leitor recusou", r.status_code)
+            continue
+        for res in r.json().get("results", []):
+            alvo = next((a for a in lote if chave(a["url"]) == chave(res.get("url", ""))), None)
+            if not alvo:
+                continue
+            for img in res.get("images") or []:
+                u = img if isinstance(img, str) else (img.get("url") or "")
+                if re.search(r"img\.olx\.com\.br/|mlstatic\.com/D_(NQ_NP|Q_NP|NQ_)", u) and not re.search(r"logo|icon|sprite", u):
+                    alvo["foto"] = u
+                    print("   foto encontrada:", alvo["titulo"][:40])
+                    break
+
+
 def main():
     agora = datetime.now(FUSO)
     fontes = json.load(open(ARQ_FONTES, encoding="utf-8"))["fontes"]
@@ -642,6 +680,7 @@ def main():
         status.append(info)
 
     anuncios = juntar(antigos.get("anuncios", []), novos, fontes_ok, agora)
+    completar_fotos(anuncios)
     saida = {
         "atualizado_em": agora.strftime("%d/%m/%Y às %H:%M"),
         "fontes": status,
