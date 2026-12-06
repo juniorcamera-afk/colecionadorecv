@@ -1,5 +1,5 @@
 {
- "atualizado_em": "05/12/2026 às 22:25",
+ "atualizado_em": "06/12/2026 às 00:02",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 15,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 8,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 20,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 7,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "BK Camisas",
@@ -128,30 +128,28 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "05/12/2026 22:25"
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
-   "qtd": 11,
-   "ultima_leitura": "05/12/2026 17:59"
+   "estado": "ok",
+   "qtd": 6,
+   "ultima_leitura": "06/12/2026 00:02"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
-   "qtd": 2,
-   "ultima_leitura": "05/12/2026 17:59"
+   "estado": "ok",
+   "qtd": 1,
+   "ultima_leitura": "06/12/2026 00:02"
   }
  ],
  "buscador_uso": {
   "mes": "2026-12",
-  "creditos": 194
+  "creditos": 204
  },
  "anuncios": [
   {
@@ -168,7 +166,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 278.79,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "VITÓRIA G 2001-02",
@@ -184,7 +182,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 424.99,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "VITÓRIA M 2022-23",
@@ -200,7 +198,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 297.49,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "VITÓRIA M 2024-25",
@@ -216,7 +214,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 251.59,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "VITÓRIA M 2024-25",
@@ -232,7 +230,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 339.99,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória GG Anos 2000 Casual Licenciada Super Bolla",
@@ -247,7 +245,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória M 1990 Retrô Premium Home Nº 10",
@@ -262,7 +260,7 @@
    "tipo": "Jogador",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 3a Volt 2023 G Modelo Jogador Original",
@@ -277,7 +275,7 @@
    "tipo": "Jogador",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2013 M",
@@ -292,7 +290,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória M",
@@ -307,7 +305,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória - Edição Especial 115 Anos - 2014/2015 - Luis Aguiar",
@@ -323,7 +321,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 289.0,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória - 94",
@@ -338,7 +336,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória - 25",
@@ -353,7 +351,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Treino Vitória - 25",
@@ -368,7 +366,7 @@
    "tipo": "Treino",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória - 24",
@@ -383,7 +381,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Polo Vitória - 26",
@@ -398,7 +396,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitoria 2018 Home #11 Erick",
@@ -413,7 +411,7 @@
    "tipo": "Jogador",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2002 Home de Jogo Nº 4",
@@ -443,7 +441,7 @@
    "tipo": "Retrô",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória Penalty 2010 Original",
@@ -474,7 +472,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2025 Segunda Camisa Tam M N 55 J. Breno.",
@@ -489,7 +487,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2025 Segunda Camisa Tam M N 22 L. Braga.",
@@ -504,7 +502,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2025 Segunda Camisa Tam M N 50 Paulo.",
@@ -519,7 +517,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2025 Segunda Camisa Tam M N 24.",
@@ -534,7 +532,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2025 Segunda Camisa Tam M.",
@@ -549,7 +547,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2025 Camisa De Treino Tam P.",
@@ -564,7 +562,7 @@
    "tipo": "Treino",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2024 Segunda Camisa Tam M.",
@@ -579,7 +577,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2020 Primeira Camisa Tam M N 37 Bruno B.",
@@ -594,7 +592,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2019 Segunda Camisa Tam P N 21 L. Gabriel.",
@@ -609,7 +607,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2019 Primeira Camisa Tam 10 anos Infantil.",
@@ -624,7 +622,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2017 Segunda Camisa Tam P N 16 Juninho.",
@@ -639,7 +637,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2014 Primeira Camisa Tam 10 anos Infantil N 10 Lucca.",
@@ -654,7 +652,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2012 Terceira Camisa Tam 10 anos Infantil N 10.",
@@ -669,22 +667,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Vitória 2012 Primeira Camisa Tam 10 anos Infantil N 10.",
-   "loja": "Brechó do Futebol",
-   "url": "https://brechodofutebol.com/products/vitoria-2012-primeira-camisa-tam-10-anos-infantil-n-10",
-   "preco": 95.0,
-   "preco_de": null,
-   "foto": "https://cdn.shopify.com/s/files/1/0940/8269/5487/files/IMG_0998-Photoroom_5ac96b62-be0e-4a5c-ab7e-16ea04f254e8.jpg?v=1778522856",
-   "disponivel": true,
-   "ano": 2012,
-   "tamanho": "Infantil",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Club Atlético Victoriano Arenas Away - MUT",
@@ -700,7 +683,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 255.0,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória Volt 2025 Lucas Arcanjo goleiro",
@@ -715,7 +698,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória Volt 2025 Osvaldo Patch Anna Nery",
@@ -730,7 +713,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória Volt 2024 Lucas Arcanjo goleiro",
@@ -745,7 +728,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória Volt 2026 Walace Copa do Mundo",
@@ -760,7 +743,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória Volt 2024 Disney Mufasa Rei Leão",
@@ -775,7 +758,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória Volt 2025 Copa do Nordeste",
@@ -790,7 +773,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Colete Vitória Kappa laranja treino",
@@ -805,7 +788,7 @@
    "tipo": "Treino",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Jaqueta Vitória Topper comissão técnica",
@@ -820,7 +803,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória Puma infantil branca",
@@ -835,7 +818,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória Nego 2021 Caíque",
@@ -850,7 +833,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CACHECOL SC VITÓRIA",
@@ -866,7 +849,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 107.07,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2018 Home Topper (M)",
@@ -882,7 +865,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 263.92,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2008 Away Penalty (G)",
@@ -897,7 +880,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitoria Home 2025 - Volt",
@@ -912,7 +895,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitoria Home 2024 - Volt",
@@ -927,7 +910,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitoria Rei Leão 2024 - Volt",
@@ -942,7 +925,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Toalha Vitoria",
@@ -957,7 +940,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Jaqueta Vitoria Viagem",
@@ -972,7 +955,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - GK 2017 # 1 MATHEUS",
@@ -987,7 +970,7 @@
    "tipo": "Jogador",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - AWAY 2011 # 10 MANGA LONGA",
@@ -1002,7 +985,7 @@
    "tipo": "Jogador",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - GK 2025 # 42 DAVI ( CAMISA DE JOGO / PREPARADA )",
@@ -1017,7 +1000,7 @@
    "tipo": "Usada em jogo",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitoria 2009 Home #9",
@@ -1032,7 +1015,7 @@
    "tipo": "Jogador",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitoria 2018 Home #9 Bou",
@@ -1047,7 +1030,7 @@
    "tipo": "Jogador",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitoria 2024 Copa do Nordeste",
@@ -1062,7 +1045,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitoria 2024 Home",
@@ -1077,7 +1060,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA DO VITÓRIA PREMIUM - Roupas - São Rafael, Salvador 1525303441",
@@ -1261,7 +1244,7 @@
    "tipo": "",
    "origem": "buscador",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Do Vitória Clássica Licenciada Retrômania Original",
@@ -1276,8 +1259,8 @@
    "tipo": "Retrô",
    "origem": "buscador",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-01",
-   "foto_tentativas": 2
+   "visto_em": "2026-12-06",
+   "foto_tentativas": 1
   },
   {
    "titulo": "Camisa Vitória Liga Retrô Home Original",
@@ -2011,7 +1994,7 @@
    "tipo": "Usada em jogo",
    "origem": "buscador",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória BA Original Volt 2024 Pequeno Defeito ...",
@@ -2296,7 +2279,7 @@
    "tipo": "",
    "origem": "buscador",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Feminina EC Vitória Branca Oficial Volt - Tam. G - 149",
@@ -2454,7 +2437,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória Volt 2025 Home Copa Do Nordeste Original",
@@ -2517,7 +2500,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-02",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória Home I 25/26 Oficial Torcedor Oferta",
@@ -2580,7 +2563,7 @@
    "tipo": "",
    "origem": "buscador",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória BA - Roupas Esportivas - Parque Cruzeiro do Sul, São Paulo 1556498199",
@@ -2625,7 +2608,7 @@
    "tipo": "Autografada",
    "origem": "buscador",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória Volt 2023 Away Tamamho M Original (Usado)",
@@ -2656,7 +2639,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa retrô Vitória 1984 - Roupas Esportivas - Trobogy, Salvador 1535786191",
@@ -2755,96 +2738,6 @@
    "foto_tentativas": 2
   },
   {
-   "titulo": "Camisa Retrô Vitória E.c 1992/93 Preto/vermelho Alex Alves G",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-retro-vitoria-ec-199293/up/MLBU4813959190",
-   "preco": 188.9,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_953909-MLB116373436983_082026-F.jpg",
-   "disponivel": true,
-   "ano": 1992,
-   "tamanho": "G",
-   "tipo": "Retrô",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Futebol Vitória Retrô 1990 Vermelha E Preta Nacional Vermelho E Preto Gg",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-futebol-vitoria-retro-1990-vermelha-e-preta-nacional/up/MLBU6042421546",
-   "preco": 96.52,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_753002-MLB122330885541_112026-F.jpg",
-   "disponivel": true,
-   "ano": 1990,
-   "tamanho": "GG",
-   "tipo": "Retrô",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Esporte Clube Vitória Dellerba N°13 Antiga Rara! Branca N/a G 76x55",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-esporte-clube-vitoria-dellerba-n13-antiga-rara/up/MLBU5142246771",
-   "preco": 180.0,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_934778-MLB117540478561_092026-F.jpg",
-   "disponivel": true,
-   "ano": null,
-   "tamanho": "G",
-   "tipo": "Jogador",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Retrô Original Esporte Clube Vitória Ii (2008/2009) Branco Gg",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-retro-original-esporte-clube-vitoria-ii-20082009/up/MLBU4725806100",
-   "preco": 599.0,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_917128-MLB116122577527_082026-F.jpg",
-   "disponivel": true,
-   "ano": 2008,
-   "tamanho": "GG",
-   "tipo": "Retrô",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Escudo Antigo Bordado Vitória Ec Anos 80 Aplique Camisa",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/escudo-antigo-bordado-vitoria-ec-anos-80-aplique-camisa/up/MLBU5120137868",
-   "preco": 69.0,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_633790-MLB117239758959_092026-F.jpg",
-   "disponivel": true,
-   "ano": null,
-   "tamanho": "",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória Retrô 1990",
-   "loja": "Mercado Livre",
-   "url": "https://produto.mercadolivre.com.br/MLB-1784358943-camisa-vitoria-retr-1990-_JM",
-   "preco": 161.25,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_754981-MLB117998080003_092026-O.webp",
-   "disponivel": true,
-   "ano": 1990,
-   "tamanho": "",
-   "tipo": "Retrô",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
    "titulo": "Camisa Vitória Retrô 1972 | Parcelamento sem juros",
    "loja": "Mercado Livre",
    "url": "https://www.mercadolivre.com.br/camisa-vitoria-retro-1972/up/MLBU3706363858",
@@ -2856,321 +2749,6 @@
    "tamanho": "",
    "tipo": "Retrô",
    "origem": "buscador",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória Modelo Retrô 1990 Nacional Bordada Torcedor Branco M",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-modelo-retro-1990-nacional-bordada-torcedor/up/MLBU5792049781",
-   "preco": 98.45,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_764496-MLB119317869598_112026-F.jpg",
-   "disponivel": true,
-   "ano": 1990,
-   "tamanho": "M",
-   "tipo": "Retrô",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Futebol Vitória Retrô 1999/2000 Vermelha E Preta Vermelho E Preto G",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-futebol-vitoria-retro-19992000-vermelha-e-preta/up/MLBU5927142530",
-   "preco": 198.93,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_775662-MLB121600132633_112026-F.jpg",
-   "disponivel": true,
-   "ano": 1999,
-   "tamanho": "G",
-   "tipo": "Retrô",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória Retrô 1980",
-   "loja": "Mercado Livre",
-   "url": "https://produto.mercadolivre.com.br/MLB-1075119919-camisa-vitoria-retr-1980-_JM",
-   "preco": 158.95,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_913137-MLB114252964297_072026-O.jpg",
-   "disponivel": true,
-   "ano": 1980,
-   "tamanho": "",
-   "tipo": "Retrô",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória Home Il 2027 Camiseta Torcedor Lançamento Branco M",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-home-il-2027-camiseta-torcedor-lancamento/up/MLBU6036014120",
-   "preco": 159.9,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_612059-MLB120509206858_112026-F.jpg",
-   "disponivel": true,
-   "ano": 2027,
-   "tamanho": "M",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória Nova Branca Volt Oficial 2026/27 Torcedor Branco G",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-nova-branca-volt-oficial-202627-torcedor/up/MLBU6075937681",
-   "preco": 179.99,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_623918-MLB122904679997_122026-F.jpg",
-   "disponivel": true,
-   "ano": 2026,
-   "tamanho": "G",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória Gold Edition Escudo Bordado Licenciado Preto Xg",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-gold-edition-escudo-bordado-licenciado/up/MLBU5147163228",
-   "preco": 149.9,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_716495-MLB117375196421_092026-F.jpg",
-   "disponivel": true,
-   "ano": null,
-   "tamanho": "XG",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória 26/27 Lançamento Rubro Negro Torcedor",
-   "loja": "Mercado Livre",
-   "url": "https://produto.mercadolivre.com.br/MLB-7723167182-camisa-vitoria-2627-lancamento-rubro-negro-torcedor-_JM",
-   "preco": 150.44,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_861516-MLB116891069100_092026-O.webp",
-   "disponivel": true,
-   "ano": 2026,
-   "tamanho": "",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Volt Vitória Treino Goleiro 2026 Preto Preto - G",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-volt-vitoria-treino-goleiro-2026-preto/up/MLBU5976369118",
-   "preco": 114.85,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_958650-MLB120146248198_112026-F.jpg",
-   "disponivel": true,
-   "ano": 2026,
-   "tamanho": "G",
-   "tipo": "Treino",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória Retrô 1990 Rubro-negra Torcedor M",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-retro-1990/up/MLBU3891711233",
-   "preco": 199.9,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_961641-MLB109476919464_042026-F.jpg",
-   "disponivel": true,
-   "ano": 1990,
-   "tamanho": "M",
-   "tipo": "Retrô",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Futebol Ec Vitória Retro 99/00 Torcedor Masculina Vitória 1999/2000 M",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-futebol-ec-vitoria-retro-9900-torcedor-masculina/up/MLBU4647256684",
-   "preco": 389.0,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_736259-MLB115796649431_082026-F.jpg",
-   "disponivel": true,
-   "ano": 1999,
-   "tamanho": "M",
-   "tipo": "Retrô",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa De Jogo Vitória Ii Volt 2026 Masculino Bege Torcedor G",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-de-jogo-vitoria-ii-volt-2026-masculino/up/MLBU5689834759",
-   "preco": 239.99,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_703662-MLA118732253022_102026-F.jpg",
-   "disponivel": true,
-   "ano": 2026,
-   "tamanho": "G",
-   "tipo": "Usada em jogo",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória Nova Branca Volt 2026/27 Torcedor Oficial Branco G",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-nova-branca-volt-202627-torcedor-oficial/up/MLBU5955103266",
-   "preco": 179.99,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_876731-MLB121777888411_112026-F.jpg",
-   "disponivel": true,
-   "ano": 2026,
-   "tamanho": "G",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória Retrô 1972 Vermelho - M",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-retro-1972/up/MLBU3706365976",
-   "preco": 158.95,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_695435-MLB103085891755_122025-F.jpg",
-   "disponivel": true,
-   "ano": 1972,
-   "tamanho": "M",
-   "tipo": "Retrô",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Polo Vitória Listrada Adulto Estilo Retrô Oficial Listrada G",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-polo-vitoria-listrada-adulto-estilo-retro-oficial/up/MLBU3768826188",
-   "preco": 78.9,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_983632-MLB105602224030_012026-F.jpg",
-   "disponivel": true,
-   "ano": null,
-   "tamanho": "G",
-   "tipo": "Retrô",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória Jacquard Branca Branco - Gg",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-jacquard-branca/up/MLBU4510382477",
-   "preco": 136.85,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_986745-MLB115381837401_072026-F.jpg",
-   "disponivel": true,
-   "ano": null,
-   "tamanho": "GG",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória Polo Listrada Adulto Feminina Oficial Listrada Gg",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-polo-listrada-adulto-feminina-oficial/up/MLBU3759570371",
-   "preco": 78.9,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_842952-MLB105605057744_012026-F.jpg",
-   "disponivel": true,
-   "ano": null,
-   "tamanho": "GG",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória Basic Juvenil Preta E Vermelha Preto - 8 Anos",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-basic-juvenil-preta-e-vermelha/up/MLBU5743067809",
-   "preco": 51.9,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_659839-MLB120721605203_112026-F.jpg",
-   "disponivel": true,
-   "ano": null,
-   "tamanho": "Infantil",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória 26/27 Home I Lançamento Rubro Negro Torcedor Vermelho G/l",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-2627-home-i-lancamento-rubro-negro-torcedor/up/MLBU5228662316",
-   "preco": 155.75,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_897708-MLB117801135149_092026-F.jpg",
-   "disponivel": true,
-   "ano": 2026,
-   "tamanho": "",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória Regata Adulto Masculina Escudo Oficial Preto G1",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-regata-adulto-masculina-escudo-oficial/up/MLBU4371587227",
-   "preco": 78.9,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_885613-MLB114386625819_072026-F.jpg",
-   "disponivel": true,
-   "ano": null,
-   "tamanho": "G1",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória 2026/27 Lançamento Vermelho G",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-202627-lancamento/up/MLBU5231202665",
-   "preco": 161.0,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_804877-MLB116513442278_092026-F.jpg",
-   "disponivel": true,
-   "ano": 2026,
-   "tamanho": "G",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "titulo": "Camisa Vitória 26/27 Lançamento Vermelho Torcedor 4gg",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-2627-lancamento/up/MLBU4227512169",
-   "preco": 220.0,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_985465-MLB112999839104_072026-F.jpg",
-   "disponivel": true,
-   "ano": 2026,
-   "tamanho": "",
-   "tipo": "",
-   "origem": "loja",
    "desde": "2026-12-05",
    "visto_em": "2026-12-05"
   },
@@ -3187,7 +2765,7 @@
    "tipo": "Autografada",
    "origem": "loja",
    "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória (BA) autografada elenco",
@@ -3202,7 +2780,7 @@
    "tipo": "Autografada",
    "origem": "loja",
    "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Topper Vitória autografada Edílson",
@@ -3217,7 +2795,7 @@
    "tipo": "Autografada",
    "origem": "loja",
    "desde": "2026-12-05",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória 2025 Uniforme 2 Jogo Masculino Original",
@@ -3268,20 +2846,19 @@
    "foto_tentativas": 1
   },
   {
-   "titulo": "calção de jogo oficial do vitória, padrão 3, G. ...",
+   "titulo": "calção de jogo oficial do vitória, padrão 3, G. comemorativo 2022, pelo acesso à série b. - Roupas Esportivas - Costa Azul, Salvador 1474721685",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/esportes-e-lazer/roupas-esportivas/calcao-de-jogo-oficial-do-vitoria-padrao-3-g-comemorativo-2022-pelo-acesso-a-serie-b-1474721685",
    "preco": null,
    "preco_de": null,
    "foto": "https://img.olx.com.br/images/34/349646375514120.jpg",
    "disponivel": true,
-   "ano": null,
+   "ano": 2022,
    "tamanho": "G",
    "tipo": "Usada em jogo",
    "origem": "buscador",
    "desde": "2026-12-05",
-   "visto_em": "2026-12-05",
-   "foto_tentativas": 1
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória Retrô Anos 90 Masculino Oficial Licenciado",
@@ -3298,6 +2875,22 @@
    "desde": "2026-12-05",
    "visto_em": "2026-12-05",
    "foto_tentativas": 2
+  },
+  {
+   "titulo": "Vitória 2012 Primeira Camisa Tam 10 anos Infantil N 10.",
+   "loja": "Brechó do Futebol",
+   "url": "https://brechodofutebol.com/products/vitoria-2012-primeira-camisa-tam-10-anos-infantil-n-10",
+   "preco": 95.0,
+   "preco_de": null,
+   "foto": "https://cdn.shopify.com/s/files/1/0940/8269/5487/files/IMG_0998-Photoroom_5ac96b62-be0e-4a5c-ab7e-16ea04f254e8.jpg?v=1778522856",
+   "disponivel": false,
+   "ano": 2012,
+   "tamanho": "Infantil",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-11-30",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2024 Segunda Camisa Tam M.",
@@ -3346,7 +2939,7 @@
    "desde": "2026-11-30",
    "preco_anterior": 251.59,
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória Kappa 2019 Nº18 P J. Quixadá Usada Em Jogo Original",
@@ -3362,7 +2955,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2003 G",
@@ -3378,7 +2971,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória Topper 2017 Leo Gomes",
@@ -3410,7 +3003,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória - 25",
@@ -3426,7 +3019,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória - 2026",
@@ -3442,7 +3035,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Camisa Vitória - 25/26",
@@ -3458,7 +3051,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitoria Home 2025 - Volt",
@@ -3474,7 +3067,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - HOME 1999",
@@ -3490,7 +3083,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - HOME 2002 # 9",
@@ -3506,7 +3099,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - THIRD 2002 # 10",
@@ -3522,7 +3115,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - HOME 2003 # 15",
@@ -3538,7 +3131,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - AWAY 2013 # 7",
@@ -3554,7 +3147,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - AWAY 2002 # 9",
@@ -3570,7 +3163,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - AWAY 2018/19 # 13 CEDRIC",
@@ -3586,7 +3179,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - AWAY 2024 # 17 ZÉ HUGO",
@@ -3602,7 +3195,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - THIRD 2011 # 10 PENALTY CAVALERA",
@@ -3618,7 +3211,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - AWAY 2002 # 14 ( MANGA LONGA )",
@@ -3634,7 +3227,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - GK 2023 # 1 - CAMISA DE JOGO",
@@ -3650,7 +3243,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - HOME 2025 # 44 BARALHAS ( COPA SULAMERICANA )",
@@ -3666,7 +3259,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "CAMISA E. C. VITÓRIA - AWAY 2014 # 5 CAMISA DE JOGO / PREPARADA",
@@ -3682,7 +3275,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitoria 2017 Home De Jogo #4 Alan Costa",
@@ -3698,7 +3291,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "titulo": "Vitória 2022 Home Volt (G)",
@@ -3779,6 +3372,438 @@
    "desde": "2026-12-01",
    "vendida_em": "2026-12-01",
    "visto_em": "2026-12-01"
+  },
+  {
+   "titulo": "Camisa Retrô Vitória E.c 1992/93 Preto/vermelho Alex Alves G",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-retro-vitoria-ec-199293/up/MLBU4813959190",
+   "preco": 188.9,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_953909-MLB116373436983_082026-F.jpg",
+   "disponivel": false,
+   "ano": 1992,
+   "tamanho": "G",
+   "tipo": "Retrô",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Futebol Vitória Retrô 1990 Vermelha E Preta Nacional Vermelho E Preto Gg",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-futebol-vitoria-retro-1990-vermelha-e-preta-nacional/up/MLBU6042421546",
+   "preco": 96.52,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_753002-MLB122330885541_112026-F.jpg",
+   "disponivel": false,
+   "ano": 1990,
+   "tamanho": "GG",
+   "tipo": "Retrô",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Esporte Clube Vitória Dellerba N°13 Antiga Rara! Branca N/a G 76x55",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-esporte-clube-vitoria-dellerba-n13-antiga-rara/up/MLBU5142246771",
+   "preco": 180.0,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_934778-MLB117540478561_092026-F.jpg",
+   "disponivel": false,
+   "ano": null,
+   "tamanho": "G",
+   "tipo": "Jogador",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Retrô Original Esporte Clube Vitória Ii (2008/2009) Branco Gg",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-retro-original-esporte-clube-vitoria-ii-20082009/up/MLBU4725806100",
+   "preco": 599.0,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_917128-MLB116122577527_082026-F.jpg",
+   "disponivel": false,
+   "ano": 2008,
+   "tamanho": "GG",
+   "tipo": "Retrô",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Escudo Antigo Bordado Vitória Ec Anos 80 Aplique Camisa",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/escudo-antigo-bordado-vitoria-ec-anos-80-aplique-camisa/up/MLBU5120137868",
+   "preco": 69.0,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_633790-MLB117239758959_092026-F.jpg",
+   "disponivel": false,
+   "ano": null,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória Retrô 1990",
+   "loja": "Mercado Livre",
+   "url": "https://produto.mercadolivre.com.br/MLB-1784358943-camisa-vitoria-retr-1990-_JM",
+   "preco": 161.25,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_754981-MLB117998080003_092026-O.webp",
+   "disponivel": false,
+   "ano": 1990,
+   "tamanho": "",
+   "tipo": "Retrô",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória Modelo Retrô 1990 Nacional Bordada Torcedor Branco M",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-modelo-retro-1990-nacional-bordada-torcedor/up/MLBU5792049781",
+   "preco": 98.45,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_764496-MLB119317869598_112026-F.jpg",
+   "disponivel": false,
+   "ano": 1990,
+   "tamanho": "M",
+   "tipo": "Retrô",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Futebol Vitória Retrô 1999/2000 Vermelha E Preta Vermelho E Preto G",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-futebol-vitoria-retro-19992000-vermelha-e-preta/up/MLBU5927142530",
+   "preco": 198.93,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_775662-MLB121600132633_112026-F.jpg",
+   "disponivel": false,
+   "ano": 1999,
+   "tamanho": "G",
+   "tipo": "Retrô",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória Retrô 1980",
+   "loja": "Mercado Livre",
+   "url": "https://produto.mercadolivre.com.br/MLB-1075119919-camisa-vitoria-retr-1980-_JM",
+   "preco": 158.95,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_913137-MLB114252964297_072026-O.jpg",
+   "disponivel": false,
+   "ano": 1980,
+   "tamanho": "",
+   "tipo": "Retrô",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória Home Il 2027 Camiseta Torcedor Lançamento Branco M",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-home-il-2027-camiseta-torcedor-lancamento/up/MLBU6036014120",
+   "preco": 159.9,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_612059-MLB120509206858_112026-F.jpg",
+   "disponivel": false,
+   "ano": 2027,
+   "tamanho": "M",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória Nova Branca Volt Oficial 2026/27 Torcedor Branco G",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-nova-branca-volt-oficial-202627-torcedor/up/MLBU6075937681",
+   "preco": 179.99,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_623918-MLB122904679997_122026-F.jpg",
+   "disponivel": false,
+   "ano": 2026,
+   "tamanho": "G",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória Gold Edition Escudo Bordado Licenciado Preto Xg",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-gold-edition-escudo-bordado-licenciado/up/MLBU5147163228",
+   "preco": 149.9,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_716495-MLB117375196421_092026-F.jpg",
+   "disponivel": false,
+   "ano": null,
+   "tamanho": "XG",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória 26/27 Lançamento Rubro Negro Torcedor",
+   "loja": "Mercado Livre",
+   "url": "https://produto.mercadolivre.com.br/MLB-7723167182-camisa-vitoria-2627-lancamento-rubro-negro-torcedor-_JM",
+   "preco": 150.44,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_861516-MLB116891069100_092026-O.webp",
+   "disponivel": false,
+   "ano": 2026,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Volt Vitória Treino Goleiro 2026 Preto Preto - G",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-volt-vitoria-treino-goleiro-2026-preto/up/MLBU5976369118",
+   "preco": 114.85,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_958650-MLB120146248198_112026-F.jpg",
+   "disponivel": false,
+   "ano": 2026,
+   "tamanho": "G",
+   "tipo": "Treino",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória Retrô 1990 Rubro-negra Torcedor M",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-retro-1990/up/MLBU3891711233",
+   "preco": 199.9,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_961641-MLB109476919464_042026-F.jpg",
+   "disponivel": false,
+   "ano": 1990,
+   "tamanho": "M",
+   "tipo": "Retrô",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Futebol Ec Vitória Retro 99/00 Torcedor Masculina Vitória 1999/2000 M",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-futebol-ec-vitoria-retro-9900-torcedor-masculina/up/MLBU4647256684",
+   "preco": 389.0,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_736259-MLB115796649431_082026-F.jpg",
+   "disponivel": false,
+   "ano": 1999,
+   "tamanho": "M",
+   "tipo": "Retrô",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa De Jogo Vitória Ii Volt 2026 Masculino Bege Torcedor G",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-de-jogo-vitoria-ii-volt-2026-masculino/up/MLBU5689834759",
+   "preco": 239.99,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_703662-MLA118732253022_102026-F.jpg",
+   "disponivel": false,
+   "ano": 2026,
+   "tamanho": "G",
+   "tipo": "Usada em jogo",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória Nova Branca Volt 2026/27 Torcedor Oficial Branco G",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-nova-branca-volt-202627-torcedor-oficial/up/MLBU5955103266",
+   "preco": 179.99,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_876731-MLB121777888411_112026-F.jpg",
+   "disponivel": false,
+   "ano": 2026,
+   "tamanho": "G",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória Retrô 1972 Vermelho - M",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-retro-1972/up/MLBU3706365976",
+   "preco": 158.95,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_695435-MLB103085891755_122025-F.jpg",
+   "disponivel": false,
+   "ano": 1972,
+   "tamanho": "M",
+   "tipo": "Retrô",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Polo Vitória Listrada Adulto Estilo Retrô Oficial Listrada G",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-polo-vitoria-listrada-adulto-estilo-retro-oficial/up/MLBU3768826188",
+   "preco": 78.9,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_983632-MLB105602224030_012026-F.jpg",
+   "disponivel": false,
+   "ano": null,
+   "tamanho": "G",
+   "tipo": "Retrô",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória Jacquard Branca Branco - Gg",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-jacquard-branca/up/MLBU4510382477",
+   "preco": 136.85,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_986745-MLB115381837401_072026-F.jpg",
+   "disponivel": false,
+   "ano": null,
+   "tamanho": "GG",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória Polo Listrada Adulto Feminina Oficial Listrada Gg",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-polo-listrada-adulto-feminina-oficial/up/MLBU3759570371",
+   "preco": 78.9,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_842952-MLB105605057744_012026-F.jpg",
+   "disponivel": false,
+   "ano": null,
+   "tamanho": "GG",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória Basic Juvenil Preta E Vermelha Preto - 8 Anos",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-basic-juvenil-preta-e-vermelha/up/MLBU5743067809",
+   "preco": 51.9,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_659839-MLB120721605203_112026-F.jpg",
+   "disponivel": false,
+   "ano": null,
+   "tamanho": "Infantil",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória 26/27 Home I Lançamento Rubro Negro Torcedor Vermelho G/l",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-2627-home-i-lancamento-rubro-negro-torcedor/up/MLBU5228662316",
+   "preco": 155.75,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_897708-MLB117801135149_092026-F.jpg",
+   "disponivel": false,
+   "ano": 2026,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória Regata Adulto Masculina Escudo Oficial Preto G1",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-regata-adulto-masculina-escudo-oficial/up/MLBU4371587227",
+   "preco": 78.9,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_885613-MLB114386625819_072026-F.jpg",
+   "disponivel": false,
+   "ano": null,
+   "tamanho": "G1",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória 2026/27 Lançamento Vermelho G",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-202627-lancamento/up/MLBU5231202665",
+   "preco": 161.0,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_804877-MLB116513442278_092026-F.jpg",
+   "disponivel": false,
+   "ano": 2026,
+   "tamanho": "G",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
+  },
+  {
+   "titulo": "Camisa Vitória 26/27 Lançamento Vermelho Torcedor 4gg",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-2627-lancamento/up/MLBU4227512169",
+   "preco": 220.0,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_985465-MLB112999839104_072026-F.jpg",
+   "disponivel": false,
+   "ano": 2026,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-05",
+   "vendida_em": "2026-12-06"
   }
  ]
 }
