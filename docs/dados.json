@@ -1,5 +1,5 @@
 {
- "atualizado_em": "09/12/2026 às 00:29",
+ "atualizado_em": "09/12/2026 às 02:49",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "09/12/2026 00:29"
+   "ultima_leitura": "09/12/2026 02:49"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "09/12/2026 00:29"
+   "ultima_leitura": "09/12/2026 02:49"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,13 +23,14 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "09/12/2026 00:29"
+   "ultima_leitura": "09/12/2026 02:49"
   },
   {
    "nome": "Vestiário Futebol",
    "tipo": "woocommerce",
    "site": "https://vestiariofutebol.com.br",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "HTTPSConnectionPool(host='vestiariofutebol.com.br', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/produ",
    "qtd": 8,
    "ultima_leitura": "09/12/2026 00:29"
   },
@@ -39,13 +40,14 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 22,
-   "ultima_leitura": "09/12/2026 00:29"
+   "ultima_leitura": "09/12/2026 02:49"
   },
   {
    "nome": "Minas Retrô",
    "tipo": "woocommerce",
    "site": "https://minasretro.com.br",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "HTTP 403",
    "qtd": 2,
    "ultima_leitura": "09/12/2026 00:29"
   },
@@ -53,7 +55,8 @@
    "nome": "Hall da Fama",
    "tipo": "woocommerce",
    "site": "https://halldafama.com.br",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "HTTPSConnectionPool(host='halldafama.com.br', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?se",
    "qtd": 6,
    "ultima_leitura": "09/12/2026 00:29"
   },
@@ -63,7 +66,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 7,
-   "ultima_leitura": "09/12/2026 00:29"
+   "ultima_leitura": "09/12/2026 02:49"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +74,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "09/12/2026 00:29"
+   "ultima_leitura": "09/12/2026 02:49"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +82,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "09/12/2026 00:29"
+   "ultima_leitura": "09/12/2026 02:49"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +90,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "09/12/2026 00:29"
+   "ultima_leitura": "09/12/2026 02:49"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +98,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "09/12/2026 00:29"
+   "ultima_leitura": "09/12/2026 02:49"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +106,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "09/12/2026 00:29"
+   "ultima_leitura": "09/12/2026 02:49"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +114,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "09/12/2026 00:29"
+   "ultima_leitura": "09/12/2026 02:49"
   },
   {
    "nome": "BK Camisas",
@@ -128,13 +131,14 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "09/12/2026 00:29"
+   "ultima_leitura": "09/12/2026 02:49"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
    "qtd": 4,
    "ultima_leitura": "09/12/2026 00:29"
   },
@@ -142,7 +146,8 @@
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
    "qtd": 1,
    "ultima_leitura": "09/12/2026 00:29"
   }
