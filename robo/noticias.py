@@ -148,8 +148,19 @@ def processar(secao, posts):
         antigos = {i["id"]: i for i in json.loads(arq.read_text(encoding="utf-8")).get(cfg["chave"], [])}
     except Exception:
         antigos = {}
+    try:
+        ignorar = set(json.loads((Path(__file__).parent / "posts_ignorados.json").read_text(encoding="utf-8"))["ids"])
+    except Exception:
+        ignorar = set()
+    for mid in [m for m in antigos if m in ignorar]:  # tira do site o que foi marcado para ignorar
+        it = antigos.pop(mid)
+        for arq_velho in (DOCS / secao / f"{it.get('slug')}.html", DOCS / (it.get("foto") or "-")):
+            if arq_velho.is_file():
+                arq_velho.unlink()
     novos = dict(antigos)
     for m in posts:
+        if m.get("id") in ignorar:
+            continue
         leg = m.get("caption") or ""
         if not cfg["marca"].search(leg):
             continue
