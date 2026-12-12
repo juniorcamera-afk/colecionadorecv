@@ -22,6 +22,8 @@ import requests
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ARQ_FONTES = os.path.join(RAIZ, "robo", "fontes.json")
 ARQ_DADOS = os.path.join(RAIZ, "docs", "dados.json")
+ARQ_BLOQUEIOS = os.path.join(RAIZ, "robo", "bloqueios.json")
+ARQ_OCULTOS = os.path.join(RAIZ, "robo", "ocultos.json")
 DIAS_GUARDAR_VENDIDAS = 120
 # Buscador (Tavily): 1.000 créditos grátis por mês, 1 crédito por pesquisa.
 # 4 rodadas por dia (5h, 11h, 17h e 23h) x 6 pesquisas = ~744 por mês.
@@ -607,6 +609,58 @@ def juntar(antigos, novos_por_fonte, fontes_ok, agora):
     return resultado
 
 
+# ---------------------------------------------------------------- bloqueios (rival, réplica, links)
+
+# Jeitos normais de escrever "Vitória da Bahia" ou o endereço do vendedor: não contam como Bahia
+BAHIA_PERMITIDA = re.compile(
+    r"\bvitoria (?:da |de |do )?(?:bahia|ba)\b|\bsalvador (?:bahia|ba)\b|\b(?:estado|interior) da bahia\b")
+BAHIA_RIVAL = re.compile(r"\b(?:bahia|bahea|baea|bahiaa)\b")
+
+
+def carregar_bloqueios():
+    try:
+        b = json.load(open(ARQ_BLOQUEIOS, encoding="utf-8"))
+    except (OSError, ValueError):
+        b = {}
+    return {
+        "palavras": [normalizar(x) for x in b.get("palavras_bloqueadas", []) if x],
+        "bloqueados": {chave(u) for u in b.get("links_bloqueados", []) if u},
+        "liberados": {chave(u) for u in b.get("links_liberados", []) if u},
+    }
+
+
+def motivo_bloqueio(a, regras):
+    """Diz por que o anúncio não deve aparecer no site (ou None se está liberado)."""
+    k = chave(a.get("url"))
+    if k in regras["liberados"]:
+        return None
+    if k in regras["bloqueados"]:
+        return "bloqueado manualmente"
+    t = " " + re.sub(r"[^a-z0-9]+", " ", normalizar(a.get("titulo"))) + " "
+    for palavra in regras["palavras"]:
+        if " " + palavra in t:
+            return "palavra bloqueada: " + palavra
+    if BAHIA_RIVAL.search(BAHIA_PERMITIDA.sub(" ", t)):
+        return "cita o Bahia"
+    return None
+
+
+def separar_bloqueados(anuncios):
+    regras = carregar_bloqueios()
+    visiveis, ocultos = [], []
+    for a in anuncios:
+        m = motivo_bloqueio(a, regras)
+        if m:
+            ocultos.append({"motivo": m, "titulo": a.get("titulo"), "loja": a.get("loja"), "url": a.get("url")})
+        else:
+            visiveis.append(a)
+    with open(ARQ_OCULTOS, "w", encoding="utf-8") as fh:
+        json.dump({"_obs": "Anúncios escondidos do site. Para liberar um, cole o link em links_liberados no bloqueios.json.",
+                   "ocultos": ocultos}, fh, ensure_ascii=False, indent=1)
+    print(f"Bloqueios: {len(ocultos)} anúncios escondidos (lista em robo/ocultos.json)")
+    return visiveis
+
+
 def completar_fotos(anuncios, maximo=15):
     """Anúncios da OLX e do Mercado Livre que vieram sem foto: pede ao Tavily para abrir a página de cada um
     e pega a primeira foto. Tenta no máximo 2 vezes por anúncio e só gasta crédito se houver cota."""
@@ -682,6 +736,7 @@ def main():
         status.append(info)
 
     anuncios = juntar(antigos.get("anuncios", []), novos, fontes_ok, agora)
+    anuncios = separar_bloqueados(anuncios)
     completar_fotos(anuncios)
     saida = {
         "atualizado_em": agora.strftime("%d/%m/%Y às %H:%M"),

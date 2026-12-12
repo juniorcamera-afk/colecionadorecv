@@ -1,0 +1,35 @@
+{
+ "_obs": "Anúncios escondidos do site. Para liberar um, cole o link em links_liberados no bloqueios.json.",
+ "ocultos": [
+  {
+   "motivo": "cita o Bahia",
+   "titulo": "CAMISA DA BAHIA E CAMISA DO VITÓRIA",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-da-bahia-e-camisa-do-vitoria-1538006922"
+  },
+  {
+   "motivo": "cita o Bahia",
+   "titulo": "Camisas Bahia e Vitória - Versão Torcedor Premium 1.1",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisas-bahia-e-vitoria-versao-torcedor-premium-1-1-1529282322"
+  },
+  {
+   "motivo": "cita o Bahia",
+   "titulo": "CAMISA BAHIA E VITÓRIA",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-bahia-e-vitoria-1556425297"
+  },
+  {
+   "motivo": "palavra bloqueada: tailandes",
+   "titulo": "Camisas tailandesas do bahia e vitoria",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisas-tailandesas-do-bahia-e-vitoria-1527318457"
+  },
+  {
+   "motivo": "bloqueado manualmente",
+   "titulo": "CAMISA ESPORTE CLUBE VITÓRIA TEMP 2007 RETRÔ 2",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/esportes-e-lazer/roupas-esportivas/camisa-esporte-clube-vitoria-temp-2007-retro-2-1559062051"
+  }
+ ]
+}

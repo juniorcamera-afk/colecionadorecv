@@ -1,0 +1,17 @@
+{
+ "_como_usar": "Para tirar um anúncio do site, cole o link em links_bloqueados. Se um anúncio bom foi escondido por engano, cole o link em links_liberados. Palavras: sem acento e em minúsculas (tailandes pega tailandesa, tailandês...). Os anúncios escondidos ficam listados em robo/ocultos.json.",
+ "palavras_bloqueadas": [
+  "tailandes",
+  "thailandes",
+  "replica",
+  "esporte clube bahia",
+  "tricolor de aco",
+  "esquadrao",
+  "bahea",
+  "bbmp"
+ ],
+ "links_bloqueados": [
+  "https://ba.olx.com.br/grande-salvador/esportes-e-lazer/roupas-esportivas/camisa-esporte-clube-vitoria-temp-2007-retro-2-1559062051"
+ ],
+ "links_liberados": []
+}
