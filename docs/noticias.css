@@ -68,6 +68,12 @@ button{font:inherit;color:inherit}
 .lk.pop svg{animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
 @keyframes pop{0%{transform:scale(.6)}60%{transform:scale(1.35)}100%{transform:scale(1)}}
 
+.pl{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(220,15,44,.92);box-shadow:0 0 0 6px rgba(220,15,44,.25);pointer-events:none}
+.pl::after{content:"";position:absolute;left:23px;top:18px;border-style:solid;border-width:11px 0 11px 17px;border-color:transparent transparent transparent #fff}
+.rv{display:flex;justify-content:center;background:#000;border:0;box-shadow:none}
+.rv .instagram-media{margin:0 auto!important;min-width:0!important;width:100%!important;max-width:540px!important;border-radius:0!important}
+.rv .instagram-media>a{position:relative;display:block}
+
 /* destaque na capa */
 .nc.dq{flex-direction:row;background:rgba(10,10,10,.55);backdrop-filter:blur(6px);border-color:rgba(255,255,255,.14);animation-delay:.15s}
 .nc.dq .nl{flex-direction:row}

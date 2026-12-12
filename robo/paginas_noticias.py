@@ -99,14 +99,16 @@ document.querySelectorAll("[data-id] .lk").forEach(function(x){marca(x,c1899.tem
 </script>"""
 
 
-def card(it, destaque=False):
+def card(it, destaque=False, cfg=None):
+    cfg = cfg or {}
     img = (f'<img src="/{esc(it["foto"])}" alt="" loading="{"eager" if destaque else "lazy"}" decoding="async">'
            if it.get("foto") else "")
-    tag = '<span class="tg">Última notícia</span>' if destaque else ""
+    tag = f'<span class="tg">{cfg.get("tag", "Última notícia")}</span>' if destaque else ""
+    play = '<span class="pl" aria-label="Vídeo"></span>' if it.get("tipo") == "video" else ""
     return (f'<article class="nc{" dq" if destaque else ""}" data-id="{esc(it["id"])}" data-dia="{esc(it["data"])}">'
-            f'<a class="nl" href="{esc(it["url"])}"><div class="ni"><span class="ph">1899</span>{img}</div>'
+            f'<a class="nl" href="{esc(it["url"])}"><div class="ni"><span class="ph">1899</span>{img}{play}</div>'
             f'<div class="nt">{tag}<time datetime="{esc(it["data"])}">{data_br(it["data"])}</time><h3>{esc(it["titulo"])}</h3>'
-            f'<p>{esc(it.get("resumo", ""))}</p><span class="lr">Ler notícia</span></div></a>'
+            f'<p>{esc(it.get("resumo", ""))}</p><span class="lr">{cfg.get("ler", "Ler notícia")}</span></div></a>'
             f'<div class="na"><button class="ac lk" type="button" aria-pressed="false" aria-label="Curtir">{ICO_CORACAO}</button>'
             f'<a class="ac zp" href="{esc(link_zap(it))}" target="_blank" rel="noopener" aria-label="Enviar no WhatsApp">{ICO_ZAP}</a></div>'
             f'</article>')
@@ -120,7 +122,7 @@ var F="todas",vz=document.querySelector(".vz"),hero=document.querySelector(".nhe
 function ap(){var n=0;document.querySelectorAll(".dg .nc").forEach(function(c){var d=c.dataset.dia;
 var v=F==="todas"||(F==="7"&&d>=lim)||(F==="curtidas"&&c1899.tem(c.dataset.id))||F===d;c.hidden=!v;if(v)n++});
 document.querySelectorAll(".dg").forEach(function(g){g.hidden=!g.querySelector(".nc:not([hidden])")});vz.hidden=n>0;
-document.querySelector(".cont b").textContent=n;document.querySelector(".cont small").textContent=n===1?"notícia":"notícias"}
+document.querySelector(".cont b").textContent=n;var ct=document.querySelector(".cont");ct.querySelector("small").textContent=n===1?ct.dataset.um:ct.dataset.varios}
 document.querySelectorAll(".ch").forEach(function(b){b.addEventListener("click",function(){F=b.dataset.f;
 document.querySelectorAll(".ch").forEach(function(x){x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b?"true":"false")});ap();
 var y=document.querySelector(".fbar").getBoundingClientRect().top+scrollY-70;if(scrollY>y)scrollTo({top:y,behavior:"smooth"})})});
@@ -144,21 +146,21 @@ def pagina_lista(secao, itens, cfg):
         for d in dias:
             do_dia = [i for i in itens if i["data"] == d]
             grupos += (f'<section class="dg"><h2 class="dh"><span data-rel="{d}">{dia_br(d)}</span><small>{len(do_dia)} '
-                       f'{"notícia" if len(do_dia) == 1 else "notícias"}</small></h2><div class="ng">'
-                       + "".join(card(i) for i in do_dia) + "</div></section>")
+                       f'{cfg["um"] if len(do_dia) == 1 else cfg["varios"]}</small></h2><div class="ng">'
+                       + "".join(card(i, cfg=cfg) for i in do_dia) + "</div></section>")
         s += f'''<main class="nw">
 <section class="nhero"><div class="w"><div class="hcol">
 <p class="kick"><i></i>Leão da Barra · {esc(cfg["nome"])}</p>
 <h1>{esc(cfg["nome"])}<em>.</em></h1><p class="ns">{esc(cfg["sub"])}</p>
-<p class="cont"><b>{len(itens)}</b> <small>notícias</small></p></div>
-{card(itens[0], destaque=True)}
+<p class="cont" data-um="{cfg["um"]}" data-varios="{cfg["varios"]}"><b>{len(itens)}</b> <small>{cfg["varios"]}</small></p></div>
+{card(itens[0], destaque=True, cfg=cfg)}
 </div><span class="marca" aria-hidden="true">1899</span></section>
 <div class="fbar"><div class="w"><div class="chs" role="group" aria-label="Filtrar por data">
 <button class="ch on" type="button" aria-pressed="true" data-f="todas"><b>Todas</b><small>{len(itens)}</small></button>
 <button class="ch" type="button" aria-pressed="false" data-f="7"><b>7 dias</b><small>semana</small></button>
 <button class="ch ck" type="button" aria-pressed="false" data-f="curtidas"><b>{ICO_CORACAO}</b><small>curtidas</small></button>
 <span class="sep" aria-hidden="true"></span>{chips}</div></div></div>
-<div class="lst"><div class="w"><p class="vz" hidden>Nada por aqui ainda. Toque no coração das notícias que você curtir e elas ficam guardadas aqui.</p>
+<div class="lst"><div class="w"><p class="vz" hidden>Nada por aqui ainda. Toque no coração do que você curtir e fica guardado aqui.</p>
 {grupos}</div></div></main>
 {JS_CURTIR}
 {JS_LISTA}
@@ -180,7 +182,7 @@ def pagina_item(secao, it, itens, cfg):
     canon = f"{SITE}{it['url']}"
     og = f"{SITE}/{it['foto']}" if it.get("foto") else f"{SITE}/img/og.jpg"
     desc = (it.get("resumo") or it["titulo"])[:160]
-    ld = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle", "headline": it["titulo"],
+    ld = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle" if secao == "noticias" else "Article", "headline": it["titulo"],
                      "datePublished": it["data"], "image": [og],
                      "author": {"@type": "Organization", "name": "Colecionador 1899"},
                      "publisher": {"@type": "Organization", "name": "Colecionador 1899"},
@@ -192,21 +194,27 @@ def pagina_item(secao, it, itens, cfg):
     minutos = max(1, round(len(re.findall(r"\w+", it.get("texto", ""))) / 200))
     img = (f'<figure class="rh"><img src="/{esc(it["foto"])}" alt="{esc(it["titulo"])}" decoding="async"></figure>'
            if it.get("foto") else "")
+    if it.get("tipo") == "video" and it.get("link"):  # reel: toca aqui mesmo, pelo player oficial do Instagram
+        capa = f'<img src="/{esc(it["foto"])}" alt="{esc(it["titulo"])}">' if it.get("foto") else ""
+        img = (f'<figure class="rh rv"><blockquote class="instagram-media" data-instgrm-permalink="{esc(it["link"])}" '
+               f'data-instgrm-version="14"><a href="{esc(it["link"])}" target="_blank" rel="noopener">{capa}'
+               f'<span class="pl"></span></a></blockquote></figure>'
+               '<script async src="https://www.instagram.com/embed.js"></script>')
     pos = next((n for n, i in enumerate(itens) if i["id"] == it["id"]), 0)
     prox = itens[pos + 1] if pos + 1 < len(itens) else None
-    prox_html = (f'<a class="px" href="{esc(prox["url"])}"><small>Próxima notícia</small><b>{esc(prox["titulo"])}</b>'
+    prox_html = (f'<a class="px" href="{esc(prox["url"])}"><small>{cfg["prox"]}</small><b>{esc(prox["titulo"])}</b>'
                  f'<span aria-hidden="true">→</span></a>' if prox else "")
     rel = [i for i in itens if i["id"] != it["id"]][:3]
-    outras = (f'<section class="rel2"><h2>Veja também</h2><div class="ng">{"".join(card(i) for i in rel)}</div></section>'
+    outras = (f'<section class="rel2"><h2>Veja também</h2><div class="ng">{"".join(card(i, cfg=cfg) for i in rel)}</div></section>'
               if rel else "")
     s += f'''<div class="lp" aria-hidden="true"><i></i></div>
 <main class="nw rd" data-id="{esc(it["id"])}">
 <header class="rtop"><div class="w estreito">
-<a class="volta" href="/{secao}/">← Todas as {esc(cfg["nome"].lower())}</a>
-<p class="kick"><i></i><span><time datetime="{esc(it["data"])}">{data_br(it["data"])}</time> · {minutos} min de leitura</span></p>
+<a class="volta" href="/{secao}/">← {esc(cfg["todas"])}</a>
+<p class="kick"><i></i><span><time datetime="{esc(it["data"])}">{data_br(it["data"])}</time>{f" · {minutos} min de leitura" if secao == "noticias" else (" · Reel" if it.get("tipo") == "video" else "")}</span></p>
 <h1>{esc(it["titulo"])}</h1></div><span class="marca" aria-hidden="true">1899</span></header>
 <article class="art2"><div class="w estreito">{img}<div class="corpo2">{paras}</div>
-<a class="igl" href="{esc(it["link"])}" target="_blank" rel="noopener">{ICO_IG} Ver este post no Instagram</a>
+<a class="igl" href="{esc(it["link"])}" target="_blank" rel="noopener">{ICO_IG} {"Ver este reel" if it.get("tipo") == "video" else "Ver este post"} no Instagram</a>
 {prox_html}</div></article>
 <div class="w">{outras}</div></main>
 <nav class="dock" aria-label="Ações da notícia" data-id="{esc(it["id"])}">

@@ -15,9 +15,11 @@ JUNK = re.compile(r"foto:|📸|📱|cupom|fullphone|https?://|cr[eé]dito", re.I
 HASH = re.compile(r"#\w+", re.U)
 SECOES = {
     "noticias": {"marca": re.compile(r"#noticia1899\b", re.I), "nome": "Notícias", "chave": "noticias",
-                 "sub": "O que o Colecionador 1899 conta sobre o Leão, a história e as camisas.", "ver": "Todas as notícias"},
+                 "sub": "O que o Colecionador 1899 conta sobre o Leão, a história e as camisas.", "ver": "Todas as notícias",
+                 "um": "notícia", "varios": "notícias", "tag": "Última notícia", "ler": "Ler notícia", "prox": "Próxima notícia", "todas": "Todas as notícias"},
     "colecao": {"marca": re.compile(r"#colecao1899\b", re.I), "nome": "Minha coleção", "chave": "posts",
-                "sub": "As camisas do acervo do Colecionador 1899.", "ver": "Toda a coleção"},
+                "sub": "As camisas do acervo do Colecionador 1899: cada manto, uma história do Leão.", "ver": "Toda a coleção",
+                "um": "peça", "varios": "peças", "tag": "Nova na coleção", "ler": "Ver peça", "prox": "Próxima peça", "todas": "Toda a coleção"},
 }
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
 
@@ -151,7 +153,7 @@ def processar(secao, posts):
         slug = antigos.get(mid, {}).get("slug") or slugar(titulo, mid)
         novos[mid] = {"id": mid, "slug": slug, "url": f"/{secao}/{slug}.html", "titulo": titulo, "texto": corpo,
                       "resumo": re.sub(r"\s+", " ", util[0])[:160] if util else "", "foto": foto, "link": m.get("permalink"),
-                      "data": (m.get("timestamp") or "")[:10]}
+                      "data": (m.get("timestamp") or "")[:10], "tipo": "video" if m.get("media_type") == "VIDEO" else "foto"}
     itens = sorted(novos.values(), key=lambda x: x["data"], reverse=True)
     arq.write_text(json.dumps({"atualizado": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"), cfg["chave"]: itens},
                               ensure_ascii=False, indent=1), encoding="utf-8")
@@ -192,9 +194,9 @@ def main():
                 print("planilha ainda não está pública (HTTP", r.status_code, "); uso a cópia guardada")
         except requests.RequestException as e:
             print("planilha fora do ar; uso a cópia guardada:", e)
-        todos = {"noticias": processar("noticias", posts), "colecao": processar("colecao", [])}
+        todos = {"noticias": processar("noticias", posts), "colecao": processar("colecao", posts)}
         sitemap(todos)
-        print("[make] notícias:", len(todos["noticias"]), "| posts lidos:", len(posts))
+        print("[make] notícias:", len(todos["noticias"]), "| coleção:", len(todos["colecao"]), "| posts lidos:", len(posts))
         return
     tok = os.environ.get("INSTAGRAM_TOKEN", "").strip()
     if not tok:
