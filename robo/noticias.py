@@ -98,47 +98,15 @@ RODAPE = '''<footer class="g"><div class="w"><a href="/">Voltar às camisas</a> 
 '''
 
 
-def card(secao, it):
-    img = f'<img src="/{esc(it["foto"])}" alt="{esc(it["titulo"])}" loading="lazy">' if it.get("foto") else ""
-    return (f'<a class="cd" href="{esc(it["url"])}"><div class="im"><span class="ph">1899</span>{img}</div>'
-            f'<div class="tx"><time datetime="{esc(it["data"])}">{data_br(it["data"])}</time><h2>{esc(it["titulo"])}</h2>'
-            f'<p>{esc(it.get("resumo", ""))}</p><span class="mais">Ler mais</span></div></a>')
+import paginas_noticias as PG  # noqa: E402  (visual novo das páginas)
 
 
 def pagina_lista(secao, itens):
-    cfg = SECOES[secao]
-    s = topo(secao, cfg["nome"], cfg["sub"], f"{SITE}/{secao}/", f"{SITE}/img/og.jpg")
-    s += f'<main class="g"><div class="w lg"><p class="mig"><a href="/">Início</a> › {cfg["nome"]}</p><h1>{cfg["nome"]}</h1><p class="sb">{esc(cfg["sub"])}</p>'
-    s += ('<div class="lista">' + "".join(card(secao, i) for i in itens) + "</div>") if itens else '<p class="sb">Em breve, novidades por aqui.</p>'
-    s += "</div></main>\n" + RODAPE
-    d = DOCS / secao
-    d.mkdir(parents=True, exist_ok=True)
-    (d / "index.html").write_text(s, encoding="utf-8")
+    PG.pagina_lista(secao, itens, SECOES[secao])
 
 
 def pagina_item(secao, it, itens):
-    cfg = SECOES[secao]
-    canon = f"{SITE}{it['url']}"
-    og = f"{SITE}/{it['foto']}" if it.get("foto") else f"{SITE}/img/og.jpg"
-    desc = (it.get("resumo") or it["titulo"])[:160]
-    ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": it["titulo"], "datePublished": it["data"],
-                     "image": [og], "author": {"@type": "Organization", "name": "Colecionador 1899"},
-                     "mainEntityOfPage": canon}, ensure_ascii=False)
-    s = topo(secao, it["titulo"], desc, canon, og, "article", f'<script type="application/ld+json">{ld}</script>\n')
-    paras = "".join(f"<p>{esc(p).replace(chr(10), '<br>')}</p>" for p in re.split(r"\n\s*\n", it.get("texto", "")) if p.strip())
-    img = f'<img class="hero" src="/{esc(it["foto"])}" alt="{esc(it["titulo"])}">' if it.get("foto") else ""
-    rel = [i for i in itens if i["id"] != it["id"]][:3]
-    outras = (f'<section class="rel"><h2>Veja também</h2><div class="lista">{"".join(card(secao, i) for i in rel)}</div></section>' if rel else "")
-    s += f'''<main class="g"><article class="w art"><p class="mig"><a href="/">Início</a> › <a href="/{secao}/">{cfg["nome"]}</a></p>
-<h1>{esc(it["titulo"])}</h1><time datetime="{esc(it["data"])}">{data_br(it["data"])}</time>
-{img}<div class="corpo">{paras}</div>
-<div class="bts"><a class="bt p" href="{esc(it["link"])}" target="_blank" rel="noopener">Ver o post no Instagram</a><button class="bt" id="cp" type="button" data-t="{esc(it["titulo"])}">Compartilhar</button></div>
-<p class="vt"><a href="/{secao}/">← Voltar para {cfg["nome"].lower()}</a></p></article>
-<div class="w lg">{outras}</div></main>
-<script>document.getElementById("cp").addEventListener("click",async function(){{var u=location.href;try{{if(navigator.share){{await navigator.share({{title:this.dataset.t,url:u}})}}else{{await navigator.clipboard.writeText(u);this.textContent="Link copiado!"}}}}catch(e){{}}}});</script>
-''' + RODAPE
-    (DOCS / secao).mkdir(parents=True, exist_ok=True)
-    (DOCS / secao / f"{it['slug']}.html").write_text(s, encoding="utf-8")
+    PG.pagina_item(secao, it, itens, SECOES[secao])
 
 
 def processar(secao, posts):
