@@ -187,7 +187,7 @@ liga()})();
 
 
 def pagina(itens):
-    cfg = {"nome": "Achados do Leão", "sub": "Produtos rubro-negros garimpados em lojas parceiras da Shopee e do Mercado Livre."}
+    cfg = {"nome": "Achados do Leão", "sub": "Canecas, bonés, garrafas, toalhas e presentes rubro-negros garimpados em lojas parceiras."}
     s = PG.topo("achados", cfg["nome"], cfg["sub"], f"{PG.SITE}/achados/", f"{PG.SITE}/img/og.jpg")
     cats = sorted({i["categoria"] for i in itens if i["categoria"]})
     lojas = sorted({i["loja"] for i in itens}, key=lambda l: (l not in ("Shopee", "Mercado Livre"), l))
@@ -198,7 +198,7 @@ def pagina(itens):
         chips += '<span class="sep" aria-hidden="true"></span><button class="ch on" type="button" aria-pressed="true" data-g="loja" data-f=""><b>Todas</b><small>lojas</small></button>'
         chips += "".join(f'<button class="ch" type="button" aria-pressed="false" data-g="loja" data-f="{l}"><b>{l}</b><small>loja</small></button>' for l in lojas)
     s += f'''<main class="nw">
-<section class="nhero"><div class="w"><div class="hcol">
+<section class="nhero ach"><img class="hfoto" src="/img/slide-achados.jpg" alt="Torcedor do Leão em casa com caneca, boné, garrafa e toalha rubro-negros" fetchpriority="high"><div class="w"><div class="hcol">
 <p class="kick"><i></i>Leão da Barra · Lojas parceiras</p>
 <h1>Achados<em>.</em></h1><p class="ns">{cfg["sub"]}</p>
 <p class="cont"><b>{len(itens)}</b> <small>achados</small></p></div></div><span class="marca" aria-hidden="true">1899</span></section>

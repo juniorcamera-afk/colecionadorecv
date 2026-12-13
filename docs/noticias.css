@@ -117,6 +117,12 @@ button{font:inherit;color:inherit}
 @media(max-width:600px){.ng{grid-template-columns:1fr 1fr;gap:10px}.nt{padding:12px 12px 54px}.nt h3{font-size:16px}.nt p{display:none}.na{right:8px;bottom:8px;gap:6px}.ac{width:36px;height:36px}.ac svg{width:17px;height:17px}}
 
 /* achados */
+.nhero.ach{min-height:clamp(380px,34vw,500px);display:flex;align-items:center}
+.nhero.ach>.w{width:100%}
+.nhero.ach .hfoto{position:absolute;right:0;top:0;height:100%;width:auto;max-width:68%;object-fit:cover;object-position:right center;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 32%);mask-image:linear-gradient(90deg,transparent 0%,#000 32%);animation:sobe .8s cubic-bezier(.2,.7,.2,1) both}
+.nhero.ach .marca{display:none}
+.nhero.ach .hcol{position:relative;z-index:1;max-width:560px}
+@media(max-width:760px){.nhero.ach{min-height:520px;align-items:flex-end}.nhero.ach .hfoto{max-width:none;width:100%;object-position:72% top;-webkit-mask-image:linear-gradient(180deg,#000 35%,transparent 78%);mask-image:linear-gradient(180deg,#000 35%,transparent 78%)}}
 .nhero>.w:has(>.hcol:only-child){grid-template-columns:1fr}
 .ag{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px;padding-top:30px}
 .ac2{background:var(--card);border:1px solid var(--line);overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s;animation:sobe .55s cubic-bezier(.2,.7,.2,1) both}
