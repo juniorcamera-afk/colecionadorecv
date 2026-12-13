@@ -24,7 +24,7 @@ jobs:
           python-version: "3.12"
 
       - name: Instalar o que o robô precisa
-        run: pip install requests
+        run: pip install requests pillow
 
       - name: Procurar camisas do Vitória
         env:

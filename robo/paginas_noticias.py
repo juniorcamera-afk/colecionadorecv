@@ -50,6 +50,14 @@ def link_zap(it):
     return "https://wa.me/?text=" + quote(f"{it['titulo']}\n\nLeia no Colecionador 1899: {SITE}{it['url']}")
 
 
+def versao_css():
+    import hashlib
+    try:
+        return hashlib.md5((DOCS / "noticias.css").read_bytes()).hexdigest()[:8]
+    except OSError:
+        return "1"
+
+
 def topo(secao, titulo, desc, canon, og, tipo="website", extra=""):
     ativo = lambda s: ' aria-current="page"' if s == secao else ""
     return f'''<!DOCTYPE html>
@@ -70,8 +78,9 @@ def topo(secao, titulo, desc, canon, og, tipo="website", extra=""):
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{canon}">
 <meta property="og:image" content="{og}">
+<meta property="og:image:secure_url" content="{og}">{'<meta property="og:image:type" content="image/jpeg">' if og.endswith(".jpg") else ""}
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/noticias.css">
+<link rel="stylesheet" href="/noticias.css?v={versao_css()}">
 {extra}</head>
 <body>
 <nav class="topo"><div class="strip">

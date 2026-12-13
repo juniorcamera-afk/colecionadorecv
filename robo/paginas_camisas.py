@@ -1,12 +1,37 @@
 """Uma página no site para cada camisa (docs/camisa/<id>.html), para compartilhar:
 quem recebe o link abre o Colecionador 1899 primeiro e de lá vai para o anúncio original."""
 import hashlib
+import io
 import json
 from urllib.parse import quote, urlparse
 
 import paginas_noticias as PG
 
 PASTA = PG.DOCS / "camisa"
+PASTA_IMG = PASTA / "img"
+UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Mobile Safari/537.36"}
+
+
+def foto_previa(a):
+    """Cópia em JPG (o WhatsApp não mostra prévia de .webp). Devolve o link da cópia, ou "" se não deu."""
+    dest = PASTA_IMG / f"{a['pid']}.jpg"
+    if dest.exists() and dest.stat().st_size > 2000:
+        return f"{PG.SITE}/camisa/img/{a['pid']}.jpg"
+    if not a.get("foto"):
+        return ""
+    try:
+        import requests
+        from PIL import Image
+        r = requests.get(a["foto"], headers=UA, timeout=25)
+        if r.status_code != 200 or len(r.content) < 2000:
+            return ""
+        im = Image.open(io.BytesIO(r.content)).convert("RGB")
+        im.thumbnail((800, 800))
+        PASTA_IMG.mkdir(parents=True, exist_ok=True)
+        im.save(dest, "JPEG", quality=80)
+        return f"{PG.SITE}/camisa/img/{a['pid']}.jpg"
+    except Exception:  # noqa: BLE001
+        return ""
 
 
 def id_camisa(url):
@@ -60,7 +85,7 @@ def pagina(a, todas):
     titulo_share = a["titulo"] + (f" · {preco}" if preco else "")
     desc = (f"{preco} · " if preco else "") + " · ".join(x for x in [a.get("loja"), a.get("tamanho") and "Tam. " + a["tamanho"], a.get("local")] if x)
     desc = (desc or "Camisa do Leão") + " · Veja no Colecionador 1899."
-    og = a.get("foto") or f"{PG.SITE}/img/og.jpg"
+    og = foto_previa(a) or f"{PG.SITE}/img/og.jpg"
     s = PG.topo("camisa", a["titulo"], desc, canon, og, "product")
     viva = a.get("disponivel")
     zap = "https://wa.me/?text=" + quote(f"Olha essa camisa do Leão: {titulo_share}\n{canon}")
@@ -100,6 +125,10 @@ def gerar(anuncios):
         pagina(a, anuncios)
         feitas.add(a["pid"] + ".html")
     for f in PASTA.iterdir():
-        if f.name not in feitas:
+        if f.is_file() and f.name not in feitas:
             f.unlink()
+    if PASTA_IMG.exists():
+        for f in PASTA_IMG.iterdir():
+            if f.stem + ".html" not in feitas:
+                f.unlink()
     print(f"Páginas de camisas: {len(feitas)}")
