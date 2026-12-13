@@ -165,7 +165,7 @@ def processar(secao, posts):
 
 
 def sitemap(todos):
-    u = [(f"{SITE}/", "hourly", "1.0"), (f"{SITE}/termos.html", "yearly", "0.3")]
+    u = [(f"{SITE}/", "hourly", "1.0"), (f"{SITE}/achados/", "daily", "0.6"), (f"{SITE}/termos.html", "yearly", "0.3")]
     for secao, itens in todos.items():
         if itens:
             u.append((f"{SITE}/{secao}/", "daily", "0.7"))
