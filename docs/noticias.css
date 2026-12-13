@@ -95,6 +95,8 @@ button{font:inherit;color:inherit}
 .fbar{position:sticky;top:78px;z-index:20;background:rgba(11,11,11,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .chs{display:flex;align-items:center;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .chs::-webkit-scrollbar{display:none}
+@media(min-width:761px){.chs{flex-wrap:wrap;overflow:visible;row-gap:10px}.sep{display:none}}
+@media(max-width:760px){.chs{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:40px}}
 .ch{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:62px;height:58px;padding:0 14px;border:1px solid rgba(255,255,255,.14);background:var(--card);cursor:pointer;transition:background .2s,border-color .2s;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
 .ch b{font:600 15px/1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#fff}
 .ch.dt b{font:400 24px/1 Anton,sans-serif}
