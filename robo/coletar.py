@@ -66,8 +66,18 @@ OUTROS_CLUBES = [
 ]
 
 
+# "Vitória" como nome de pessoa (Ana Vitória, Kamily Vitória, "para a Fulana Vitória")
+NOMES_PESSOA = ("maria ana joao luiza luisa julia sofia sophia alice laura isabel isabela isabella helena clara beatriz "
+                "kamily kamilly camila camilly emily emilly emilly ester esther lara lavinia livia manuela gabriela rafaela "
+                "mariana eduarda leticia leticia larissa vitor heloisa valentina yasmin jasmin agatha pietra rebeca "
+                "anna maite cecilia lorena luana bianca nicole bruna carla paula daniela fernanda giovana amanda").split()
+NOME_VITORIA_RE = re.compile(r"\b(?:" + "|".join(NOMES_PESSOA) + r")\s+vitoria\b|\b(?:para|pra)\s+(?:a|o)\s+\w+\s+vitoria\b")
+
+
 def e_do_vitoria(titulo, texto_extra=""):
     t = " " + re.sub(r"[\u2010-\u2015\-]+", "-", normalizar(titulo)) + " "
+    if NOME_VITORIA_RE.search(t):
+        return False
     if re.search(r"vitoria\s*-\s*es\b|vitoria\s*\(es\)", t):
         return False
     if "vitoria" not in t and "victoria" not in t:
