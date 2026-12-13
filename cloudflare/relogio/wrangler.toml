@@ -1,0 +1,7 @@
+name = "relogio-colecionador1899"
+main = "index.js"
+compatibility_date = "2025-01-01"
+workers_dev = false
+
+[triggers]
+crons = ["17 * * * *", "40 * * * *", "*/10 * * * *"]
