@@ -1,0 +1,14 @@
+name: Teste leitura da planilha pelo navegador
+on:
+  workflow_dispatch:
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          ID=1WJDcOkxPVGYNHG-WMzjbSBiU5DnQE1iLcCIQ-1OZTl8
+          for U in "https://docs.google.com/spreadsheets/d/$ID/gviz/tq?tqx=out:csv" "https://docs.google.com/spreadsheets/d/$ID/export?format=csv"; do
+            echo "=== $U"
+            curl -sSL -D - -o /tmp/c.csv -H "Origin: https://colecionador1899.com.br" "$U" | grep -iE "^HTTP|access-control-allow-origin|^location" 
+            head -c 600 /tmp/c.csv; echo; echo "linhas: $(wc -l < /tmp/c.csv)"
+          done
