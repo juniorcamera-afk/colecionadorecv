@@ -379,11 +379,13 @@ def jina(url, tentativas=2):
 
 def ler_olx_jina(f):
     """OLX pelo Jina Reader (grátis): lê as primeiras páginas da busca, com preço, preço riscado, foto e cidade."""
-    buscas = f.get("buscas_jina") or [("camisa vitoria", "&sf=1"), ("camisa vitoria", ""), ("camisa vitoria antiga", ""),
-                                      ("camisa vitoria de jogo", ""), ("camisa ec vitoria", ""), ("manto vitoria", "")]
+    # (termo, ordem, máximo de páginas): "&sf=1" = mais recentes primeiro (é onde mais aparece camisa do Vitória)
+    buscas = f.get("buscas_jina") or [("camisa vitoria", "&sf=1", 10), ("camisa vitoria", "", 3), ("camisa vitoria antiga", "", 3),
+                                      ("camisa vitoria de jogo", "", 3), ("camisa ec vitoria", "", 3), ("manto vitoria", "", 2)]
     itens, vistos = [], set()
-    for termo, ordem in [(b, "") if isinstance(b, str) else tuple(b) for b in buscas]:
-      for n in range(1, f.get("paginas_jina", 3) + 1):
+    for termo, ordem, maximo in [(b, "", 3) if isinstance(b, str) else tuple(b) for b in buscas]:
+      vazias = 0
+      for n in range(1, maximo + 1):
         url = f"https://www.olx.com.br/brasil?q={quote_plus(termo)}{ordem}" + (f"&o={n}" if n > 1 else "")
         try:
             txt = jina(url)
@@ -412,7 +414,8 @@ def ler_olx_jina(f):
             itens.append(item)
         print(f"     OLX pelo Jina, '{termo}'{' (recentes)' if ordem else ''} página {n}: {achou} anúncios novos do Vitória")
         time.sleep(4)
-        if achou == 0:
+        vazias = vazias + 1 if achou == 0 else 0
+        if vazias >= 2 or (achou == 0 and n == 1):
             break
     if not itens:
         raise RuntimeError("Jina abriu a OLX mas não achou anúncios")
@@ -769,14 +772,24 @@ def preco_da_pagina(txt, titulo):
 
 def completar_olx_jina(anuncios, maximo=12):
     """Anúncios da OLX sem preço ou sem foto: abre a página de cada um pelo Jina (grátis)."""
-    fila = [a for a in anuncios if a.get("disponivel") and a.get("loja") == "OLX"
-            and ((not a.get("preco") and a.get("preco_tentativas_jina", 0) < 2) or (not a.get("foto") and a.get("foto_tentativas_jina", 0) < 2))][:maximo]
+    hoje = datetime.now(FUSO).strftime("%Y-%m-%d")
+
+    def tenta(a, campo):
+        # até 2 tentativas no dia, por no máximo 7 dias
+        return a.get(campo + "_dia") != hoje or a.get(campo, 0) < 2
+
+    fila = [a for a in anuncios if a.get("disponivel") and a.get("loja") == "OLX" and a.get("desde", hoje) >= (datetime.now(FUSO) - timedelta(days=60)).strftime("%Y-%m-%d")
+            and ((not a.get("preco") and tenta(a, "preco_tentativas_jina") and a.get("preco_dias_jina", 0) < 7)
+                 or (not a.get("foto") and tenta(a, "foto_tentativas_jina") and a.get("foto_dias_jina", 0) < 7))][:maximo]
     for a in fila:
         try:
             txt = jina(a["url"], tentativas=1)
         except RuntimeError as e:
             print("   OLX (Jina):", e)
             txt = ""
+        for campo, dias in (("preco_tentativas_jina", "preco_dias_jina"), ("foto_tentativas_jina", "foto_dias_jina")):
+            if a.get(campo + "_dia") != hoje:
+                a[campo + "_dia"], a[campo], a[dias] = hoje, 0, a.get(dias, 0) + 1
         if not a.get("preco"):
             a["preco_tentativas_jina"] = a.get("preco_tentativas_jina", 0) + 1
             v = preco_da_pagina(txt, a["titulo"])
