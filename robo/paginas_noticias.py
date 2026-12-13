@@ -76,8 +76,9 @@ def topo(secao, titulo, desc, canon, og, tipo="website", extra=""):
 <body>
 <nav class="topo"><div class="strip">
 <a class="logo" href="/" aria-label="Colecionador 1899, início"><span class="ass"><b>COLECIONADOR</b><i>1899</i><small>camisas • história • memória</small></span></a>
+<a class="cta prim" href="/#vitrine">Ver camisas</a>
 <div class="menu"><a class="mc" href="/">Camisas</a><a href="/noticias/"{ativo("noticias")}>Notícias</a><a href="/colecao/"{ativo("colecao")}>Coleção</a><a href="/achados/"{ativo("achados")}>Achados</a></div>
-<div class="acoes"><a class="igb aj" href="/#duvidas" aria-label="Dúvidas frequentes" title="Dúvidas">?</a><a class="igb" href="https://www.instagram.com/colecionador_1899/" target="_blank" rel="noopener" aria-label="Instagram">{ICO_IG}</a><a class="cta" href="/#vitrine">Ver camisas</a></div>
+<div class="acoes"><a class="igb aj" href="/#duvidas" aria-label="Dúvidas frequentes" title="Dúvidas">?</a><a class="igb" href="https://www.instagram.com/colecionador_1899/" target="_blank" rel="noopener" aria-label="Instagram">{ICO_IG}</a></div>
 </div></nav>
 '''
 

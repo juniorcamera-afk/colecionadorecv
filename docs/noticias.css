@@ -31,7 +31,8 @@ button{font:inherit;color:inherit}
 .igb:hover{background:var(--red)}
 .igb.aj{font:600 18px/1 Oswald,sans-serif}.igb svg{width:18px;height:18px}
 .cta{display:inline-flex;align-items:center;gap:10px;height:42px;padding:0 18px;background:var(--red);color:#fff;font:600 14px/1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.12em;border-radius:2px}
-.cta::after{content:"→";font:500 16px/1 Inter,sans-serif}.cta:hover{background:var(--red2)}
+.cta::after{content:"→";font:500 16px/1 Inter,sans-serif}
+.cta.prim{flex:0 0 auto}.cta:hover{background:var(--red2)}
 @media(max-width:760px){.strip{height:68px;gap:12px}.logo{padding-right:0;border:0}.ass b{font-size:19px}.ass i{font-size:13px}.ass small{display:none}.menu{position:fixed;left:0;right:0;bottom:0;z-index:40;height:56px;justify-content:space-around;gap:0;background:#0d0d0d;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);font-size:13px}.menu a{height:56px;padding:0 10px}.menu a::after{top:-1px;bottom:auto}.cta{display:none}.rd ~ .dock{bottom:calc(56px + env(safe-area-inset-bottom))}body{padding-bottom:56px}}
 
 /* capa */

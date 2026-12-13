@@ -661,14 +661,43 @@ def separar_bloqueados(anuncios):
     return visiveis
 
 
+def preco_da_pagina(txt, titulo):
+    """Preço principal da página de um anúncio: o primeiro "R$" logo depois do título,
+    ignorando parcelas ("10x de R$ ...") e valores fora do normal para camisa."""
+    if not txt:
+        return None
+    base = normalizar(txt)
+    chave_t = normalizar(titulo)[:25]
+    ini = base.find(chave_t) if chave_t else -1
+    trecho = txt[ini:ini + 2500] if ini >= 0 else txt[:3000]
+    for m in PRECO_RE.finditer(trecho):
+        antes = trecho[max(0, m.start() - 25):m.start()].lower().split("\n")[-1]  # só a mesma linha
+        if re.search(r"\d+\s?x|x de|parcela|frete|economize|desconto de", antes):
+            continue
+        bruto = m.group(1)
+        try:
+            v = float(bruto.replace(".", "").replace(",", ".")) if "," in bruto else float(bruto.replace(".", ""))
+        except ValueError:
+            continue
+        if 15 <= v <= 20000:
+            return v
+    return None
+
+
 def completar_fotos(anuncios, maximo=15):
     """Anúncios da OLX e do Mercado Livre que vieram sem foto: pede ao Tavily para abrir a página de cada um
     e pega a primeira foto. Tenta no máximo 2 vezes por anúncio e só gasta crédito se houver cota."""
     chave_api = os.environ.get("TAVILY_API_KEY")
     if not chave_api:
         return
-    fila = [a for a in anuncios if a.get("disponivel") and not a.get("foto") and a.get("loja") in ("OLX", "Mercado Livre")
-            and a.get("foto_tentativas", 0) < 2][:maximo]
+    def falta_foto(a):
+        return not a.get("foto") and a.get("foto_tentativas", 0) < 2
+
+    def falta_preco(a):
+        return not a.get("preco") and a.get("preco_tentativas", 0) < 1
+
+    fila = [a for a in anuncios if a.get("disponivel") and a.get("loja") in ("OLX", "Mercado Livre")
+            and (falta_foto(a) or falta_preco(a))][:maximo]
     for i in range(0, len(fila), 5):
         lote = fila[i:i + 5]
         if USO_BUSCADOR["creditos"] + 1 > LIMITE_CREDITOS_MES:
@@ -683,7 +712,10 @@ def completar_fotos(anuncios, maximo=15):
             return
         USO_BUSCADOR["creditos"] += 2 if any(a.get("foto_tentativas", 0) >= 1 for a in lote) else 1
         for a in lote:
-            a["foto_tentativas"] = a.get("foto_tentativas", 0) + 1
+            if not a.get("foto"):
+                a["foto_tentativas"] = a.get("foto_tentativas", 0) + 1
+            if not a.get("preco"):
+                a["preco_tentativas"] = a.get("preco_tentativas", 0) + 1
         if r.status_code != 200:
             print("   fotos: leitor recusou", r.status_code)
             continue
@@ -691,7 +723,12 @@ def completar_fotos(anuncios, maximo=15):
             alvo = next((a for a in lote if chave(a["url"]) == chave(res.get("url", ""))), None)
             if not alvo:
                 continue
-            for img in res.get("images") or []:
+            if not alvo.get("preco"):
+                v = preco_da_pagina(res.get("raw_content") or "", alvo["titulo"])
+                if v:
+                    alvo["preco"] = v
+                    print(f"   preço encontrado: R$ {v:.2f} |", alvo["titulo"][:40])
+            for img in ([] if alvo.get("foto") else (res.get("images") or [])):
                 u = img if isinstance(img, str) else (img.get("url") or "")
                 if re.search(r"img\.olx\.com\.br/|mlstatic\.com/D_(NQ_NP|Q_NP|NQ_)", u) and not re.search(r"logo|icon|sprite", u):
                     alvo["foto"] = u
