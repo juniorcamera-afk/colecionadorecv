@@ -15,6 +15,8 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
+from urllib.parse import urlparse
+
 import requests
 
 import paginas_noticias as PG
@@ -22,6 +24,45 @@ import paginas_noticias as PG
 SHEET_CSV = "https://docs.google.com/spreadsheets/d/1WJDcOkxPVGYNHG-WMzjbSBiU5DnQE1iLcCIQ-1OZTl8/export?format=csv"
 DOCS = PG.DOCS
 ARQ = DOCS / "achados.json"
+ARQ_CHECAGEM = Path(__file__).resolve().parent / "achados_checagem.json"
+SINAIS_FORA = re.compile(r"produto n[aã]o (encontrado|existe|est[aá] mais dispon)|p[aá]gina n[aã]o encontrada|"
+                         r"an[uú]ncio (finalizado|pausado|n[aã]o existe)|product[- ]not[- ]found|esta p[aá]gina n[aã]o existe", re.I)
+
+
+def checar_links(itens, por_rodada=15):
+    """Abre cada link no máximo 1 vez por dia. Duas falhas seguidas (erro 404 ou "produto não encontrado")
+    escondem o produto; se voltar a abrir, ele reaparece. Bloqueio de robô (403/429) não conta como falha."""
+    try:
+        reg = json.loads(ARQ_CHECAGEM.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        reg = {}
+    hoje = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    fila = [i for i in itens if reg.get(i["link"], {}).get("dia") != hoje][:por_rodada]
+    for it in fila:
+        r0 = reg.setdefault(it["link"], {"falhas": 0})
+        fora = None
+        try:
+            r = requests.get(it["link"], headers=UA, timeout=20, allow_redirects=True)
+            final = urlparse(r.url)
+            if r.status_code in (404, 410):
+                fora = True
+            elif r.status_code == 200:
+                fora = bool(SINAIS_FORA.search(r.text[:200000])) or (final.path in ("", "/") and "shopee" in final.netloc and "s.shopee" not in final.netloc)
+        except requests.RequestException:
+            fora = None
+        r0["dia"] = hoje
+        if fora is True:
+            r0["falhas"] = r0.get("falhas", 0) + 1
+            print(f"   link fora do ar ({r0['falhas']}x): {it['nome'][:50]}")
+        elif fora is False:
+            r0["falhas"] = 0
+    ativos = {i["link"] for i in itens}
+    reg = {k: v for k, v in reg.items() if k in ativos}
+    ARQ_CHECAGEM.write_text(json.dumps(reg, ensure_ascii=False, indent=1), encoding="utf-8")
+    escondidos = [i for i in itens if reg.get(i["link"], {}).get("falhas", 0) >= 2]
+    if escondidos:
+        print(f"achados: {len(escondidos)} produtos fora do ar escondidos")
+    return [i for i in itens if reg.get(i["link"], {}).get("falhas", 0) < 2]
 PASTA_IMG = DOCS / "img" / "achados"
 UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Mobile Safari/537.36"}
 NAO = {"não", "nao", "n", "0", "false", "inativo", "off"}
@@ -33,7 +74,13 @@ def loja_de(link):
         return "Shopee"
     if "mercadolivre" in l or "mercadolibre" in l or "meli.la" in l or "mlb" in l:
         return "Mercado Livre"
-    return "Loja parceira"
+    host = urlparse(link).netloc.lower().replace("www.", "")
+    conhecidas = {"fullphone.com.br": "Fullphone", "amazon.com.br": "Amazon", "magazineluiza.com.br": "Magalu",
+                  "magalu.com": "Magalu", "netshoes.com.br": "Netshoes", "centauro.com.br": "Centauro"}
+    if host in conhecidas:
+        return conhecidas[host]
+    nome = host.split(".")[0] if host else ""
+    return nome.capitalize() if nome else "Loja parceira"
 
 
 def preco_br(p):
@@ -106,7 +153,7 @@ def card(it):
             f'<a href="{PG.esc(it["link"])}" target="_blank" rel="sponsored noopener">'
             f'<div class="ai"><span class="ph">1899</span>{img}<span class="pc">Parceiro</span></div>'
             f'<div class="at"><small class="lj {cls}">{PG.esc(it["loja"])}</small><h3>{PG.esc(it["nome"])}</h3>{preco}'
-            f'<span class="vb {cls}">{ {"Shopee": "Ver na Shopee", "Mercado Livre": "Ver no Mercado Livre"}.get(it["loja"], "Ver na loja")}</span></div></a></article>')
+            f'<span class="vb {cls}">{ {"Shopee": "Ver na Shopee", "Mercado Livre": "Ver no Mercado Livre", "Loja parceira": "Ver na loja"}.get(it["loja"], "Ver na " + it["loja"])}</span></div></a></article>')
 
 
 JS = r"""<script>
@@ -121,7 +168,7 @@ def pagina(itens):
     cfg = {"nome": "Achados do Leão", "sub": "Produtos rubro-negros garimpados em lojas parceiras da Shopee e do Mercado Livre."}
     s = PG.topo("achados", cfg["nome"], cfg["sub"], f"{PG.SITE}/achados/", f"{PG.SITE}/img/og.jpg")
     cats = sorted({i["categoria"] for i in itens if i["categoria"]})
-    lojas = [l for l in ("Shopee", "Mercado Livre", "Loja parceira") if any(i["loja"] == l for i in itens)]
+    lojas = sorted({i["loja"] for i in itens}, key=lambda l: (l not in ("Shopee", "Mercado Livre"), l))
     chips = '<button class="ch on" type="button" aria-pressed="true" data-g="cat" data-f=""><b>Tudo</b><small>' + str(len(itens)) + '</small></button>'
     chips += "".join(f'<button class="ch" type="button" aria-pressed="false" data-g="cat" data-f="{PG.esc(c)}"><b>{PG.esc(c)}</b>'
                      f'<small>{sum(1 for i in itens if i["categoria"] == c)}</small></button>' for c in cats)
@@ -151,6 +198,7 @@ def main():
     except Exception as e:
         print("achados: não mexo em nada:", e)
         return
+    itens = checar_links(itens)
     try:
         antes = json.loads(ARQ.read_text(encoding="utf-8")).get("itens")
     except (OSError, ValueError):
