@@ -29,6 +29,9 @@ SINAIS_FORA = re.compile(r"produto n[aã]o (encontrado|existe|est[aá] mais disp
                          r"an[uú]ncio (finalizado|pausado|n[aã]o existe)|product[- ]not[- ]found|esta p[aá]gina n[aã]o existe", re.I)
 
 
+FORA = []
+
+
 def checar_links(itens, por_rodada=15):
     """Abre cada link no máximo 1 vez por dia. Duas falhas seguidas (erro 404 ou "produto não encontrado")
     escondem o produto; se voltar a abrir, ele reaparece. Bloqueio de robô (403/429) não conta como falha."""
@@ -62,6 +65,8 @@ def checar_links(itens, por_rodada=15):
     escondidos = [i for i in itens if reg.get(i["link"], {}).get("falhas", 0) >= 2]
     if escondidos:
         print(f"achados: {len(escondidos)} produtos fora do ar escondidos")
+    global FORA
+    FORA = [i["link"] for i in escondidos]
     return [i for i in itens if reg.get(i["link"], {}).get("falhas", 0) < 2]
 PASTA_IMG = DOCS / "img" / "achados"
 UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Mobile Safari/537.36"}
@@ -156,11 +161,28 @@ def card(it):
             f'<span class="vb {cls}">{ {"Shopee": "Ver na Shopee", "Mercado Livre": "Ver no Mercado Livre", "Loja parceira": "Ver na loja"}.get(it["loja"], "Ver na " + it["loja"])}</span></div></a></article>')
 
 
-JS = r"""<script>
-(function(){var F={cat:"",loja:""};function ap(){var n=0;document.querySelectorAll(".ac2").forEach(function(c){var v=(!F.cat||c.dataset.cat===F.cat)&&(!F.loja||c.dataset.loja===F.loja);c.hidden=!v;if(v)n++});
+JS = r"""<script src="/achados-vivo.js"></script>
+<script>
+(function(){var F={cat:"",loja:""};
+function esc(t){return String(t||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function card(i){var src=/^https?:/.test(i.foto)?i.foto:"/"+i.foto,cls=i.loja==="Shopee"?"sh":(i.loja==="Mercado Livre"?"ml":""),
+ bt={"Shopee":"Ver na Shopee","Mercado Livre":"Ver no Mercado Livre","Loja parceira":"Ver na loja"}[i.loja]||("Ver na "+i.loja);
+ return '<article class="ac2" data-cat="'+esc(i.categoria)+'" data-loja="'+esc(i.loja)+'"><a href="'+esc(i.link)+'" target="_blank" rel="sponsored noopener"><div class="ai"><span class="ph">1899</span>'+
+ (i.foto?'<img src="'+esc(src)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">':"")+'<span class="pc">Parceiro</span></div><div class="at"><small class="lj '+cls+'">'+esc(i.loja)+'</small><h3>'+esc(i.nome)+'</h3>'+
+ (i.preco?'<b class="ap">'+esc(i.preco)+'</b>':"")+'<span class="vb '+cls+'">'+esc(bt)+'</span></div></a></article>'}
+function chips(L){var cats={},lojas={};L.forEach(function(i){if(i.categoria)cats[i.categoria]=(cats[i.categoria]||0)+1;lojas[i.loja]=1});
+ var h='<button class="ch on" type="button" aria-pressed="true" data-g="cat" data-f=""><b>Tudo</b><small>'+L.length+'</small></button>';
+ Object.keys(cats).sort().forEach(function(c){h+='<button class="ch" type="button" aria-pressed="false" data-g="cat" data-f="'+esc(c)+'"><b>'+esc(c)+'</b><small>'+cats[c]+'</small></button>'});
+ var lj=Object.keys(lojas).sort(function(a,b){return ((["Shopee","Mercado Livre"].indexOf(a)<0)-(["Shopee","Mercado Livre"].indexOf(b)<0))||a.localeCompare(b)});
+ if(lj.length>1){h+='<span class="sep" aria-hidden="true"></span><button class="ch on" type="button" aria-pressed="true" data-g="loja" data-f=""><b>Todas</b><small>lojas</small></button>';
+  lj.forEach(function(l){h+='<button class="ch" type="button" aria-pressed="false" data-g="loja" data-f="'+esc(l)+'"><b>'+esc(l)+'</b><small>loja</small></button>'})}
+ return h}
+function liga(){document.querySelectorAll(".ch").forEach(function(b){b.addEventListener("click",function(){var g=b.dataset.g;F[g]=b.dataset.f;
+document.querySelectorAll('.ch[data-g="'+g+'"]').forEach(function(x){x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b?"true":"false")});ap()})})}
+window.carregarAchados&&carregarAchados().then(function(L){if(!L||!L.length)return;F={cat:"",loja:""};
+ document.querySelector(".ag").innerHTML=L.map(card).join("");document.querySelector(".chs").innerHTML=chips(L);liga();ap()});function ap(){var n=0;document.querySelectorAll(".ac2").forEach(function(c){var v=(!F.cat||c.dataset.cat===F.cat)&&(!F.loja||c.dataset.loja===F.loja);c.hidden=!v;if(v)n++});
 document.querySelector(".cont b").textContent=n;document.querySelector(".vz").hidden=n>0}
-document.querySelectorAll(".ch").forEach(function(b){b.addEventListener("click",function(){var g=b.dataset.g;F[g]=b.dataset.f;
-document.querySelectorAll('.ch[data-g="'+g+'"]').forEach(function(x){x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b?"true":"false")});ap()})})})();
+liga()})();
 </script>"""
 
 
@@ -211,7 +233,7 @@ def main():
         for f in PASTA_IMG.iterdir():
             if f.name not in usadas:
                 f.unlink()
-    ARQ.write_text(json.dumps({"atualizado": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"), "itens": itens},
+    ARQ.write_text(json.dumps({"atualizado": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"), "fora": FORA, "itens": itens},
                               ensure_ascii=False, indent=1), encoding="utf-8")
     pagina(itens)
     print("achados:", len(itens), "produtos")

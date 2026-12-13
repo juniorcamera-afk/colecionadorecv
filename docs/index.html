@@ -399,6 +399,7 @@ footer a{color:#fff}
   <span id="upd"></span>
 </div></footer>
 
+<script src="/achados-vivo.js"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -453,8 +454,8 @@ let ACH=[];
 const acard=i=>{const src=/^https?:/.test(i.foto)?i.foto:"/"+i.foto,sp=i.loja==="Shopee";
   return `<a class="card achc" href="${esc(i.link)}" target="_blank" rel="sponsored noopener"><div class="im"><div class="ph"><span>1899</span></div>${i.foto?`<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:""}<span class="pc">Parceiro</span>${i.preco?`<span class="pr">${esc(i.preco)}</span>`:""}</div>
    <div class="cb"><h3>${esc(i.nome)}</h3><p>${esc(i.loja)} · Achados do Leão</p><span class="ir${sp?"":" fp"}">${sp?"Ver na Shopee":"Ver na "+esc(i.loja)}</span></div></a>`};
-fetch("achados.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
-  const L=(d&&d.itens)||[];if(!L.length)return;
+(window.carregarAchados?carregarAchados():Promise.resolve([])).then(L=>{
+  L=L||[];if(!L.length)return;
   const dia=new Date().toISOString().slice(0,10),h=t=>[...(dia+t)].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);
   // destaques: só produtos do Vitória; os do dia a dia do torcedor vêm primeiro
   const nrm=t=>(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
