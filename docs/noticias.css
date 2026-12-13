@@ -27,6 +27,7 @@ button{font:inherit;color:inherit}
 .menu a:hover,.menu a[aria-current]{color:#fff}.menu a:hover::after,.menu a[aria-current]::after{transform:scaleX(1)}
 .acoes{display:flex;align-items:center;gap:12px;margin-left:auto}
 @media(min-width:761px){.menu a.mc{display:none}}
+@media(max-width:760px){.menu a.dv{display:none}}
 .igb{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.18);color:#fff;transition:background .2s}
 .igb:hover{background:var(--red)}
 .igb.aj{font:600 18px/1 Oswald,sans-serif}.igb svg{width:18px;height:18px}
