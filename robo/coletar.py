@@ -380,7 +380,7 @@ def jina(url, tentativas=2):
 def ler_olx_jina(f):
     """OLX pelo Jina Reader (grátis): lê as primeiras páginas da busca, com preço, preço riscado, foto e cidade."""
     # (termo, ordem, máximo de páginas): "&sf=1" = mais recentes primeiro (é onde mais aparece camisa do Vitória)
-    buscas = f.get("buscas_jina") or [("camisa vitoria", "&sf=1", 10), ("camisa vitoria", "", 3), ("camisa vitoria antiga", "", 3),
+    buscas = f.get("buscas_jina") or [("camisa vitoria", "&sf=1", 15), ("camisa vitoria", "", 3), ("camisa vitoria antiga", "", 3),
                                       ("camisa vitoria de jogo", "", 3), ("camisa ec vitoria", "", 3), ("manto vitoria", "", 2)]
     itens, vistos = [], set()
     for termo, ordem, maximo in [(b, "", 3) if isinstance(b, str) else tuple(b) for b in buscas]:
