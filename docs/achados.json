@@ -1,4 +1,77 @@
 {
- "atualizado": "2026-12-13 02:20",
- "itens": []
+ "atualizado": "2026-12-13 03:08",
+ "itens": [
+  {
+   "id": "8c9e2a41b1cc",
+   "link": "https://s.shopee.com.br/6VQAF6tPAg",
+   "nome": "Caneca Personalizada Time Vitória + Caixa Personalizada",
+   "preco": "R$ 35,00",
+   "foto": "img/achados/8c9e2a41b1cc.jpg",
+   "loja": "Shopee",
+   "categoria": "Casa"
+  },
+  {
+   "id": "8cb94a3e3da3",
+   "link": "https://s.shopee.com.br/6L6k2nu2Vf",
+   "nome": "Caneca Xícara Personalizada Vitória Leão da Barra | Presente para Torcedores do Vitória 325 ml",
+   "preco": "R$ 28,90",
+   "foto": "img/achados/8cb94a3e3da3.jpg",
+   "loja": "Shopee",
+   "categoria": "Casa"
+  },
+  {
+   "id": "99fbb076aa75",
+   "link": "https://s.shopee.com.br/5VXd3GxDCW",
+   "nome": "Caneca De Gel Preta Vitória Leão",
+   "preco": "R$ 39,90",
+   "foto": "img/achados/99fbb076aa75.jpg",
+   "loja": "Shopee",
+   "categoria": "Casa"
+  },
+  {
+   "id": "70d53b626883",
+   "link": "https://s.shopee.com.br/5LECqxxqXV",
+   "nome": "Caneca do Vitória Personalizado com seu Nome - Modelo 01",
+   "preco": "R$ 29,99",
+   "foto": "img/achados/70d53b626883.jpg",
+   "loja": "Shopee",
+   "categoria": "Casa"
+  },
+  {
+   "id": "0c15c19bb687",
+   "link": "https://s.shopee.com.br/5qATRsvwWc",
+   "nome": "Boné Supercap Vitória Brasão Bordado",
+   "preco": "R$ 73,99",
+   "foto": "img/achados/0c15c19bb687.jpg",
+   "loja": "Shopee",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "0dd831dd1668",
+   "link": "https://s.shopee.com.br/50bMSPfttO",
+   "nome": "Boné Supercap Vitória Escudo Bordado",
+   "preco": "R$ 76,93",
+   "foto": "img/achados/0dd831dd1668.jpg",
+   "loja": "Shopee",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "670f17e31990",
+   "link": "https://s.shopee.com.br/5AumeifGYR",
+   "nome": "Boné Vitória Escudo Preto",
+   "preco": "R$ 138,90",
+   "foto": "img/achados/670f17e31990.jpg",
+   "loja": "Shopee",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "ca8ae11d3ae0",
+   "link": "https://s.shopee.com.br/1CgVDyw2S",
+   "nome": "Boné Vitória Escudo Vermelho",
+   "preco": "R$ 108,90",
+   "foto": "img/achados/ca8ae11d3ae0.jpg",
+   "loja": "Shopee",
+   "categoria": "Acessórios"
+  }
+ ]
 }
