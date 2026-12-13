@@ -18,7 +18,7 @@
 <meta property="og:image" content="https://colecionador1899.com.br/img/og.jpg">
 <meta property="og:image:secure_url" content="https://colecionador1899.com.br/img/og.jpg"><meta property="og:image:type" content="image/jpeg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/noticias.css?v=e38987d8">
+<link rel="stylesheet" href="/noticias.css?v=167ceef8">
 </head>
 <body>
 <nav class="topo"><div class="strip">
@@ -64,6 +64,14 @@ document.querySelectorAll(".ch").forEach(function(b){b.addEventListener("click",
 document.querySelectorAll(".ch").forEach(function(x){x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b?"true":"false")});ap();
 var y=document.querySelector(".fbar").getBoundingClientRect().top+scrollY-70;if(scrollY>y)scrollTo({top:y,behavior:"smooth"})})});
 document.addEventListener("curtidas",function(){if(F==="curtidas")ap()});ap()})();
+</script>
+<script>
+(function(){document.querySelectorAll(".chs").forEach(function(c){if(c.parentNode.classList.contains("chw"))return;
+var w=document.createElement("div");w.className="chw";c.parentNode.insertBefore(w,c);w.appendChild(c);
+w.insertAdjacentHTML("beforeend",'<button class="seta e" type="button" aria-label="Ver filtros anteriores">‹</button><button class="seta d" type="button" aria-label="Ver mais filtros">›</button>');
+function at(){w.classList.toggle("fe",c.scrollLeft>4);w.classList.toggle("fd",c.scrollLeft+c.clientWidth<c.scrollWidth-4)}
+w.querySelector(".e").onclick=function(){c.scrollBy({left:-c.clientWidth*.7})};w.querySelector(".d").onclick=function(){c.scrollBy({left:c.clientWidth*.7})};
+c.addEventListener("scroll",at,{passive:true});addEventListener("resize",at);new MutationObserver(at).observe(c,{childList:true});at();setTimeout(at,300)})})();
 </script>
 <footer class="rod"><div class="w"><span class="ass mini"><b>COLECIONADOR</b><i>1899</i></span>
 <p><a href="/">Camisas</a> · <a href="/noticias/">Notícias</a> · <a href="/achados/">Achados</a> · <a href="/#duvidas">Dúvidas</a> · <a href="/termos.html">Termos e privacidade</a> · <a href="https://www.instagram.com/colecionador_1899/" target="_blank" rel="noopener">@colecionador_1899</a></p></div></footer>

@@ -164,6 +164,16 @@ def card(it, destaque=False, cfg=None):
             f'</article>')
 
 
+JS_SETAS = r"""<script>
+(function(){document.querySelectorAll(".chs").forEach(function(c){if(c.parentNode.classList.contains("chw"))return;
+var w=document.createElement("div");w.className="chw";c.parentNode.insertBefore(w,c);w.appendChild(c);
+w.insertAdjacentHTML("beforeend",'<button class="seta e" type="button" aria-label="Ver filtros anteriores">‹</button><button class="seta d" type="button" aria-label="Ver mais filtros">›</button>');
+function at(){w.classList.toggle("fe",c.scrollLeft>4);w.classList.toggle("fd",c.scrollLeft+c.clientWidth<c.scrollWidth-4)}
+w.querySelector(".e").onclick=function(){c.scrollBy({left:-c.clientWidth*.7})};w.querySelector(".d").onclick=function(){c.scrollBy({left:c.clientWidth*.7})};
+c.addEventListener("scroll",at,{passive:true});addEventListener("resize",at);new MutationObserver(at).observe(c,{childList:true});at();setTimeout(at,300)})})();
+</script>"""
+
+
 JS_LISTA = r"""<script>
 (function(){var H=new Date(),off=H.getTimezoneOffset()*6e4;function iso(ms){return new Date(ms).toISOString().slice(0,10)}
 var hoje=iso(H-off),ont=iso(H-off-864e5),lim=iso(H-off-6*864e5);
@@ -214,6 +224,7 @@ def pagina_lista(secao, itens, cfg):
 {grupos}</div></div></main>
 {JS_CURTIR}
 {JS_LISTA}
+{JS_SETAS}
 ''' + RODAPE
     d = DOCS / secao
     d.mkdir(parents=True, exist_ok=True)

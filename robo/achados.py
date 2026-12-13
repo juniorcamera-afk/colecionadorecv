@@ -174,15 +174,18 @@ function chips(L){var cats={},lojas={};L.forEach(function(i){if(i.categoria)cats
  var h='<button class="ch on" type="button" aria-pressed="true" data-g="cat" data-f=""><b>Tudo</b><small>'+L.length+'</small></button>';
  Object.keys(cats).sort().forEach(function(c){h+='<button class="ch" type="button" aria-pressed="false" data-g="cat" data-f="'+esc(c)+'"><b>'+esc(c)+'</b><small>'+cats[c]+'</small></button>'});
  var lj=Object.keys(lojas).sort(function(a,b){return ((["Shopee","Mercado Livre"].indexOf(a)<0)-(["Shopee","Mercado Livre"].indexOf(b)<0))||a.localeCompare(b)});
- if(lj.length>1){h+='<span class="sep" aria-hidden="true"></span><button class="ch on" type="button" aria-pressed="true" data-g="loja" data-f=""><b>Todas</b><small>lojas</small></button>';
-  lj.forEach(function(l){h+='<button class="ch" type="button" aria-pressed="false" data-g="loja" data-f="'+esc(l)+'"><b>'+esc(l)+'</b><small>loja</small></button>'})}
+ var sel=document.querySelector(".slj");
+ if(lj.length>1){var o='<option value="">Loja: Todas</option>';lj.forEach(function(l){o+='<option value="'+esc(l)+'">'+esc(l)+'</option>'});
+  if(!sel){document.querySelector(".fbar .w").insertAdjacentHTML("beforeend",'<select class="slj" aria-label="Filtrar por loja"></select>');sel=document.querySelector(".slj");ligaSel()}
+  sel.innerHTML=o}
  return h}
+function ligaSel(){var s=document.querySelector(".slj");if(s&&!s.dataset.ok){s.dataset.ok=1;s.addEventListener("change",function(){F.loja=s.value;ap()})}}
 function liga(){document.querySelectorAll(".ch").forEach(function(b){b.addEventListener("click",function(){var g=b.dataset.g;F[g]=b.dataset.f;
 document.querySelectorAll('.ch[data-g="'+g+'"]').forEach(function(x){x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b?"true":"false")});ap()})})}
 window.carregarAchados&&carregarAchados().then(function(L){if(!L||!L.length)return;F={cat:"",loja:""};
  document.querySelector(".ag").innerHTML=L.map(card).join("");document.querySelector(".chs").innerHTML=chips(L);liga();ap()});function ap(){var n=0;document.querySelectorAll(".ac2").forEach(function(c){var v=(!F.cat||c.dataset.cat===F.cat)&&(!F.loja||c.dataset.loja===F.loja);c.hidden=!v;if(v)n++});
 document.querySelector(".cont b").textContent=n;document.querySelector(".vz").hidden=n>0}
-liga()})();
+liga();ligaSel()})();
 </script>"""
 
 
@@ -194,20 +197,20 @@ def pagina(itens):
     chips = '<button class="ch on" type="button" aria-pressed="true" data-g="cat" data-f=""><b>Tudo</b><small>' + str(len(itens)) + '</small></button>'
     chips += "".join(f'<button class="ch" type="button" aria-pressed="false" data-g="cat" data-f="{PG.esc(c)}"><b>{PG.esc(c)}</b>'
                      f'<small>{sum(1 for i in itens if i["categoria"] == c)}</small></button>' for c in cats)
-    if len(lojas) > 1:
-        chips += '<span class="sep" aria-hidden="true"></span><button class="ch on" type="button" aria-pressed="true" data-g="loja" data-f=""><b>Todas</b><small>lojas</small></button>'
-        chips += "".join(f'<button class="ch" type="button" aria-pressed="false" data-g="loja" data-f="{l}"><b>{l}</b><small>loja</small></button>' for l in lojas)
+    seletor = ('<select class="slj" aria-label="Filtrar por loja"><option value="">Loja: Todas</option>'
+               + "".join(f'<option value="{PG.esc(l)}">{PG.esc(l)}</option>' for l in lojas) + '</select>') if len(lojas) > 1 else ""
     s += f'''<main class="nw">
 <section class="nhero ach"><img class="hfoto" src="/img/slide-achados.jpg" alt="Torcedor do Leão em casa com caneca, boné, garrafa e toalha rubro-negros" fetchpriority="high"><div class="w"><div class="hcol">
 <p class="kick"><i></i>Leão da Barra · Lojas parceiras</p>
 <h1>Achados<em>.</em></h1><p class="ns">{cfg["sub"]}</p>
 <p class="cont"><b>{len(itens)}</b> <small>achados</small></p></div></div><span class="marca" aria-hidden="true">1899</span></section>
-<div class="fbar"><div class="w"><div class="chs" role="group" aria-label="Filtrar">{chips}</div></div></div>
+<div class="fbar"><div class="w"><div class="chs" role="group" aria-label="Filtrar por categoria">{chips}</div>{seletor}</div></div>
 <div class="lst"><div class="w"><p class="vz"{" hidden" if itens else ""}>Novos achados chegando em breve.</p>
 <div class="ag">{"".join(card(i) for i in itens)}</div>
 <p class="avp">Os produtos são vendidos e entregues pelas lojas parceiras. Preços e estoque podem mudar na loja. <a href="/termos.html#s2">Termos</a></p>
 </div></div></main>
 {JS}
+{PG.JS_SETAS}
 ''' + PG.RODAPE
     d = DOCS / "achados"
     d.mkdir(parents=True, exist_ok=True)
