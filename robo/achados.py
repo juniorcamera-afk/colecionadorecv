@@ -151,6 +151,13 @@ def main():
     except Exception as e:
         print("achados: não mexo em nada:", e)
         return
+    try:
+        antes = json.loads(ARQ.read_text(encoding="utf-8")).get("itens")
+    except (OSError, ValueError):
+        antes = None
+    if antes == itens and (DOCS / "achados" / "index.html").exists():
+        print("achados: planilha sem mudança, nada a salvar")
+        return
     usadas = {Path(i["foto"]).name for i in itens if i["foto"] and not i["foto"].startswith("http")}
     if PASTA_IMG.exists():
         for f in PASTA_IMG.iterdir():

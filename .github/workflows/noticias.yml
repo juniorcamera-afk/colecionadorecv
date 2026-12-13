@@ -26,8 +26,6 @@ jobs:
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
         run: python robo/noticias.py
-      - name: Achados do Leão
-        run: python robo/achados.py
       - name: Salvar
         run: |
           git config user.name "robo-colecionadorecv"

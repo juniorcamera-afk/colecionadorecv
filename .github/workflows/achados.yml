@@ -1,0 +1,35 @@
+name: Achados do Leão
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # a cada 15 minutos (só lê a planilha, não gasta crédito)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: achados
+  cancel-in-progress: false
+
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Ler a planilha
+        run: python robo/achados.py
+      - name: Salvar
+        run: |
+          git config user.name "robo-colecionadorecv"
+          git config user.email "robo@users.noreply.github.com"
+          git add -A docs/achados docs/achados.json docs/img/achados
+          git diff --cached --quiet && exit 0
+          git commit -m "Atualiza achados $(date +'%d/%m/%Y %H:%M')"
+          git pull --rebase --autostash -q || (sleep 20 && git pull --rebase --autostash -q)
+          git push
