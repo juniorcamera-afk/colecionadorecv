@@ -160,6 +160,18 @@ button{font:inherit;color:inherit}
 .vtd2{display:flex;justify-content:center;margin-top:34px}.vtd2 .vb.big{width:100%}
 @media(max-width:760px){.cmg{grid-template-columns:1fr}.cmf{max-width:440px;width:100%;margin:0 auto}.vb.big{max-width:none}}
 
+/* bloco de achados nas páginas */
+.achb{margin:34px 0 10px;padding:26px clamp(16px,2.4vw,28px) 30px;background:linear-gradient(135deg,#1a0006,#0d0d0d 60%);border:1px solid rgba(255,31,61,.35);position:relative;overflow:hidden}
+.achb::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,31,61,.05) 0 18px,transparent 18px 36px);pointer-events:none}
+.achh{position:relative;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:6px}
+.achh h2{margin:0;font:400 clamp(28px,3vw,40px)/1 Anton,sans-serif;text-transform:uppercase;color:#fff}
+.achh .kick{margin-bottom:10px}
+.vtodos{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border:1px solid rgba(255,255,255,.3);color:#fff;font:600 13px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;transition:background .2s,border-color .2s}
+.vtodos::after{content:"→"}.vtodos:hover{background:var(--red);border-color:var(--red)}
+.achb .ag{position:relative;padding-top:18px}
+.menu a.hot{display:flex;gap:8px}
+.menu a.hot::before{content:"";align-self:center;width:8px;height:8px;border-radius:50%;background:var(--vivo);box-shadow:0 0 0 0 rgba(255,31,61,.6);animation:pulsa 2.2s ease-out infinite;position:static;transform:none}
+
 /* página de leitura */
 .lp{position:fixed;top:0;left:0;right:0;height:4px;z-index:50}
 .lp i{display:block;height:100%;background:var(--hot);transform:scaleX(0);transform-origin:left}

@@ -129,6 +129,27 @@ nav.fix{position:sticky;top:0;z-index:30}
 
 .feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .card{position:relative;display:flex;flex-direction:column;background:#fff}
+/* Achados na página principal */
+.achx{position:relative;overflow:hidden;padding:clamp(34px,4.5vw,56px) 0;color:#fff;background:repeating-linear-gradient(115deg,rgba(255,31,61,.06) 0 18px,transparent 18px 36px),radial-gradient(70% 120% at 85% 0%,#4a000f 0%,#120004 55%,#000 90%)}
+.axh{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}
+.axh .kick{display:flex;align-items:center;gap:10px;font:600 13px Oswald,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+.axh .kick i{width:28px;height:3px;background:#ff1f3d}
+.axh h2{margin:10px 0 6px;font:700 clamp(34px,4.4vw,56px)/1 Oswald,sans-serif;text-transform:uppercase}
+.axh h2 em{font-style:normal;color:#ff1f3d}
+.axh p{margin:0;color:rgba(255,255,255,.75);max-width:52ch}
+.axb{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px;background:linear-gradient(100deg,#ff1238,#dc0f2c 55%,#b80c24);color:#fff;font:600 14px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;box-shadow:0 8px 22px rgba(220,15,44,.4);transition:transform .2s}
+.axb::after{content:"→"}.axb:hover{transform:translateY(-2px)}
+.axs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.axs .card{scroll-snap-align:start}
+@media(max-width:600px){.axs{grid-auto-columns:62%}}
+.card.achc{background:#111;color:#fff;border:1px solid rgba(255,31,61,.35)}
+.card.achc .im{background:#fff;aspect-ratio:1}.card.achc .im img{object-fit:contain}
+.card.achc .cb{padding:12px 12px 14px}.card.achc .cb h3{color:#fff}.card.achc .cb p{color:#bbb}
+.card.achc .pc{position:absolute;z-index:2;left:10px;top:10px;background:#0b0b0b;color:#fff;font:600 11px Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:5px 9px}
+.card.achc .ir{display:flex;align-items:center;justify-content:center;gap:8px;height:40px;margin-top:10px;background:#ee4d2d;color:#fff;font:600 13px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.card.achc .ir::after{content:"→"}.card.achc .ir.fp{background:#dc0f2c}
+.menu a.hot{gap:8px}
+.menu a.hot::before{content:"";width:8px;height:8px;border-radius:50%;background:#ff1f3d;animation:pulsa 2.2s ease-out infinite}
 .shr{position:absolute;left:10px;top:10px;z-index:3;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:rgba(11,11,11,.78);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.25);cursor:pointer;transition:transform .2s cubic-bezier(.2,1.6,.4,1),background .2s}
 .shr svg{width:17px;height:17px;fill:#fff}
 .shr:hover{background:#25d366;transform:scale(1.1)}.shr:active{transform:scale(.9)}
@@ -277,6 +298,8 @@ footer a{color:#fff}
 <header class="hero" id="topo" aria-roledescription="carrossel">
   <div class="sl on" data-img="img/slide1.jpg" style="--c1:#6b0016"><div class="bg"><b>1899</b></div>
     <div class="tx g"><div class="w"><span class="kick"><i></i>Manto rubro-negro</span><h1>Vista a <em>história</em> do Leão</h1><p>Cada camisa guarda um gol, uma arquibancada lotada e uma geração inteira de torcedores rubro-negros.</p><a class="btn" href="#vitrine">Ver camisas</a></div></div></div>
+  <div class="sl" data-img="img/slide-achados.png" style="--c1:#7a0019"><div class="bg"><b>ACHADOS</b></div>
+    <div class="tx g"><div class="w"><span class="kick"><i></i>Achados do Leão · lojas parceiras</span><h2>Leve o Leão <em>pra casa</em></h2><p>Canecas, bonés, capas de celular e muito mais com o escudo rubro-negro. Garimpados pra você.</p><a class="btn" href="/achados/">Ver achados</a></div></div></div>
   <div class="sl" data-img="img/slide2.jpg" style="--c1:#4a0010"><div class="bg"><b>1999</b></div>
     <div class="tx g"><div class="w"><span class="kick"><i></i>Era Dell'erba e Topper</span><h2>Os anos 90 <em>voltaram</em></h2><p>Dell'erba, Topper e os mantos que fizeram o Colossal tremer nos anos dourados do Leão da Barra.</p><a class="btn" href="#vitrine" data-era="90">Anos 90</a></div></div></div>
   <div class="sl" data-img="img/slide3.jpg" style="--c1:#5c0014"><div class="bg"><b>DE JOGO</b></div>
@@ -295,11 +318,17 @@ footer a{color:#fff}
 <nav class="fix"><div class="strip">
   <a class="logo" href="https://www.instagram.com/colecionador_1899/" target="_blank" rel="noopener" aria-label="Instagram do Colecionador 1899"><span class="ass"><b>COLECIONADOR</b><i>1899</i><small>camisas • história • memória</small></span></a>
   <a class="cta prim" href="#vitrine">Ver camisas</a>
-  <div class="menu"><a href="/achados/">Achados</a><a href="#insta">Lojas</a><a href="/noticias/">Notícias</a><a href="#duvidas">Dúvidas</a></div>
+  <div class="menu"><a class="hot" href="/achados/">Achados</a><a href="#insta">Lojas</a><a href="/noticias/">Notícias</a><a href="#duvidas">Dúvidas</a></div>
   <div class="acoes"><span class="vivo"><i></i><span><b id="vivo">—</b> anúncios no ar</span></span><a class="ig" href="https://www.instagram.com/colecionador_1899/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></div>
 </div></nav>
 
 <div class="num" id="num"></div>
+
+<section class="achx" id="achx" hidden><div class="w">
+  <div class="axh"><div><span class="kick"><i></i>Lojas parceiras</span><h2>Achados <em>do Leão</em></h2><p>Canecas, bonés, capas e presentes rubro-negros garimpados na Shopee e em lojas parceiras.</p></div>
+  <a class="axb" href="/achados/">Ver todos os achados</a></div>
+  <div class="axs" id="axs"></div>
+</div></section>
 
 <section class="sec g" id="destaques"><div class="w">
   <div class="ttl"><h2>Destaques do garimpo</h2><div class="ln"><span></span></div><p>As peças originais de maior valor anunciadas agora.</p></div>
@@ -419,6 +448,18 @@ const fix=root=>root.querySelectorAll(".im img").forEach(i=>i.addEventListener("
   else{i.removeEventListener("error",f);i.remove();}
 }));
 
+// Achados (lojas parceiras): faixa da página principal e um cartão a cada 12 camisas na vitrine
+let ACH=[];
+const acard=i=>{const src=/^https?:/.test(i.foto)?i.foto:"/"+i.foto,sp=i.loja==="Shopee";
+  return `<a class="card achc" href="${esc(i.link)}" target="_blank" rel="sponsored noopener"><div class="im"><div class="ph"><span>1899</span></div>${i.foto?`<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:""}<span class="pc">Parceiro</span>${i.preco?`<span class="pr">${esc(i.preco)}</span>`:""}</div>
+   <div class="cb"><h3>${esc(i.nome)}</h3><p>${esc(i.loja)} · Achados do Leão</p><span class="ir${sp?"":" fp"}">${sp?"Ver na Shopee":"Ver na "+esc(i.loja)}</span></div></a>`};
+fetch("achados.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
+  const L=(d&&d.itens)||[];if(!L.length)return;
+  const dia=new Date().toISOString().slice(0,10),h=t=>[...(dia+t)].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);
+  ACH=L.slice().sort((x,y)=>h(x.id)-h(y.id));
+  $("axs").innerHTML=ACH.slice(0,10).map(acard).join("");$("achx").hidden=false;
+  if(D.anuncios.length)render();
+}).catch(()=>{});
 // compartilhar: manda o link da página da camisa no Colecionador 1899 (não o da loja)
 const compartilhar=async b=>{const u=location.origin+"/camisa/"+b.dataset.pid+".html",t=b.dataset.t;
   try{if(navigator.share){await navigator.share({title:t,text:"Olha essa camisa do Leão: "+t,url:u});return}}catch(e){return}
@@ -434,7 +475,7 @@ const render=()=>{
   r.sort((a,b)=>(!a.foto)-(!b.foto));
   $("count").textContent=`${r.length} ${r.length===1?"camisa":"camisas"}`;
   const vis=r.slice(0,st.n);
-  $("grid").innerHTML=r.length?vis.map(a=>card(a)).join(""):`<div class="empty">Nenhuma camisa nessa seleção agora. Tente outra época ou limpe a busca.</div>`;fix($("grid"));
+  $("grid").innerHTML=r.length?vis.map((a,k)=>card(a)+((k+1)%12===0&&ACH.length?acard(ACH[(10+Math.floor(k/12))%ACH.length]):"")).join(""):`<div class="empty">Nenhuma camisa nessa seleção agora. Tente outra época ou limpe a busca.</div>`;fix($("grid"));
   $("mais").hidden=r.length<=st.n;$("maistx").textContent=`Mostrando ${vis.length} de ${r.length}`;
   [...$("tabs").children].forEach(b=>{b.classList.toggle("on",b.dataset.t===st.tab);b.setAttribute("aria-selected",b.dataset.t===st.tab)});
 };

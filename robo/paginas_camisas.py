@@ -109,7 +109,7 @@ def pagina(a, todas):
 <button class="db sh" id="cp" type="button" data-t="{PG.esc(titulo_share)}">{PG.ICO_SHARE}<span>Compartilhar</span></button></div>
 <p class="avp cma">{aviso} <a href="/termos.html">Termos</a></p>
 </div></div></div><span class="marca" aria-hidden="true">1899</span></section>
-<div class="lst"><div class="w"><h2 class="dh"><span>Outras camisas</span></h2><div class="ag">{"".join(mini(x) for x in outras)}</div>
+<div class="lst"><div class="w">{PG.achados_bloco(4, a["pid"], "Pra completar a coleção")}<h2 class="dh"><span>Outras camisas</span></h2><div class="ag">{"".join(mini(x) for x in outras)}</div>
 <p class="vtd2"><a class="vb big" href="/#vitrine">Ver todas as camisas</a></p></div></div></main>
 {JS}
 ''' + PG.RODAPE

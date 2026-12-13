@@ -86,7 +86,7 @@ def topo(secao, titulo, desc, canon, og, tipo="website", extra=""):
 <nav class="topo"><div class="strip">
 <a class="logo" href="/" aria-label="Colecionador 1899, início"><span class="ass"><b>COLECIONADOR</b><i>1899</i><small>camisas • história • memória</small></span></a>
 <a class="cta prim" href="/#vitrine">Ver camisas</a>
-<div class="menu"><a class="mc" href="/">Camisas</a><a href="/noticias/"{ativo("noticias")}>Notícias</a><a href="/colecao/"{ativo("colecao")}>Coleção</a><a href="/achados/"{ativo("achados")}>Achados</a><a class="dv" href="/#duvidas">Dúvidas</a></div>
+<div class="menu"><a class="mc" href="/">Camisas</a><a href="/noticias/"{ativo("noticias")}>Notícias</a><a href="/colecao/"{ativo("colecao")}>Coleção</a><a class="hot" href="/achados/"{ativo("achados")}>Achados</a><a class="dv" href="/#duvidas">Dúvidas</a></div>
 <div class="acoes"><a class="igb" href="https://www.instagram.com/colecionador_1899/" target="_blank" rel="noopener" aria-label="Instagram">{ICO_IG}</a></div>
 </div></nav>
 '''
@@ -107,6 +107,31 @@ document.querySelectorAll('[data-id="'+id+'"] .lk').forEach(function(x){marca(x,
 document.dispatchEvent(new Event("curtidas"))});
 document.querySelectorAll("[data-id] .lk").forEach(function(x){marca(x,c1899.tem(x.closest("[data-id]").dataset.id))})})();
 </script>"""
+
+
+def achados_bloco(n, semente, titulo="Achados do Leão", sub="Produtos rubro-negros em lojas parceiras"):
+    """Bloco com n produtos dos Achados (escolha varia por página, mas é fixa pra mesma página)."""
+    import hashlib
+    try:
+        itens = json.loads((DOCS / "achados.json").read_text(encoding="utf-8")).get("itens") or []
+    except (OSError, ValueError):
+        return ""
+    if not itens:
+        return ""
+    itens = sorted(itens, key=lambda i: hashlib.md5((semente + i["id"]).encode()).hexdigest())[:n]
+    cards = ""
+    for i in itens:
+        src = i["foto"] if i["foto"].startswith("http") else "/" + i["foto"]
+        cls = "sh" if i["loja"] == "Shopee" else ("ml" if i["loja"] == "Mercado Livre" else "")
+        botao = {"Shopee": "Ver na Shopee", "Mercado Livre": "Ver no Mercado Livre"}.get(i["loja"], "Ver na " + i["loja"])
+        img = f'<img src="{esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer">' if i["foto"] else ""
+        preco = f'<b class="ap">{esc(i["preco"])}</b>' if i.get("preco") else ""
+        cards += (f'<article class="ac2"><a href="{esc(i["link"])}" target="_blank" rel="sponsored noopener">'
+                  f'<div class="ai"><span class="ph">1899</span>{img}<span class="pc">Parceiro</span></div>'
+                  f'<div class="at"><small class="lj {cls}">{esc(i["loja"])}</small><h3>{esc(i["nome"])}</h3>'
+                  f'{preco}<span class="vb {cls}">{botao}</span></div></a></article>')
+    return (f'<section class="achb"><div class="achh"><div><p class="kick"><i></i>{esc(sub)}</p><h2>{esc(titulo)}</h2></div>'
+            f'<a class="vtodos" href="/achados/">Ver todos os achados</a></div><div class="ag">{cards}</div></section>')
 
 
 def card(it, destaque=False, cfg=None):
@@ -226,7 +251,7 @@ def pagina_item(secao, it, itens, cfg):
 <article class="art2"><div class="w estreito">{img}<div class="corpo2">{paras}</div>
 <a class="igl" href="{esc(it["link"])}" target="_blank" rel="noopener">{ICO_IG} {"Ver este reel" if it.get("tipo") == "video" else "Ver este post"} no Instagram</a>
 {prox_html}</div></article>
-<div class="w">{outras}</div></main>
+<div class="w">{achados_bloco(3, it["id"], "Leve o Leão pra casa")}{outras}</div></main>
 <nav class="dock" aria-label="Ações da notícia" data-id="{esc(it["id"])}">
 <button class="db lk" type="button" aria-pressed="false">{ICO_CORACAO}<span>Curtir</span></button>
 <a class="db zp" href="{esc(link_zap(it))}" target="_blank" rel="noopener">{ICO_ZAP}<span>WhatsApp</span></a>
