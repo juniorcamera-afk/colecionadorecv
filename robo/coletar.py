@@ -28,7 +28,7 @@ DIAS_GUARDAR_VENDIDAS = 120
 # Buscador (Tavily): 1.000 créditos grátis por mês, 1 crédito por pesquisa.
 # 4 rodadas por dia (5h, 11h, 17h e 23h) x 6 pesquisas = ~744 por mês.
 # Trava de segurança: para em 850 no mês, sobrando folga para testes.
-HORAS_BUSCADOR = (11, 12, 17, 18, 23, 0)  # 3 rodadas por dia (o robô roda nas horas ímpares)
+HORAS_BUSCADOR = (11, 17, 23)  # 3 rodadas por dia do buscador pago (Mercado Livre)
 LIMITE_CREDITOS_MES = 850
 USO_BUSCADOR = {"mes": "", "creditos": 0, "dia": "", "inicio_dia": 0}
 
@@ -369,11 +369,17 @@ def jina(url, tentativas=2):
 
 def ler_olx_jina(f):
     """OLX pelo Jina Reader (grátis): lê as primeiras páginas da busca, com preço, preço riscado, foto e cidade."""
-    termo = f.get("busca_pagina", "camisa vitoria")
+    buscas = f.get("buscas_jina") or [("camisa vitoria", "&sf=1"), ("camisa vitoria", ""), ("camisa vitoria antiga", ""),
+                                      ("camisa vitoria de jogo", ""), ("camisa ec vitoria", ""), ("manto vitoria", "")]
     itens, vistos = [], set()
-    for n in range(1, f.get("paginas_jina", 5) + 1):
-        url = f"https://www.olx.com.br/brasil?q={quote_plus(termo)}" + (f"&o={n}" if n > 1 else "")
-        txt = jina(url)
+    for termo, ordem in [(b, "") if isinstance(b, str) else tuple(b) for b in buscas]:
+      for n in range(1, f.get("paginas_jina", 3) + 1):
+        url = f"https://www.olx.com.br/brasil?q={quote_plus(termo)}{ordem}" + (f"&o={n}" if n > 1 else "")
+        try:
+            txt = jina(url)
+        except RuntimeError as e:
+            print(f"     OLX pelo Jina ({termo}): {e}")
+            break
         blocos = re.split(r"\n#{1,3} (?=\[)", txt)
         achou = 0
         for bl in blocos[1:]:
@@ -394,8 +400,10 @@ def ler_olx_jina(f):
             lm = re.search(r"sem juros\s*\n([^\n#\[!]{3,60}, [^\n#\[!]{2,60})\n", corpo)
             item["local"] = lm.group(1).strip() if lm else ""
             itens.append(item)
-        print(f"     OLX pelo Jina, página {n}: {achou} anúncios do Vitória")
+        print(f"     OLX pelo Jina, '{termo}'{' (recentes)' if ordem else ''} página {n}: {achou} anúncios novos do Vitória")
         time.sleep(4)
+        if achou == 0:
+            break
     if not itens:
         raise RuntimeError("Jina abriu a OLX mas não achou anúncios")
     return itens
