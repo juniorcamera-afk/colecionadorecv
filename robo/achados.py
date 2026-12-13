@@ -88,14 +88,18 @@ def ler_planilha():
             continue
         vistos.add(link)
         chave = hashlib.md5(link.encode()).hexdigest()[:12]
-        foto = baixar_foto(ln.get("foto") or "", chave) or baixar_foto(foto_da_pagina(link), chave)
+        foto_planilha = ln.get("foto") or ""
+        foto = baixar_foto(foto_planilha, chave) or baixar_foto(foto_da_pagina(link), chave)
+        if not foto and foto_planilha.startswith("https://"):
+            foto = foto_planilha  # não baixou: o site mostra a imagem direto da loja
         itens.append({"id": chave, "link": link, "nome": nome[:120], "preco": preco_br(ln.get("preco")),
                       "foto": foto, "loja": loja_de(link), "categoria": ln.get("categoria", "").strip().capitalize()})
     return itens
 
 
 def card(it):
-    img = f'<img src="/{PG.esc(it["foto"])}" alt="" loading="lazy" decoding="async">' if it["foto"] else ""
+    src = it["foto"] if it["foto"].startswith("http") else f'/{it["foto"]}'
+    img = f'<img src="{PG.esc(src)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' if it["foto"] else ""
     preco = f'<b class="ap">{PG.esc(it["preco"])}</b>' if it["preco"] else ""
     cls = "sh" if it["loja"] == "Shopee" else ("ml" if it["loja"] == "Mercado Livre" else "")
     return (f'<article class="ac2" data-cat="{PG.esc(it["categoria"])}" data-loja="{PG.esc(it["loja"])}">'
@@ -147,7 +151,7 @@ def main():
     except Exception as e:
         print("achados: não mexo em nada:", e)
         return
-    usadas = {Path(i["foto"]).name for i in itens if i["foto"]}
+    usadas = {Path(i["foto"]).name for i in itens if i["foto"] and not i["foto"].startswith("http")}
     if PASTA_IMG.exists():
         for f in PASTA_IMG.iterdir():
             if f.name not in usadas:
