@@ -352,10 +352,65 @@ def ler_wix(f):
     return itens
 
 
+def jina(url, tentativas=2):
+    """Jina Reader: abre a página por um leitor gratuito (a OLX não bloqueia). Limite: 20 páginas por minuto."""
+    ultimo = None
+    for i in range(tentativas):
+        try:
+            r = requests.get("https://r.jina.ai/" + url, timeout=90, headers={"X-Return-Format": "markdown"})
+            if r.status_code == 200 and len(r.text) > 500:
+                return r.text
+            ultimo = f"HTTP {r.status_code}"
+        except requests.RequestException as e:
+            ultimo = str(e)
+        time.sleep(6)
+    raise RuntimeError(f"Jina não abriu: {ultimo}")
+
+
+def ler_olx_jina(f):
+    """OLX pelo Jina Reader (grátis): lê as primeiras páginas da busca, com preço, preço riscado, foto e cidade."""
+    termo = f.get("busca_pagina", "camisa vitoria")
+    itens, vistos = [], set()
+    for n in range(1, f.get("paginas_jina", 5) + 1):
+        url = f"https://www.olx.com.br/brasil?q={quote_plus(termo)}" + (f"&o={n}" if n > 1 else "")
+        txt = jina(url)
+        blocos = re.split(r"\n#{1,3} (?=\[)", txt)
+        achou = 0
+        for bl in blocos[1:]:
+            m = re.match(r"\[([^\]]{3,200})\]\((https?://[^)\s]*olx\.com\.br/[^)\s]+)", bl)
+            if not m:
+                continue
+            titulo, link = re.sub(r"\s+", " ", m.group(1)).strip(), m.group(2).split("?")[0]
+            if not OLX_ANUNCIO.search(link) or link in vistos or not e_do_vitoria(titulo):
+                continue
+            vistos.add(link)
+            achou += 1
+            corpo = bl.split("\n* * *")[0]
+            pm = re.search(r"^#{2,4} R\$\s?([\d\.]+(?:,\d{2})?)", corpo, re.M) or PRECO_RE.search(corpo[:600])
+            dm = re.search(r"^R\$\s?([\d\.]+(?:,\d{2})?)\s*\n#{2,4} R\$", corpo, re.M)
+            fm = re.search(r"!\[[^\]]*\]\((https://img\.olx\.com\.br/[^)\s]+)", corpo)
+            item = anuncio(f["nome"], titulo, link, pm.group(1) if pm else None, dm.group(1) if dm else None,
+                           fm.group(1) if fm else "", True, "buscador")
+            lm = re.search(r"sem juros\s*\n([^\n#\[!]{3,60}, [^\n#\[!]{2,60})\n", corpo)
+            item["local"] = lm.group(1).strip() if lm else ""
+            itens.append(item)
+        print(f"     OLX pelo Jina, página {n}: {achou} anúncios do Vitória")
+        time.sleep(4)
+    if not itens:
+        raise RuntimeError("Jina abriu a OLX mas não achou anúncios")
+    return itens
+
+
 def ler_olx(f):
     try:
         return ler_olx_direto(f)
     except Exception as e:  # noqa: BLE001
+        try:
+            itens = ler_olx_jina(f)
+            if itens:
+                return itens
+        except Exception as e3:  # noqa: BLE001
+            print(f"     OLX pelo Jina falhou: {e3}")
         try:
             itens = ler_olx_extract(f)
             if itens:
@@ -694,6 +749,31 @@ def preco_da_pagina(txt, titulo):
     return None
 
 
+def completar_olx_jina(anuncios, maximo=12):
+    """Anúncios da OLX sem preço ou sem foto: abre a página de cada um pelo Jina (grátis)."""
+    fila = [a for a in anuncios if a.get("disponivel") and a.get("loja") == "OLX"
+            and ((not a.get("preco") and a.get("preco_tentativas_jina", 0) < 2) or (not a.get("foto") and a.get("foto_tentativas_jina", 0) < 2))][:maximo]
+    for a in fila:
+        try:
+            txt = jina(a["url"], tentativas=1)
+        except RuntimeError as e:
+            print("   OLX (Jina):", e)
+            txt = ""
+        if not a.get("preco"):
+            a["preco_tentativas_jina"] = a.get("preco_tentativas_jina", 0) + 1
+            v = preco_da_pagina(txt, a["titulo"])
+            if v:
+                a["preco"] = v
+                print(f"   preço (Jina): R$ {v:.2f} |", a["titulo"][:40])
+        if not a.get("foto"):
+            a["foto_tentativas_jina"] = a.get("foto_tentativas_jina", 0) + 1
+            fm = re.search(r"https://img\.olx\.com\.br/[^)\s\"']+", txt)
+            if fm:
+                a["foto"] = fm.group(0)
+                print("   foto (Jina):", a["titulo"][:40])
+        time.sleep(3.5)
+
+
 def completar_fotos(anuncios, maximo=5):
     """Anúncios da OLX e do Mercado Livre que vieram sem foto: pede ao Tavily para abrir a página de cada um
     e pega a primeira foto. Tenta no máximo 2 vezes por anúncio e só gasta crédito se houver cota."""
@@ -708,7 +788,7 @@ def completar_fotos(anuncios, maximo=5):
     def falta_preco(a):
         return not a.get("preco") and a.get("preco_tentativas", 0) < 1
 
-    fila = [a for a in anuncios if a.get("disponivel") and a.get("loja") in ("OLX", "Mercado Livre")
+    fila = [a for a in anuncios if a.get("disponivel") and a.get("loja") == "Mercado Livre"
             and (falta_foto(a) or falta_preco(a))][:maximo]
     for i in range(0, len(fila), 5):
         lote = fila[i:i + 5]
@@ -789,6 +869,7 @@ def main():
 
     anuncios = juntar(antigos.get("anuncios", []), novos, fontes_ok, agora)
     anuncios = separar_bloqueados(anuncios)
+    completar_olx_jina(anuncios)
     completar_fotos(anuncios)
     saida = {
         "atualizado_em": agora.strftime("%d/%m/%Y às %H:%M"),
