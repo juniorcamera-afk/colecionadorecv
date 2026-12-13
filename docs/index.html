@@ -129,6 +129,9 @@ nav.fix{position:sticky;top:0;z-index:30}
 
 .feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .card{position:relative;display:flex;flex-direction:column;background:#fff}
+.shr{position:absolute;left:10px;top:10px;z-index:3;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:rgba(11,11,11,.78);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.25);cursor:pointer;transition:transform .2s cubic-bezier(.2,1.6,.4,1),background .2s}
+.shr svg{width:17px;height:17px;fill:#fff}
+.shr:hover{background:#25d366;transform:scale(1.1)}.shr:active{transform:scale(.9)}
 .im{position:relative;aspect-ratio:4/3;background:var(--soft);overflow:hidden}
 .feat .im{aspect-ratio:16/11}
 .im img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}
@@ -406,7 +409,7 @@ const card=(a,big)=>{
   const sub=[a.loja,a.tamanho&&"Tam. "+a.tamanho,a.local].filter(Boolean).join(" · ");
   const flag=!a.disponivel?'<span class="flag">Encerrado</span>':novo?'<span class="flag r">Novidade</span>':/jogo|jogador/i.test(a.tipo||"")?'<span class="flag">De jogo</span>':"";
   return `<a class="card${a.disponivel?"":" sold"}" href="${esc(a.url)}" target="_blank" rel="noopener">
-   <div class="im"><div class="ph"><span>${esc(a.ano||"1899")}</span></div>${a.foto?`<img src="${esc(a.foto)}" alt="${esc(a.titulo)}" loading="lazy" referrerpolicy="no-referrer">`:""}
+   <div class="im"><div class="ph"><span>${esc(a.ano||"1899")}</span></div>${a.pid?`<span class="shr" role="button" tabindex="0" aria-label="Compartilhar esta camisa" data-pid="${esc(a.pid)}" data-t="${esc(a.titulo+(a.preco?" · "+brl(a.preco):""))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a3 3 0 0 0-2.4 1.2l-6.8-3.4a3 3 0 0 0 0-1.6l6.8-3.4A3 3 0 1 0 15 7l-6.8 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1z"/></svg></span>`:""}${a.foto?`<img src="${esc(a.foto)}" alt="${esc(a.titulo)}" loading="lazy" referrerpolicy="no-referrer">`:""}
     ${flag}<span class="pr">${a.preco?esc(brl(a.preco)):"Ver preço"}${de&&a.disponivel?`<s>${esc(brl(de))}</s>`:""}</span></div>
    <div class="cb"><h3>${esc(a.titulo)}</h3><p>${esc(sub)}</p></div></a>`;
 };
@@ -416,6 +419,12 @@ const fix=root=>root.querySelectorAll(".im img").forEach(i=>i.addEventListener("
   else{i.removeEventListener("error",f);i.remove();}
 }));
 
+// compartilhar: manda o link da página da camisa no Colecionador 1899 (não o da loja)
+const compartilhar=async b=>{const u=location.origin+"/camisa/"+b.dataset.pid+".html",t=b.dataset.t;
+  try{if(navigator.share){await navigator.share({title:t,text:"Olha essa camisa do Leão: "+t,url:u});return}}catch(e){return}
+  open("https://wa.me/?text="+encodeURIComponent("Olha essa camisa do Leão: "+t+"\n"+u),"_blank","noopener")};
+document.addEventListener("click",e=>{const b=e.target.closest(".shr");if(!b)return;e.preventDefault();e.stopPropagation();compartilhar(b)},true);
+document.addEventListener("keydown",e=>{const b=e.target.closest&&e.target.closest(".shr");if(b&&(e.key==="Enter"||e.key===" ")){e.preventDefault();compartilhar(b)}});
 const render=()=>{
   const q=norm($("q").value.trim()),tm=$("tam").value,o=$("ord").value,ot=$("orig").value;st.v=$("vend").checked;
   const T=TABS.find(t=>t[0]===st.tab)||TABS[0];

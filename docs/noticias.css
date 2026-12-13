@@ -138,6 +138,28 @@ button{font:inherit;color:inherit}
 .avp{margin:34px 0 0;color:var(--mut);font-size:13px;text-align:center}.avp a{text-decoration:underline}
 @media(max-width:600px){.ag{grid-template-columns:1fr 1fr;gap:10px}.at{padding:10px}.at h3{font-size:14.5px}.ap{font-size:21px}.vb{height:38px;font-size:12px}}
 
+/* página da camisa */
+.nhero.cm>.w{display:block}
+.cmg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(22px,4vw,56px);align-items:center}
+.cmf{position:relative;margin:0;aspect-ratio:4/5;background:linear-gradient(135deg,#1a1a1a,#3b0010);border:1px solid rgba(255,255,255,.14);box-shadow:0 24px 60px rgba(0,0,0,.6);overflow:hidden;animation:sobe .6s cubic-bezier(.2,.7,.2,1) both}
+.cmf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmf .ph{font-size:90px}
+.cmt h1{margin:12px 0 0;font:400 clamp(30px,4.2vw,54px)/1.02 Anton,sans-serif;text-transform:uppercase;color:#fff;text-wrap:balance}
+.cmp{display:flex;align-items:baseline;gap:14px;margin:18px 0 6px}
+.cmp b{font:400 clamp(40px,5vw,60px)/1 Anton,sans-serif;background:var(--hot);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cmp b.sp{font-size:28px;color:#fff;background:none;-webkit-background-clip:initial;background-clip:initial}
+.cmp s{color:var(--mut);font-size:20px}
+.cmi{margin:0 0 22px;color:rgba(255,255,255,.75);font:500 15px Oswald,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.vb.big{height:56px;font-size:16px;max-width:420px;box-shadow:0 10px 28px rgba(220,15,44,.4)}
+.vb.big::after{content:"↗"}.vb.big.off::after{content:"→"}
+.vb.big:hover{filter:brightness(1.1)}
+.cms{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.cms .db{border:1px solid rgba(255,255,255,.16)}
+.cma{text-align:left;max-width:52ch;margin-top:20px}
+.ai.cf{aspect-ratio:4/5;background:linear-gradient(135deg,#1a1a1a,#3b0010)}.ai.cf img{object-fit:cover}.ai.cf .ph{color:rgba(255,255,255,.1)}
+.vtd2{display:flex;justify-content:center;margin-top:34px}.vtd2 .vb.big{width:100%}
+@media(max-width:760px){.cmg{grid-template-columns:1fr}.cmf{max-width:440px;width:100%;margin:0 auto}.vb.big{max-width:none}}
+
 /* página de leitura */
 .lp{position:fixed;top:0;left:0;right:0;height:4px;z-index:50}
 .lp i{display:block;height:100%;background:var(--hot);transform:scaleX(0);transform-origin:left}

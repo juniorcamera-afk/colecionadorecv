@@ -886,6 +886,11 @@ def main():
         "anuncios": anuncios,
     }
     os.makedirs(os.path.dirname(ARQ_DADOS), exist_ok=True)
+    try:
+        import paginas_camisas
+        paginas_camisas.gerar(saida["anuncios"])
+    except Exception as e:  # noqa: BLE001
+        print("Páginas de camisas: falhou", e)
     with open(ARQ_DADOS, "w", encoding="utf-8") as fh:
         json.dump(saida, fh, ensure_ascii=False, indent=1)
     disp = sum(1 for a in anuncios if a["disponivel"])
