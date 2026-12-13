@@ -28,9 +28,19 @@ DIAS_GUARDAR_VENDIDAS = 120
 # Buscador (Tavily): 1.000 créditos grátis por mês, 1 crédito por pesquisa.
 # 4 rodadas por dia (5h, 11h, 17h e 23h) x 6 pesquisas = ~744 por mês.
 # Trava de segurança: para em 850 no mês, sobrando folga para testes.
-HORAS_BUSCADOR = (5, 6, 11, 12, 17, 18, 23, 0)
+HORAS_BUSCADOR = (11, 12, 17, 18, 23, 0)  # 3 rodadas por dia (o robô roda nas horas ímpares)
 LIMITE_CREDITOS_MES = 850
-USO_BUSCADOR = {"mes": "", "creditos": 0}
+USO_BUSCADOR = {"mes": "", "creditos": 0, "dia": "", "inicio_dia": 0}
+
+
+def cota_ok(n):
+    """Trava de cota: divide o que sobra do mês pelos dias que faltam e não deixa passar da cota do dia."""
+    import calendar
+    hoje = datetime.now(FUSO)
+    dias_mes = calendar.monthrange(hoje.year, hoje.month)[1]
+    faltam = dias_mes - hoje.day + 1
+    teto_dia = USO_BUSCADOR["inicio_dia"] + (LIMITE_CREDITOS_MES - USO_BUSCADOR["inicio_dia"]) / faltam
+    return USO_BUSCADOR["creditos"] + n <= min(teto_dia, LIMITE_CREDITOS_MES)
 FUSO = timezone(timedelta(hours=-3))
 
 SESSAO = requests.Session()
@@ -369,9 +379,9 @@ def ler_olx_extract(f):
         raise RuntimeError("fora do horário do buscador")
     termo = f.get("busca_pagina", "camisa vitoria")
     urls = [f"https://www.olx.com.br/brasil?q={quote_plus(termo)}" + (f"&o={n}" if n > 1 else "")
-            for n in range(1, f.get("paginas", 10) + 1)]
-    if USO_BUSCADOR["creditos"] + 1 > LIMITE_CREDITOS_MES:
-        raise RuntimeError("cota do mês no fim")
+            for n in range(1, f.get("paginas", 5) + 1)]
+    if not cota_ok(2 * ((len(urls) + 4) // 5)):
+        raise RuntimeError("cota do dia do buscador já usada")
     r = requests.post("https://api.tavily.com/extract", timeout=150,
                       headers={"Authorization": f"Bearer {chave_api}"},
                       json={"urls": urls, "extract_depth": "advanced", "format": "markdown"})
@@ -528,8 +538,8 @@ def via_buscador(f, dominio, padrao):
     hora = datetime.now(FUSO).hour
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and hora not in HORAS_BUSCADOR:
         raise RuntimeError("buscador só roda às 5h, 11h, 17h e 23h (cota grátis)")
-    if USO_BUSCADOR["creditos"] + len(f.get("buscas", [])) > LIMITE_CREDITOS_MES:
-        raise RuntimeError("cota grátis do mês quase no fim; buscador pausado até o mês que vem")
+    if not cota_ok(len(f.get("buscas", []))):
+        raise RuntimeError("cota do dia do buscador já usada")
     itens, vistos = [], set()
     for termo in f.get("buscas", []):
         r = requests.post("https://api.tavily.com/search", timeout=40,
@@ -684,11 +694,13 @@ def preco_da_pagina(txt, titulo):
     return None
 
 
-def completar_fotos(anuncios, maximo=15):
+def completar_fotos(anuncios, maximo=5):
     """Anúncios da OLX e do Mercado Livre que vieram sem foto: pede ao Tavily para abrir a página de cada um
     e pega a primeira foto. Tenta no máximo 2 vezes por anúncio e só gasta crédito se houver cota."""
     chave_api = os.environ.get("TAVILY_API_KEY")
     if not chave_api:
+        return
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and datetime.now(FUSO).hour not in HORAS_BUSCADOR:
         return
     def falta_foto(a):
         return not a.get("foto") and a.get("foto_tentativas", 0) < 2
@@ -700,8 +712,8 @@ def completar_fotos(anuncios, maximo=15):
             and (falta_foto(a) or falta_preco(a))][:maximo]
     for i in range(0, len(fila), 5):
         lote = fila[i:i + 5]
-        if USO_BUSCADOR["creditos"] + 1 > LIMITE_CREDITOS_MES:
-            print("   fotos: cota do mês no fim")
+        if not cota_ok(2):
+            print("   fotos/preços: cota do dia já usada")
             return
         try:
             r = requests.post("https://api.tavily.com/extract", timeout=120,
@@ -746,6 +758,9 @@ def main():
     uso = antigos.get("buscador_uso") or {}
     USO_BUSCADOR["mes"] = agora.strftime("%Y-%m")
     USO_BUSCADOR["creditos"] = uso.get("creditos", 0) if uso.get("mes") == USO_BUSCADOR["mes"] else 0
+    USO_BUSCADOR["dia"] = agora.strftime("%Y-%m-%d")
+    USO_BUSCADOR["inicio_dia"] = (uso.get("inicio_dia", USO_BUSCADOR["creditos"]) if uso.get("dia") == USO_BUSCADOR["dia"]
+                                  else USO_BUSCADOR["creditos"])
 
     novos, fontes_ok, status = {}, set(), []
     so = set(sys.argv[1:])
