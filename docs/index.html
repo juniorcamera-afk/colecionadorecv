@@ -378,7 +378,7 @@ const brl=v=>v==null?"":v.toLocaleString("pt-BR",{style:"currency",currency:"BRL
 const norm=s=>String(s??"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 const TABS=[["","Todas",()=>true],["80","Anos 80",a=>a.ano>=1900&&a.ano<1990],["90","Anos 90",a=>a.ano>=1990&&a.ano<2000],["00","Anos 2000",a=>a.ano>=2000&&a.ano<2010],["10","Anos 2010",a=>a.ano>=2010&&a.ano<2020],["20","Atuais",a=>a.ano>=2020],["jogo","De jogo",a=>/jogo|jogador/i.test(a.tipo||"")]];
 const PAG=24;const RETRO=/retr[oô]|r[eé]plica|inspirad|tailandes|1:1|n[aã]o original|similar/i;const st={tab:"",v:false,n:PAG};
-let D={anuncios:[],fontes:[]},FIRST="";
+let D={anuncios:[],fontes:[]},FIRST="",NOVAS=new Set();
 const dias=d=>d?Math.floor((Date.now()-new Date(d+"T06:00:00-03:00"))/864e5):999;
 
 /* carrossel */
@@ -404,7 +404,7 @@ refazDots();go(0);play();
 document.querySelectorAll("[data-era]").forEach(b=>b.addEventListener("click",()=>{st.tab=b.dataset.era;st.n=PAG;render()}));
 
 const card=(a,big)=>{
-  const novo=a.disponivel&&a.desde>FIRST&&dias(a.desde)<=5;
+  const novo=NOVAS.has(a.url);
   const de=a.preco_de||(a.preco_anterior>a.preco?a.preco_anterior:null);
   const sub=[a.loja,a.tamanho&&"Tam. "+a.tamanho,a.local].filter(Boolean).join(" · ");
   const flag=!a.disponivel?'<span class="flag">Encerrado</span>':novo?'<span class="flag r">Novidade</span>':/jogo|jogador/i.test(a.tipo||"")?'<span class="flag">De jogo</span>':"";
@@ -442,6 +442,8 @@ const render=()=>{
 const montar=d=>{
   D=d;const A=d.anuncios,disp=A.filter(a=>a.disponivel);
   FIRST=A.map(a=>a.desde||"").filter(Boolean).sort()[0]||"";
+  // Novidade: só o que apareceu hoje ou ontem, no máximo 8 no site todo (as mais recentes)
+  NOVAS=new Set(A.filter(a=>a.disponivel&&a.desde>FIRST&&dias(a.desde)<=1).sort((x,y)=>(y.desde||"").localeCompare(x.desde||"")).slice(0,8).map(a=>a.url));
   const precos=disp.map(a=>a.preco).filter(Boolean),anos=disp.filter(a=>!RETRO.test(a.titulo)).map(a=>a.ano).filter(Boolean);
   $("vivo").textContent=disp.length;
   $("num").innerHTML=[[disp.length,"anúncios ativos"],[d.fontes.length,"lojas acompanhadas"],[anos.length?Math.min(...anos):"—","a mais antiga"],[precos.length?brl(Math.min(...precos)).replace(",00",""):"—","a partir de"]]
