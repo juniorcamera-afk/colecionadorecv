@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13 05:35",
+ "atualizado": "2026-12-13 21:44",
  "fora": [],
  "itens": [
   {
@@ -2521,6 +2521,96 @@
    "foto": "img/achados/a03cb6aa5a24.jpg",
    "loja": "Mercado Livre",
    "categoria": "Futebol"
+  },
+  {
+   "id": "5ffd36b00c58",
+   "link": "https://s.shopee.com.br/3B9jWjCXht",
+   "nome": "Cabide de Veludo Preto Slim Antideslizante - Kit 5 Unidades",
+   "preco": "R$ 28,98",
+   "foto": "img/achados/5ffd36b00c58.jpg",
+   "loja": "Shopee",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "3f791821d7ad",
+   "link": "https://s.shopee.com.br/2gDSvoERio",
+   "nome": "Kit 50 Cabides de Acrílico Transparente Adulto",
+   "preco": "R$ 109,65",
+   "foto": "img/achados/3f791821d7ad.jpg",
+   "loja": "Shopee",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "0c672bcf6b76",
+   "link": "https://s.shopee.com.br/2qWt87DoNr",
+   "nome": "Kit 5 Cabides Madeira Verniz Marfim com Gancho Resistente",
+   "preco": "R$ 47,41",
+   "foto": "img/achados/0c672bcf6b76.jpg",
+   "loja": "Shopee",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "3ea73c2d3f97",
+   "link": "https://s.shopee.com.br/50bNi65YzI",
+   "nome": "Kit 60 Cabides Tradicional Preto",
+   "preco": "R$ 66,78",
+   "foto": "img/achados/3ea73c2d3f97.jpg",
+   "loja": "Shopee",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "db724fca26f0",
+   "link": "https://s.shopee.com.br/5AunuP4veL",
+   "nome": "Kit 50 Cabides Plástico Preto + Cabide Mágico Organizador",
+   "preco": "R$ 62,82",
+   "foto": "img/achados/db724fca26f0.jpg",
+   "loja": "Shopee",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "2be284f8a331",
+   "link": "https://s.shopee.com.br/2qWt8FwuNU",
+   "nome": "Kit 10 Cabides Acrílicos Transparentes",
+   "preco": "R$ 31,90",
+   "foto": "img/achados/2be284f8a331.jpg",
+   "loja": "Shopee",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "d81cfd80f1ac",
+   "link": "https://s.shopee.com.br/2gDSvwxXiT",
+   "nome": "Cabide Madeira Premium Kit 10 Unidades",
+   "preco": "R$ 52,50",
+   "foto": "img/achados/d81cfd80f1ac.jpg",
+   "loja": "Shopee",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "58f6676c6f80",
+   "link": "https://s.shopee.com.br/3B9jWrvdha",
+   "nome": "Kit 100 Cabides Plástico Preto para Roupas",
+   "preco": "R$ 79,99",
+   "foto": "img/achados/58f6676c6f80.jpg",
+   "loja": "Shopee",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "bc9cdf9756fe",
+   "link": "https://s.shopee.com.br/30qJKYwH2Z",
+   "nome": "Kit 20 Cabides Plástico Preto para Roupas",
+   "preco": "R$ 21,25",
+   "foto": "img/achados/bc9cdf9756fe.jpg",
+   "loja": "Shopee",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "af42124ddcd8",
+   "link": "https://s.shopee.com.br/3VmZvTuN1g",
+   "nome": "Cabide Acrílico Transparente 6,5mm - 12 Unidades",
+   "preco": "R$ 25,90",
+   "foto": "img/achados/af42124ddcd8.jpg",
+   "loja": "Shopee",
+   "categoria": "Uso-diario"
   }
  ]
 }
