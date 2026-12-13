@@ -118,7 +118,22 @@ def achados_bloco(n, semente, titulo="Achados do Leão", sub="Produtos rubro-neg
         return ""
     if not itens:
         return ""
-    itens = sorted(itens, key=lambda i: hashlib.md5((semente + i["id"]).encode()).hexdigest())[:n]
+    import unicodedata
+
+    def nrm(t):
+        return "".join(c for c in unicodedata.normalize("NFD", t or "") if unicodedata.category(c) != "Mn").lower()
+    do_leao = re.compile(r"vitoria|leao|rubro.?negr|ecv\b")
+    fora = re.compile(r"libertadores|trofeu|medalha|campeonato brasileiro|copa do mundo")
+    top = re.compile(r"caneca|copo|garrafa|squeeze|toalha|bone|chaveiro|almofada|manta|chinelo|meia|bandeira|cachecol|quadro|kit")
+    itens = [i for i in itens if do_leao.search(nrm(i["nome"])) and not fora.search(nrm(i["nome"]))]
+    itens = sorted(itens, key=lambda i: (not top.search(nrm(i["nome"])), hashlib.md5((semente + i["id"]).encode()).hexdigest()))
+    vistos, escolha = set(), []
+    for i in itens:  # um de cada tipo primeiro
+        t = (top.search(nrm(i["nome"])) or [None])[0] if top.search(nrm(i["nome"])) else "outro"
+        if t not in vistos:
+            vistos.add(t); escolha.append(i)
+    escolha += [i for i in itens if i not in escolha]
+    itens = escolha[:n]
     cards = ""
     for i in itens:
         src = i["foto"] if i["foto"].startswith("http") else "/" + i["foto"]

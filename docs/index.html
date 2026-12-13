@@ -456,7 +456,18 @@ const acard=i=>{const src=/^https?:/.test(i.foto)?i.foto:"/"+i.foto,sp=i.loja===
 fetch("achados.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   const L=(d&&d.itens)||[];if(!L.length)return;
   const dia=new Date().toISOString().slice(0,10),h=t=>[...(dia+t)].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);
-  ACH=L.slice().sort((x,y)=>h(x.id)-h(y.id));
+  // destaques: só produtos do Vitória; os do dia a dia do torcedor vêm primeiro
+  const nrm=t=>(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+  const DO_LEAO=/vitoria|leao|rubro.?negr|ecv\b/, FORA=/libertadores|trofeu|medalha|campeonato brasileiro|copa do mundo/;
+  const TOP=/caneca|copo|garrafa|squeeze|toalha|bone|chaveiro|almofada|manta|chinelo|meia|bandeira|cachecol|quadro|kit/;
+  const vit=L.filter(i=>DO_LEAO.test(nrm(i.nome))&&!FORA.test(nrm(i.nome)));
+  ACH=vit.slice().sort((x,y)=>(TOP.test(nrm(y.nome))-TOP.test(nrm(x.nome)))||(h(x.id)-h(y.id)));
+  if(!ACH.length)return;
+  // mistura: alterna categorias pra faixa não ficar só de canecas
+  const porTipo={};ACH.forEach(i=>{const k=(nrm(i.nome).match(TOP)||["outro"])[0];(porTipo[k]=porTipo[k]||[]).push(i)});
+  const ordem=Object.keys(porTipo).sort((a,b)=>(a==="outro")-(b==="outro")||h(a)-h(b)),mix=[];
+  for(let k=0;mix.length<ACH.length;k++)ordem.forEach(t=>{if(porTipo[t][k])mix.push(porTipo[t][k])});
+  ACH=mix;
   $("axs").innerHTML=ACH.slice(0,10).map(acard).join("");$("achx").hidden=false;
   if(D.anuncios.length)render();
 }).catch(()=>{});
