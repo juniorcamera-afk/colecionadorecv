@@ -1,6 +1,19 @@
 {
- "atualizado": "2026-12-13 21:44",
- "fora": [],
+ "atualizado": "2026-12-14 00:30",
+ "fora": [
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-56035/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-sou-mais-vitoria-56132/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-black-2-55775/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-pai-e-filho-torcedor-56036/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-silhueta-mascote-fundo-transparente-56499/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-transparente-ecv-54232/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-009-54220/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-uniforme-2-55782/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-camisa-vitoria-2025-56337/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-001-54212/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-versao-transparente-deus-me-livre-nao-ser-vitoria-56131-08/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-001-54213/"
+ ],
  "itens": [
   {
    "id": "8c9e2a41b1cc",
@@ -433,114 +446,6 @@
    "foto": "img/achados/b8dbff259e64.jpg",
    "loja": "Shopee",
    "categoria": "Uso-diario"
-  },
-  {
-   "id": "3ace83ca042c",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-56035/",
-   "nome": "Capa Oficial Vitória Básica Casal Torcedor 56035",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/3ace83ca042c.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "60a624e2a503",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-sou-mais-vitoria-56132/",
-   "nome": "Capa Oficial Vitória Sou Mais Vitória 56132",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/60a624e2a503.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "e4449dde23ee",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-black-2-55775/",
-   "nome": "Capa Personalizada Vitória Black 2 55775",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/e4449dde23ee.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "41bcc97a31fb",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-pai-e-filho-torcedor-56036/",
-   "nome": "Capa Oficial Vitória pai e filho Torcedor 56036",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/41bcc97a31fb.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "aa9c9b7f5fb0",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-silhueta-mascote-fundo-transparente-56499/",
-   "nome": "Capa Personalizada Vitória Silhueta Mascote Fundo Transparente 56499",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/aa9c9b7f5fb0.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "9cebce64e500",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-transparente-ecv-54232/",
-   "nome": "Capa Personalizada TRANSPARENTE ECV 54232",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/9cebce64e500.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "c245b84eb997",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-009-54220/",
-   "nome": "Capa Personalizada Vitória ECV 009 54220",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/c245b84eb997.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "c41f1feb52c6",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-uniforme-2-55782/",
-   "nome": "Capa Personalizada Vitória Uniforme 2 55782",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/c41f1feb52c6.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "f571a2f547d5",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-camisa-vitoria-2025-56337/",
-   "nome": "Capa Personalizada Camisa Vitória 2025 56337",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/f571a2f547d5.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "9158a723dcf0",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-001-54212/",
-   "nome": "Capa Personalizada Vitória ECV 001 54212",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/9158a723dcf0.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "3da397ba3e02",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-versao-transparente-deus-me-livre-nao-ser-vitoria-56131-08/",
-   "nome": "Capa Personalizada Versão Transparente Deus me livre não ser Vitória 56131-08",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/3da397ba3e02.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "6148b542a47d",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-001-54213/",
-   "nome": "Capa Personalizada Vitória ECV 001 54213",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/6148b542a47d.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
   },
   {
    "id": "d0c101fb9663",
