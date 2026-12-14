@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14 01:02",
+ "atualizado": "2026-12-14 01:10",
  "fora": [
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-56035/",
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-sou-mais-vitoria-56132/",
@@ -40,7 +40,10 @@
   "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-vertical/",
   "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-uniforme-2/",
   "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-uniforme/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-vermelha/"
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-vermelha/",
+  "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-turbo/",
+  "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-ultraportatil/",
+  "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-cabos-integrados/"
  ],
  "itens": [
   {
@@ -634,33 +637,6 @@
    "nome": "Kit Adesivos Vitória",
    "preco": "R$ 20,00",
    "foto": "https://fullphone.com.br/wp-content/uploads/2025/08/kit_5_adesivos_dtf_esporte_clube_vitoria_1_20250828103234_0eaac8a47a0f.webp",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "b6619ba55319",
-   "link": "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-turbo/",
-   "nome": "Power Bank Vitória Turbo",
-   "preco": "R$ 159,00",
-   "foto": "img/achados/b6619ba55319.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "09f82e2ca604",
-   "link": "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-ultraportatil/",
-   "nome": "Power Bank Vitória Ultraportátil",
-   "preco": "R$ 159,00",
-   "foto": "img/achados/09f82e2ca604.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "bafa222a527c",
-   "link": "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-cabos-integrados/",
-   "nome": "Power Bank Vitória Cabos Integrados",
-   "preco": "R$ 159,00",
-   "foto": "img/achados/bafa222a527c.jpg",
    "loja": "Fullphone",
    "categoria": "Fullphone"
   },
