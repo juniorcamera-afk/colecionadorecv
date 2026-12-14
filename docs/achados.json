@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14 03:00",
+ "atualizado": "2026-12-14 03:11",
  "fora": [
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-56035/",
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-sou-mais-vitoria-56132/",
@@ -139,7 +139,17 @@
   "https://meli.la/2aKyntQ",
   "https://meli.la/1vPtQJV",
   "https://meli.la/1ZsWs2T",
-  "https://meli.la/2ZUSwbr"
+  "https://meli.la/2ZUSwbr",
+  "https://meli.la/183ngz5",
+  "https://meli.la/2RCDuR8",
+  "https://meli.la/2H537zV",
+  "https://meli.la/1BKDDcC",
+  "https://meli.la/2J6vRa3",
+  "https://meli.la/1GYAYzW",
+  "https://meli.la/2rjfsuK",
+  "https://meli.la/1PZMKBQ",
+  "https://meli.la/2uUUpLM",
+  "https://meli.la/23bRGCY"
  ],
  "itens": [
   {
@@ -1320,96 +1330,6 @@
    "foto": "img/achados/de494bf7813c.jpg",
    "loja": "Shopee",
    "categoria": "Colecionador"
-  },
-  {
-   "id": "1d68af116565",
-   "link": "https://meli.la/183ngz5",
-   "nome": "Bolsa Pequena Academia Futebol Esporte Porta Chuteira",
-   "preco": "R$ 32,90",
-   "foto": "img/achados/1d68af116565.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Futebol"
-  },
-  {
-   "id": "8f89f2c84aec",
-   "link": "https://meli.la/2RCDuR8",
-   "nome": "Garrafa Térmica Inox Esportiva Academia Vacuum 800ml",
-   "preco": "R$ 87,14",
-   "foto": "img/achados/8f89f2c84aec.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Uso-diario"
-  },
-  {
-   "id": "5faa280996df",
-   "link": "https://meli.la/2H537zV",
-   "nome": "Kit 50 Chaveiros Troféu Taça Copa Do Mundo Dourada Miniatura",
-   "preco": "R$ 125,90",
-   "foto": "img/achados/5faa280996df.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Futebol"
-  },
-  {
-   "id": "3b8961f66ca3",
-   "link": "https://meli.la/1BKDDcC",
-   "nome": "Álbum Copa Do Mundo Feminina 2019 Completo Figurinhas Colar",
-   "preco": "R$ 610,90",
-   "foto": "img/achados/3b8961f66ca3.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Futebol"
-  },
-  {
-   "id": "5cd391a78584",
-   "link": "https://meli.la/2J6vRa3",
-   "nome": "Relógio Esportivo Hw20 Smartwatch Impermeável",
-   "preco": "R$ 151,16",
-   "foto": "img/achados/5cd391a78584.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Uso-diario"
-  },
-  {
-   "id": "28f6031a2212",
-   "link": "https://meli.la/1GYAYzW",
-   "nome": "Fone De Ouvido Sem Fio Bluetooth Musica Touch Treino Corrida",
-   "preco": "R$ 40,75",
-   "foto": "img/achados/28f6031a2212.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Uso-diario"
-  },
-  {
-   "id": "0f8cbf1b037e",
-   "link": "https://meli.la/2rjfsuK",
-   "nome": "Suporte Universal Celular Articulado Pescoço Ganso Mesa Cama",
-   "preco": "R$ 31,90",
-   "foto": "img/achados/0f8cbf1b037e.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Uso-diario"
-  },
-  {
-   "id": "145d47285993",
-   "link": "https://meli.la/1PZMKBQ",
-   "nome": "Cadeira Gamer Pro Reclinável Giratória Gallant Preto/azul",
-   "preco": "R$ 800,00",
-   "foto": "img/achados/145d47285993.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Uso-diario"
-  },
-  {
-   "id": "38293437efd0",
-   "link": "https://meli.la/2uUUpLM",
-   "nome": "Chuteira Society Penalty Bravo Y 3.0 - Original",
-   "preco": "R$ 179,90",
-   "foto": "img/achados/38293437efd0.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Futebol"
-  },
-  {
-   "id": "a03cb6aa5a24",
-   "link": "https://meli.la/23bRGCY",
-   "nome": "Bola Campo De Futebol Penalty Bravo Oficial + Bomba De Ar",
-   "preco": "R$ 159,90",
-   "foto": "img/achados/a03cb6aa5a24.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Futebol"
   },
   {
    "id": "5ffd36b00c58",
