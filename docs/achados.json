@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14 02:20",
+ "atualizado": "2026-12-14 02:40",
  "fora": [
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-56035/",
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-sou-mais-vitoria-56132/",
@@ -79,7 +79,22 @@
   "https://meli.la/18kv3UW",
   "https://meli.la/2Q8JEmw",
   "https://meli.la/1kKJxXT",
-  "https://meli.la/1Xd1Fxa"
+  "https://meli.la/1Xd1Fxa",
+  "https://meli.la/1jnEkdc",
+  "https://meli.la/1mg14wo",
+  "https://meli.la/2dijUQk",
+  "https://meli.la/2zA2bWH",
+  "https://meli.la/2nk5Amd",
+  "https://meli.la/1hF3D5J",
+  "https://meli.la/18HsCPB",
+  "https://meli.la/2uKVC8f",
+  "https://meli.la/2wf7GTc",
+  "https://meli.la/1fu4xc8",
+  "https://meli.la/29b1q18",
+  "https://meli.la/1J3xxpA",
+  "https://meli.la/12kx9Ws",
+  "https://meli.la/25fKDVa",
+  "https://meli.la/2GBR6mX"
  ],
  "itens": [
   {
@@ -1262,141 +1277,6 @@
    "categoria": "Colecionador"
   },
   {
-   "id": "9d79f0bea55b",
-   "link": "https://meli.la/1jnEkdc",
-   "nome": "Camisa Futebol Vitória Retrô 1999/2000 Vermelha E Preta",
-   "preco": "R$ 198,93",
-   "foto": "img/achados/9d79f0bea55b.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
-  },
-  {
-   "id": "31229f86775c",
-   "link": "https://meli.la/1mg14wo",
-   "nome": "Camisa Do Vitória Clássica Licenciada Retrômania Original",
-   "preco": "R$ 189,90",
-   "foto": "img/achados/31229f86775c.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
-  },
-  {
-   "id": "6c6ac9314d96",
-   "link": "https://meli.la/2dijUQk",
-   "nome": "Camisa Retrô Vitória E.c 1992/93",
-   "preco": "R$ 188,90",
-   "foto": "img/achados/6c6ac9314d96.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
-  },
-  {
-   "id": "5f4051078d38",
-   "link": "https://meli.la/2zA2bWH",
-   "nome": "Camisa Vitória Classic Vermelha E Preta",
-   "preco": "R$ 136,85",
-   "foto": "img/achados/5f4051078d38.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
-  },
-  {
-   "id": "e7e1dd6b7c84",
-   "link": "https://meli.la/2nk5Amd",
-   "nome": "Camisa Volt Vitória Ii 2026",
-   "preco": "R$ 353,15",
-   "foto": "img/achados/e7e1dd6b7c84.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
-  },
-  {
-   "id": "2373c267a9c5",
-   "link": "https://meli.la/1hF3D5J",
-   "nome": "Camisa Vitória Jacquard Preta E Dourada",
-   "preco": "R$ 129,77",
-   "foto": "img/achados/2373c267a9c5.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
-  },
-  {
-   "id": "2103dbc02026",
-   "link": "https://meli.la/18HsCPB",
-   "nome": "Camisa Vitória Retrô 1980",
-   "preco": "R$ 221,55",
-   "foto": "img/achados/2103dbc02026.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
-  },
-  {
-   "id": "a6a7bd3ee65d",
-   "link": "https://meli.la/2uKVC8f",
-   "nome": "Escudo Vitória 34x40cm Aço 2mm Parede",
-   "preco": "R$ 284,05",
-   "foto": "img/achados/a6a7bd3ee65d.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Colecionador"
-  },
-  {
-   "id": "80ffc062dd06",
-   "link": "https://meli.la/2wf7GTc",
-   "nome": "Adesivo Escudo Vitória 60x65cm Parede Geladeira Carro",
-   "preco": "R$ 32,90",
-   "foto": "img/achados/80ffc062dd06.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Acessórios"
-  },
-  {
-   "id": "a3e83d69dfdb",
-   "link": "https://meli.la/1fu4xc8",
-   "nome": "Quadro 120x60 Decorativo Vitória Escudo Bordado Camisa 3 Pçs",
-   "preco": "R$ 64,99",
-   "foto": "img/achados/a3e83d69dfdb.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Casa"
-  },
-  {
-   "id": "0750956bd4f9",
-   "link": "https://meli.la/29b1q18",
-   "nome": "Quadro Vitoria Ba Escudo Listras Madeira Rv C/moldura",
-   "preco": "R$ 89,00",
-   "foto": "img/achados/0750956bd4f9.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Casa"
-  },
-  {
-   "id": "43c143bbe639",
-   "link": "https://meli.la/1J3xxpA",
-   "nome": "Quadro 120x60 Decorativo Vitória Escudo Minimalista 3 Pçs",
-   "preco": "R$ 64,99",
-   "foto": "img/achados/43c143bbe639.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Casa"
-  },
-  {
-   "id": "aa9598b462ab",
-   "link": "https://meli.la/12kx9Ws",
-   "nome": "Placa Decorativa Escudo Ec Vitória Mdf Bmk Art's",
-   "preco": "R$ 99,90",
-   "foto": "img/achados/aa9598b462ab.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Casa"
-  },
-  {
-   "id": "4d1a4daa9085",
-   "link": "https://meli.la/25fKDVa",
-   "nome": "Quadro 120x60 Decorativo Vitória Escudo Geométrico 3 Pçs",
-   "preco": "R$ 64,99",
-   "foto": "img/achados/4d1a4daa9085.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Casa"
-  },
-  {
-   "id": "0bde666304d3",
-   "link": "https://meli.la/2GBR6mX",
-   "nome": "Quadro 120x60 Decorativo Vitória Leão Mascote 3 Pçs",
-   "preco": "R$ 64,99",
-   "foto": "img/achados/0bde666304d3.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Casa"
-  },
-  {
    "id": "10a993d9daf9",
    "link": "https://meli.la/2W7L9dA",
    "nome": "Body Bebê Vitória Rosa Gola Polo Meninas Oficial",
@@ -1979,6 +1859,96 @@
    "preco": "R$ 25,90",
    "foto": "img/achados/af42124ddcd8.jpg",
    "loja": "Shopee",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "2673addd0172",
+   "link": "https://meli.la/2VydqA4",
+   "nome": "Kit 50 Cabides de Veludo Slim Premium Antideslizante Adulto",
+   "preco": "R$ 89,99",
+   "foto": "img/achados/2673addd0172.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "90c9c1537489",
+   "link": "https://meli.la/1SEqaTS",
+   "nome": "Kit 50 Cabide de Acrílico Transparente Adulto Organizador",
+   "preco": "R$ 59,70",
+   "foto": "img/achados/90c9c1537489.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "0a02a50e6abd",
+   "link": "https://meli.la/2xSTpqx",
+   "nome": "Kit Cabides de Veludo Preto Slim Resistente",
+   "preco": "R$ 52,00",
+   "foto": "img/achados/0a02a50e6abd.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "738989725326",
+   "link": "https://meli.la/1Zv8K3b",
+   "nome": "Kit 21 Cabides Madeira Multiuso Camisas Blusas e Calças",
+   "preco": "R$ 128,99",
+   "foto": "img/achados/738989725326.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "ce94c328ee31",
+   "link": "https://meli.la/31GqjZy",
+   "nome": "Kit 50 Cabides Acrílicos Transparentes Adulto 8mm Fino",
+   "preco": "R$ 99,90",
+   "foto": "img/achados/ce94c328ee31.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "1930712bca1b",
+   "link": "https://meli.la/2SnW6hh",
+   "nome": "Cabide Acrílico Kit 12 Unidades Adulto Resistente Transparente",
+   "preco": "R$ 49,99",
+   "foto": "img/achados/1930712bca1b.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "04ffc7a70bf5",
+   "link": "https://meli.la/2A8HGCm",
+   "nome": "Kit 100 Cabides Veludo Antideslizante Slim Adulto Bege Preto",
+   "preco": "R$ 209,90",
+   "foto": "img/achados/04ffc7a70bf5.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "3f973b373c76",
+   "link": "https://meli.la/1trF2ZQ",
+   "nome": "Cabide Transparente Acrílico Slim 9mm Kit 50 Unidades Forte",
+   "preco": "R$ 135,90",
+   "foto": "img/achados/3f973b373c76.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "fdbcec3fecee",
+   "link": "https://meli.la/27mDC2g",
+   "nome": "Kit 3 Cabides de Madeira Reforçados para Camisas e Calças",
+   "preco": "R$ 22,80",
+   "foto": "img/achados/fdbcec3fecee.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "682235ab887f",
+   "link": "https://meli.la/1QN1gD3",
+   "nome": "Cabide Acrílico Transparente Adulto Reforçado Kit Fábrica",
+   "preco": "R$ 66,40",
+   "foto": "img/achados/682235ab887f.jpg",
+   "loja": "Mercado Livre",
    "categoria": "Uso-diario"
   }
  ]
