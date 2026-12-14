@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14 02:10",
+ "atualizado": "2026-12-14 02:20",
  "fora": [
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-56035/",
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-sou-mais-vitoria-56132/",
@@ -64,7 +64,22 @@
   "https://meli.la/21jLUxT",
   "https://meli.la/1nytDBc",
   "https://meli.la/1XLGcX3",
-  "https://meli.la/1CgDoCN"
+  "https://meli.la/1CgDoCN",
+  "https://meli.la/12rGEg6",
+  "https://meli.la/2DuXBL1",
+  "https://meli.la/2ZjKCaG",
+  "https://meli.la/1Kb8K9M",
+  "https://meli.la/312vvRL",
+  "https://meli.la/1xoZfpm",
+  "https://meli.la/13L7jij",
+  "https://meli.la/1SLbf7z",
+  "https://meli.la/2Gfsm2M",
+  "https://meli.la/2ZdRJHc",
+  "https://meli.la/2yFRB67",
+  "https://meli.la/18kv3UW",
+  "https://meli.la/2Q8JEmw",
+  "https://meli.la/1kKJxXT",
+  "https://meli.la/1Xd1Fxa"
  ],
  "itens": [
   {
@@ -1245,141 +1260,6 @@
    "foto": "img/achados/de494bf7813c.jpg",
    "loja": "Shopee",
    "categoria": "Colecionador"
-  },
-  {
-   "id": "5dfc83c5ea7a",
-   "link": "https://meli.la/12rGEg6",
-   "nome": "Camisa Vitória Polo Listrada Adulto Feminina Oficial",
-   "preco": "R$ 78,90",
-   "foto": "img/achados/5dfc83c5ea7a.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
-  },
-  {
-   "id": "b306bfb32010",
-   "link": "https://meli.la/2DuXBL1",
-   "nome": "Camisa Vitória 25/26 Home Iii Estilo Retrô Modelo Torcedor",
-   "preco": "R$ 173,42",
-   "foto": "img/achados/b306bfb32010.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
-  },
-  {
-   "id": "9df0b9af5853",
-   "link": "https://meli.la/2ZjKCaG",
-   "nome": "Camiseta Branca Infantil E Adulto Vitória Mineblox",
-   "preco": "R$ 47,97",
-   "foto": "img/achados/9df0b9af5853.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
-  },
-  {
-   "id": "7050b650116c",
-   "link": "https://meli.la/1Kb8K9M",
-   "nome": "Camisa Vitória Retrô 1990",
-   "preco": "R$ 199,90",
-   "foto": "img/achados/7050b650116c.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
-  },
-  {
-   "id": "47da4eb78d57",
-   "link": "https://meli.la/312vvRL",
-   "nome": "Relógio De Parede Redondo Vitória",
-   "preco": "R$ 89,99",
-   "foto": "img/achados/47da4eb78d57.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Casa"
-  },
-  {
-   "id": "387c31f4d469",
-   "link": "https://meli.la/1xoZfpm",
-   "nome": "Relógio De Parede Com Borda Silencioso Vitória",
-   "preco": "R$ 89,99",
-   "foto": "img/achados/387c31f4d469.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Casa"
-  },
-  {
-   "id": "f611b7fe4603",
-   "link": "https://meli.la/13L7jij",
-   "nome": "Nova Garrafa Térmica Vitória Prata - 350ml",
-   "preco": "R$ 124,96",
-   "foto": "img/achados/f611b7fe4603.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Casa"
-  },
-  {
-   "id": "cf860d8f43c3",
-   "link": "https://meli.la/1SLbf7z",
-   "nome": "Garrafa Térmica Vitória Gocase Fresh Inox Quente E Frio",
-   "preco": "R$ 160,27",
-   "foto": "img/achados/cf860d8f43c3.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Casa"
-  },
-  {
-   "id": "650c9379d487",
-   "link": "https://meli.la/2Gfsm2M",
-   "nome": "Mini Mochila Escolar + Estojo - Tema Vitória - Lançamento",
-   "preco": "R$ 44,90",
-   "foto": "img/achados/650c9379d487.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Papelaria"
-  },
-  {
-   "id": "eebb37dfffbe",
-   "link": "https://meli.la/2ZdRJHc",
-   "nome": "Garrafa Térmica Vitória 800ml Personalizada Com Nome Inox",
-   "preco": "R$ 87,90",
-   "foto": "img/achados/eebb37dfffbe.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Casa"
-  },
-  {
-   "id": "7749610f71a8",
-   "link": "https://meli.la/2yFRB67",
-   "nome": "Garrafa Térmica Inox 500ml Preta Vitoria",
-   "preco": "R$ 66,90",
-   "foto": "img/achados/7749610f71a8.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Casa"
-  },
-  {
-   "id": "cde848eb3e0e",
-   "link": "https://meli.la/18kv3UW",
-   "nome": "Chinelo Dupelô Masculino Vitória Oficial (camisa 1)",
-   "preco": "R$ 79,90",
-   "foto": "img/achados/cde848eb3e0e.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Acessórios"
-  },
-  {
-   "id": "9f803a438488",
-   "link": "https://meli.la/2Q8JEmw",
-   "nome": "Boné Vitória  Escudo Bordado Aba Curva Esportivo New Era Vermelho Preto",
-   "preco": "R$ 142,40",
-   "foto": "img/achados/9f803a438488.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Acessórios"
-  },
-  {
-   "id": "738b1eea9f70",
-   "link": "https://meli.la/1kKJxXT",
-   "nome": "Camisa Vitória Retrô 1990 Feminina",
-   "preco": "R$ 149,41",
-   "foto": "img/achados/738b1eea9f70.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
-  },
-  {
-   "id": "46f95d71175d",
-   "link": "https://meli.la/1Xd1Fxa",
-   "nome": "Regata Feminina Vitória Time De Futebol Escudo Retrô",
-   "preco": "R$ 78,90",
-   "foto": "img/achados/46f95d71175d.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
   },
   {
    "id": "9d79f0bea55b",
