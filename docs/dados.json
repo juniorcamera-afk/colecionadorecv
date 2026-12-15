@@ -1,5 +1,5 @@
 {
- "atualizado_em": "15/12/2026 às 03:17",
+ "atualizado_em": "15/12/2026 às 03:56",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 20,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "BK Camisas",
@@ -128,21 +128,22 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "15/12/2026 03:17"
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 7,
-   "ultima_leitura": "15/12/2026 03:17"
+   "qtd": 16,
+   "ultima_leitura": "15/12/2026 03:56"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
    "qtd": 8,
    "ultima_leitura": "15/12/2026 03:17"
   }
@@ -1009,7 +1010,7 @@
    "local": "Salvador, São Rafael",
    "desde": "2026-11-30",
    "preco_anterior": 150.0,
-   "visto_em": "2026-12-14",
+   "visto_em": "2026-12-15",
    "pid": "7e4515a06b"
   },
   {
@@ -1616,8 +1617,8 @@
    "titulo": "Camisa do Vitória Brasileirão 1993 Raridade - Retrô Nova",
    "loja": "OLX",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/roupas/camisa-do-vitoria-brasileirao-1993-raridade-retro-nova-1338880755",
-   "preco": 99.0,
-   "preco_de": null,
+   "preco": 79.0,
+   "preco_de": 99.0,
    "foto": "https://img.olx.com.br/thumbs700x500/60/602486699811154.webp",
    "disponivel": true,
    "ano": 1993,
@@ -1626,7 +1627,8 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Fernandes",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-03",
+   "preco_anterior": 99.0,
+   "visto_em": "2026-12-15",
    "pid": "1276ab9f5f"
   },
   {
@@ -1917,7 +1919,7 @@
    "origem": "buscador",
    "local": "Salvador, São Rafael",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-14",
+   "visto_em": "2026-12-15",
    "pid": "e76b07037d"
   },
   {
@@ -1934,7 +1936,7 @@
    "origem": "buscador",
    "local": "Santa Maria, Nossa Senhora de Fátima",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-03",
+   "visto_em": "2026-12-15",
    "pid": "87f93891c9"
   },
   {
@@ -2213,7 +2215,7 @@
    "origem": "buscador",
    "local": "Camaçari, Barra do Jacuípe",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "3cc3f495ca"
   },
   {
@@ -3131,7 +3133,7 @@
    "visto_em": "2026-12-15",
    "pid": "17bb223e04",
    "preco_tentativas_jina_dia": "2026-12-15",
-   "preco_tentativas_jina": 1,
+   "preco_tentativas_jina": 2,
    "preco_dias_jina": 1,
    "foto_tentativas_jina_dia": "2026-12-15",
    "foto_tentativas_jina": 0,
@@ -3169,7 +3171,7 @@
    "visto_em": "2026-12-15",
    "pid": "dba095d6d0",
    "preco_tentativas_jina_dia": "2026-12-15",
-   "preco_tentativas_jina": 1,
+   "preco_tentativas_jina": 2,
    "preco_dias_jina": 1,
    "foto_tentativas_jina_dia": "2026-12-15",
    "foto_tentativas_jina": 0,
@@ -3354,7 +3356,7 @@
    "origem": "buscador",
    "local": "Alagoinhas, Baixa da Candeia",
    "desde": "2026-12-13",
-   "visto_em": "2026-12-14",
+   "visto_em": "2026-12-15",
    "pid": "c5906f8f7b"
   },
   {
@@ -3420,7 +3422,7 @@
    "origem": "buscador",
    "local": "Feira de Santana, Centro",
    "desde": "2026-12-14",
-   "visto_em": "2026-12-14",
+   "visto_em": "2026-12-15",
    "pid": "f6fa05f5d8"
   },
   {
@@ -3508,6 +3510,40 @@
    "desde": "2026-12-15",
    "visto_em": "2026-12-15",
    "pid": "11330f2fb2"
+  },
+  {
+   "titulo": "Camisa do Vitória | Osvaldo 2026",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-do-vitoria-osvaldo-2026-1560900586",
+   "preco": 300.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/74/744687355484288.webp",
+   "disponivel": true,
+   "ano": 2026,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "local": "Lauro de Freitas, Portão",
+   "desde": "2026-12-15",
+   "visto_em": "2026-12-15",
+   "pid": "26d5f9e847"
+  },
+  {
+   "titulo": "Camiseta do Vitória Retrô Brasileirão 1993",
+   "loja": "OLX",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/roupas/camiseta-do-vitoria-retro-brasileirao-1993-1294618683",
+   "preco": 79.0,
+   "preco_de": 99.0,
+   "foto": "https://img.olx.com.br/thumbs700x500/29/294462153488268.webp",
+   "disponivel": true,
+   "ano": 1993,
+   "tamanho": "",
+   "tipo": "Retrô",
+   "origem": "buscador",
+   "local": "São Paulo, Vila Carrão",
+   "desde": "2026-12-15",
+   "visto_em": "2026-12-15",
+   "pid": "7c33abda45"
   },
   {
    "titulo": "Vitória 2002 Home de Jogo Nº 4",
