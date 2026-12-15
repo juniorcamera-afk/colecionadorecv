@@ -1,5 +1,5 @@
 {
- "atualizado_em": "15/12/2026 às 01:56",
+ "atualizado_em": "15/12/2026 às 02:17",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "15/12/2026 01:56"
+   "ultima_leitura": "15/12/2026 02:17"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "15/12/2026 01:56"
+   "ultima_leitura": "15/12/2026 02:17"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,13 +23,14 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "15/12/2026 01:56"
+   "ultima_leitura": "15/12/2026 02:17"
   },
   {
    "nome": "Vestiário Futebol",
    "tipo": "woocommerce",
    "site": "https://vestiariofutebol.com.br",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "HTTPSConnectionPool(host='vestiariofutebol.com.br', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/produ",
    "qtd": 6,
    "ultima_leitura": "15/12/2026 01:56"
   },
@@ -39,13 +40,14 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 20,
-   "ultima_leitura": "15/12/2026 01:56"
+   "ultima_leitura": "15/12/2026 02:17"
   },
   {
    "nome": "Minas Retrô",
    "tipo": "woocommerce",
    "site": "https://minasretro.com.br",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "HTTP 403",
    "qtd": 2,
    "ultima_leitura": "15/12/2026 01:56"
   },
@@ -53,7 +55,8 @@
    "nome": "Hall da Fama",
    "tipo": "woocommerce",
    "site": "https://halldafama.com.br",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "HTTPSConnectionPool(host='halldafama.com.br', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?se",
    "qtd": 6,
    "ultima_leitura": "15/12/2026 01:56"
   },
@@ -63,7 +66,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "15/12/2026 01:56"
+   "ultima_leitura": "15/12/2026 02:17"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +74,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "15/12/2026 01:56"
+   "ultima_leitura": "15/12/2026 02:17"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +82,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "15/12/2026 01:56"
+   "ultima_leitura": "15/12/2026 02:17"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +90,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "15/12/2026 01:56"
+   "ultima_leitura": "15/12/2026 02:17"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +98,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "15/12/2026 01:56"
+   "ultima_leitura": "15/12/2026 02:17"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +106,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "15/12/2026 01:56"
+   "ultima_leitura": "15/12/2026 02:17"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +114,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "15/12/2026 01:56"
+   "ultima_leitura": "15/12/2026 02:17"
   },
   {
    "nome": "BK Camisas",
@@ -128,29 +131,28 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "15/12/2026 01:56"
+   "ultima_leitura": "15/12/2026 02:17"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 7,
-   "ultima_leitura": "15/12/2026 01:56"
+   "qtd": 15,
+   "ultima_leitura": "15/12/2026 02:17"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 5h, 11h, 17h e 23h (cota grátis)",
-   "qtd": 8,
-   "ultima_leitura": "15/12/2026 01:17"
+   "estado": "ok",
+   "qtd": 2,
+   "ultima_leitura": "15/12/2026 02:17"
   }
  ],
  "buscador_uso": {
   "mes": "2026-12",
-  "creditos": 566,
+  "creditos": 574,
   "dia": "2026-12-15",
   "inicio_dia": 560
  },
@@ -1060,15 +1062,14 @@
    "tipo": "",
    "origem": "buscador",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-13",
-   "preco_tentativas": 1,
-   "preco_tentativas_jina": 2,
-   "pid": "d234ea05f7",
+   "visto_em": "2026-12-15",
    "preco_tentativas_jina_dia": "2026-12-15",
-   "preco_dias_jina": 3,
+   "preco_tentativas_jina": 1,
+   "preco_dias_jina": 1,
    "foto_tentativas_jina_dia": "2026-12-15",
    "foto_tentativas_jina": 0,
-   "foto_dias_jina": 3
+   "foto_dias_jina": 1,
+   "pid": "d234ea05f7"
   },
   {
    "titulo": "Camisa Vitória BA Original Volt Futebol Regata",
@@ -1088,10 +1089,10 @@
    "pid": "884f758346"
   },
   {
-   "titulo": "camisa original 2025 2026 vitória ec tamanho gg vermelha preta",
+   "titulo": "camisa original 2025 2026 vitória ec tamanho gg vermelha preta - Roupas - Vila Dona Sara, São Paulo 1554559570",
    "loja": "OLX",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/roupas/camisa-original-2025-2026-vitoria-ec-tamanho-gg-vermelha-preta-1554559570",
-   "preco": 110.0,
+   "preco": null,
    "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/48/485607226585702.webp",
    "disponivel": true,
@@ -1099,16 +1100,21 @@
    "tamanho": "GG",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-11-30",
    "visto_em": "2026-12-15",
+   "preco_tentativas_jina_dia": "2026-12-15",
+   "preco_tentativas_jina": 1,
+   "preco_dias_jina": 1,
+   "foto_tentativas_jina_dia": "2026-12-15",
+   "foto_tentativas_jina": 0,
+   "foto_dias_jina": 1,
    "pid": "984bd4b026"
   },
   {
    "titulo": "Camisa Vitoria away 2025 original - tamanho M - com etiqueta sem uso - 100% original - Roupas Esportivas - Belvedere, Belo Horizonte 1554452448",
    "loja": "OLX",
    "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/esportes-e-lazer/roupas-esportivas/camisa-vitoria-away-2025-original-tamanho-m-com-etiqueta-sem-uso-100-original-1554452448",
-   "preco": 195.0,
+   "preco": null,
    "preco_de": null,
    "foto": "https://img.olx.com.br/images/57/570658222691546.jpg",
    "disponivel": true,
@@ -1117,8 +1123,13 @@
    "tipo": "",
    "origem": "buscador",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-12",
-   "preco_tentativas": 1,
+   "visto_em": "2026-12-15",
+   "preco_tentativas_jina_dia": "2026-12-15",
+   "preco_tentativas_jina": 1,
+   "preco_dias_jina": 1,
+   "foto_tentativas_jina_dia": "2026-12-15",
+   "foto_tentativas_jina": 0,
+   "foto_dias_jina": 1,
    "pid": "f7e6a2a4d4"
   },
   {
@@ -1142,17 +1153,22 @@
    "titulo": "Camisa Vitória Rubro negra oficial antiga",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/esportes-e-lazer/roupas-esportivas/camisa-vitoria-rubro-negra-oficial-antiga-1551551466",
-   "preco": 300.0,
-   "preco_de": 400.0,
+   "preco": null,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/51/510635342676596.webp",
    "disponivel": true,
    "ano": null,
    "tamanho": "",
    "tipo": "",
    "origem": "buscador",
-   "local": "Salvador, Vila Laura",
    "desde": "2026-12-01",
    "visto_em": "2026-12-15",
+   "preco_tentativas_jina_dia": "2026-12-15",
+   "preco_tentativas_jina": 1,
+   "preco_dias_jina": 1,
+   "foto_tentativas_jina_dia": "2026-12-15",
+   "foto_tentativas_jina": 0,
+   "foto_dias_jina": 1,
    "pid": "0cd735d50f"
   },
   {
@@ -1351,20 +1367,25 @@
    "pid": "a0adf50ea1"
   },
   {
-   "titulo": "camisa original nova na etiqueta vitória ec tamanho gg 2025 2026",
+   "titulo": "camisa original nova na etiqueta vitória ec tamanho gg ...",
    "loja": "OLX",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/roupas/camisa-original-nova-na-etiqueta-vitoria-ec-tamanho-gg-2025-2026-1547277091",
-   "preco": 118.0,
+   "preco": null,
    "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/21/210619331896108.webp",
    "disponivel": true,
-   "ano": 2025,
+   "ano": null,
    "tamanho": "GG",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-12-01",
    "visto_em": "2026-12-15",
+   "preco_tentativas_jina_dia": "2026-12-15",
+   "preco_tentativas_jina": 1,
+   "preco_dias_jina": 1,
+   "foto_tentativas_jina_dia": "2026-12-15",
+   "foto_tentativas_jina": 0,
+   "foto_dias_jina": 1,
    "pid": "fe5be2d03a"
   },
   {
@@ -1970,10 +1991,10 @@
    "pid": "f3e83b8cd4"
   },
   {
-   "titulo": "Camisa Vitória BA Original Volt 2024 Pequeno Defeito Futebol",
+   "titulo": "Camisa Vitória BA Original Volt 2024 Pequeno Defeito Futebol - Roupas - Vila Monumento, São Paulo 1465227294",
    "loja": "OLX",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/roupas/camisa-vitoria-ba-original-volt-2024-pequeno-defeito-futebol-1465227294",
-   "preco": 139.0,
+   "preco": null,
    "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/56/563555838437839.webp",
    "disponivel": true,
@@ -1981,9 +2002,14 @@
    "tamanho": "",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Monumento",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
+   "preco_tentativas_jina_dia": "2026-12-15",
+   "preco_tentativas_jina": 1,
+   "preco_dias_jina": 1,
+   "foto_tentativas_jina_dia": "2026-12-15",
+   "foto_tentativas_jina": 0,
+   "foto_dias_jina": 1,
    "pid": "ef4e3a3ad7"
   },
   {
@@ -2313,10 +2339,10 @@
    "pid": "6abba9414e"
   },
   {
-   "titulo": "camisa original 2025 2026 lampions vitória tamanho m vermelha preto copa nordeste",
+   "titulo": "camisa original 2025 2026 lampions vitória tamanho m ...",
    "loja": "OLX",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/roupas/camisa-original-2025-2026-lampions-vitoria-tamanho-m-vermelha-preto-copa-nordeste-1554559792",
-   "preco": 98.0,
+   "preco": null,
    "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/25/250694221409875.webp",
    "disponivel": true,
@@ -2324,9 +2350,14 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
+   "preco_tentativas_jina_dia": "2026-12-15",
+   "preco_tentativas_jina": 1,
+   "preco_dias_jina": 1,
+   "foto_tentativas_jina_dia": "2026-12-15",
+   "foto_tentativas_jina": 0,
+   "foto_dias_jina": 1,
    "pid": "a4abf74ddb"
   },
   {
@@ -2506,7 +2537,7 @@
    "titulo": "Camisa vitória - Roupas Esportivas",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/esportes-e-lazer/roupas-esportivas/camisa-vitoria-1528999636",
-   "preco": 70.0,
+   "preco": null,
    "preco_de": null,
    "foto": "https://img.olx.com.br/images/25/256618589923628.webp",
    "disponivel": true,
@@ -2515,16 +2546,20 @@
    "tipo": "",
    "origem": "buscador",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-04",
-   "foto_tentativas": 1,
+   "visto_em": "2026-12-15",
+   "preco_tentativas_jina_dia": "2026-12-15",
    "preco_tentativas_jina": 1,
+   "preco_dias_jina": 1,
+   "foto_tentativas_jina_dia": "2026-12-15",
+   "foto_tentativas_jina": 0,
+   "foto_dias_jina": 1,
    "pid": "2cd41d5aa1"
   },
   {
-   "titulo": "Camisa esporte clube Vitória jogo 1",
+   "titulo": "Camisa esporte clube Vitória jogo 1 - Roupas Esportivas - Sussuarana, Salvador 1527522840",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/esportes-e-lazer/roupas-esportivas/camisa-esporte-clube-vitoria-jogo-1-1527522840",
-   "preco": 80.0,
+   "preco": null,
    "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/71/710669795690779.webp",
    "disponivel": true,
@@ -2532,9 +2567,14 @@
    "tamanho": "",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
+   "preco_tentativas_jina_dia": "2026-12-15",
+   "preco_tentativas_jina": 1,
+   "preco_dias_jina": 1,
+   "foto_tentativas_jina_dia": "2026-12-15",
+   "foto_tentativas_jina": 0,
+   "foto_dias_jina": 1,
    "pid": "96d1d1c5c4"
   },
   {
@@ -2572,10 +2612,10 @@
    "pid": "2cc1bc53ac"
   },
   {
-   "titulo": "Camisa original jogo/preparada autografada e certificada Vitória 2026 - Wagner Moura",
+   "titulo": "Camisa original jogo/preparada autografada e certificada Vitória 2026 - Wagner Moura - Roupas Esportivas - Tijuca, Rio de Janeiro 1528409845",
    "loja": "OLX",
    "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/esportes-e-lazer/roupas-esportivas/camisa-original-jogo-preparada-autografada-e-certificada-vitoria-2026-wagner-moura-1528409845",
-   "preco": 599.0,
+   "preco": null,
    "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/58/588649436011261.webp",
    "disponivel": true,
@@ -2583,9 +2623,14 @@
    "tamanho": "",
    "tipo": "Autografada",
    "origem": "buscador",
-   "local": "Rio de Janeiro, Tijuca",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
+   "preco_tentativas_jina_dia": "2026-12-15",
+   "preco_tentativas_jina": 1,
+   "preco_dias_jina": 1,
+   "foto_tentativas_jina_dia": "2026-12-15",
+   "foto_tentativas_jina": 0,
+   "foto_dias_jina": 1,
    "pid": "d3177f7820"
   },
   {
@@ -2660,7 +2705,7 @@
    "titulo": "Camisa Vitória 2023 (Padrão 1) Oficial Na etiqueta - Roupas Esportivas - José Menino, Santos 1552730812",
    "loja": "OLX",
    "url": "https://sp.olx.com.br/baixada-santista-e-litoral-sul/esportes-e-lazer/roupas-esportivas/camisa-vitoria-2023-padrao-1-oficial-na-etiqueta-1552730812",
-   "preco": 299.0,
+   "preco": null,
    "preco_de": null,
    "foto": "https://img.olx.com.br/images/78/780658228152815.jpg",
    "disponivel": true,
@@ -2669,8 +2714,13 @@
    "tipo": "",
    "origem": "buscador",
    "desde": "2026-12-05",
-   "visto_em": "2026-12-12",
+   "visto_em": "2026-12-15",
+   "preco_tentativas_jina_dia": "2026-12-15",
    "preco_tentativas_jina": 1,
+   "preco_dias_jina": 1,
+   "foto_tentativas_jina_dia": "2026-12-15",
+   "foto_tentativas_jina": 0,
+   "foto_dias_jina": 1,
    "pid": "4b907bcb2f"
   },
   {
@@ -2964,20 +3014,25 @@
    "pid": "ef28bf7524"
   },
   {
-   "titulo": "Camisa vitória BA de jogo",
+   "titulo": "Camisa vitória BA de jogo - Roupas Esportivas - Realengo, Rio de Janeiro 1517651963",
    "loja": "OLX",
    "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/esportes-e-lazer/roupas-esportivas/camisa-vitoria-ba-de-jogo-1517651963",
-   "preco": 300.0,
-   "preco_de": 400.0,
+   "preco": null,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/29/297632428713156.webp",
    "disponivel": true,
    "ano": null,
    "tamanho": "",
    "tipo": "Usada em jogo",
    "origem": "buscador",
-   "local": "Rio de Janeiro, Realengo",
    "desde": "2026-12-06",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
+   "preco_tentativas_jina_dia": "2026-12-15",
+   "preco_tentativas_jina": 1,
+   "preco_dias_jina": 1,
+   "foto_tentativas_jina_dia": "2026-12-15",
+   "foto_tentativas_jina": 0,
+   "foto_dias_jina": 1,
    "pid": "162dfe1cc3"
   },
   {
@@ -3080,10 +3135,12 @@
    "origem": "buscador",
    "desde": "2026-12-07",
    "visto_em": "2026-12-14",
-   "pid": "41efabc86d"
+   "pid": "41efabc86d",
+   "foto_tentativas": 1,
+   "preco_tentativas": 1
   },
   {
-   "titulo": "Camisa Vitória BA 3G Futebol Volt 2024 - Roupas Esportivas",
+   "titulo": "Camisa Vitória BA 3G Futebol Volt 2024 - Roupas Esportivas - Cambuci, São Paulo 1531730780",
    "loja": "OLX",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/esportes-e-lazer/roupas-esportivas/camisa-vitoria-ba-3g-futebol-volt-2024-1531730780",
    "preco": null,
@@ -3095,14 +3152,8 @@
    "tipo": "",
    "origem": "buscador",
    "desde": "2026-12-08",
-   "visto_em": "2026-12-12",
-   "preco_tentativas_jina": 2,
-   "pid": "17bb223e04",
-   "preco_tentativas_jina_dia": "2026-12-15",
-   "preco_dias_jina": 3,
-   "foto_tentativas_jina_dia": "2026-12-15",
-   "foto_tentativas_jina": 0,
-   "foto_dias_jina": 3
+   "visto_em": "2026-12-15",
+   "pid": "17bb223e04"
   },
   {
    "titulo": "Camisa Vitória Volt 2025 Pablo Escobar",
@@ -3121,10 +3172,10 @@
    "pid": "e8133ef049"
   },
   {
-   "titulo": "Camisa Vitória Jogo 1 25/26 Original Volt Gola Polo Torcedor original nova 2GG",
+   "titulo": "Camisa Vitória Jogo 1 25/26 Original Volt Gola Polo Torcedor original nova 2GG - Roupas Esportivas - Pedra Branca (Justinópolis), Ribeirão das Neves 1559122037",
    "loja": "OLX",
    "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/esportes-e-lazer/roupas-esportivas/camisa-vitoria-jogo-1-25-26-original-volt-gola-polo-torcedor-original-nova-2gg-1559122037",
-   "preco": 237.0,
+   "preco": null,
    "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/83/838601719790878.webp",
    "disponivel": true,
@@ -3132,9 +3183,8 @@
    "tamanho": "",
    "tipo": "",
    "origem": "buscador",
-   "local": "Ribeirão das Neves, Pedra Branca (Justinópolis)",
    "desde": "2026-12-08",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "dba095d6d0"
   },
   {
@@ -3266,7 +3316,8 @@
    "origem": "buscador",
    "desde": "2026-12-12",
    "visto_em": "2026-12-15",
-   "pid": "1906c603c6"
+   "pid": "1906c603c6",
+   "preco_tentativas": 1
   },
   {
    "titulo": "Camisa Vitoria Retrô 1972",
@@ -3350,7 +3401,8 @@
    "origem": "buscador",
    "desde": "2026-12-14",
    "visto_em": "2026-12-15",
-   "pid": "f0dcb06e3a"
+   "pid": "f0dcb06e3a",
+   "preco_tentativas": 1
   },
   {
    "titulo": "Marcado Pela Vitória - Silvestre Chojnacki (em Memória) - Cr",
@@ -3358,7 +3410,7 @@
    "url": "https://www.mercadolivre.com.br/marcado-pela-vitoria--silvestre-chojnacki-em-memoria--cr/up/MLBU5770882283",
    "preco": null,
    "preco_de": null,
-   "foto": "",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_825731-MLB120890736875_112026-OO.png",
    "disponivel": true,
    "ano": null,
    "tamanho": "",
@@ -3366,7 +3418,9 @@
    "origem": "buscador",
    "desde": "2026-12-14",
    "visto_em": "2026-12-15",
-   "pid": "cba21070b0"
+   "pid": "cba21070b0",
+   "foto_tentativas": 1,
+   "preco_tentativas": 1
   },
   {
    "titulo": "Vitoria basquete",
@@ -3432,6 +3486,38 @@
    "desde": "2026-12-14",
    "visto_em": "2026-12-14",
    "pid": "e7b314fefb"
+  },
+  {
+   "titulo": "Camisa Vitória - Ba - Roupas",
+   "loja": "OLX",
+   "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/roupas/camisa-vitoria-ba-1560144479",
+   "preco": null,
+   "preco_de": null,
+   "foto": "",
+   "disponivel": true,
+   "ano": null,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "desde": "2026-12-15",
+   "visto_em": "2026-12-15",
+   "pid": "366cb98795"
+  },
+  {
+   "titulo": "Camisa Vitória 26/27 Vários Modelos Pequenas Avarias",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-2627-varios-modelos-pequenas-avarias/up/MLBU4993068141",
+   "preco": null,
+   "preco_de": null,
+   "foto": "",
+   "disponivel": true,
+   "ano": 2026,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "desde": "2026-12-15",
+   "visto_em": "2026-12-15",
+   "pid": "11330f2fb2"
   },
   {
    "titulo": "Vitória 2002 Home de Jogo Nº 4",
