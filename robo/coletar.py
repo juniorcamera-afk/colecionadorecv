@@ -33,6 +33,15 @@ LIMITE_CREDITOS_MES = 850
 USO_BUSCADOR = {"mes": "", "creditos": 0, "dia": "", "inicio_dia": 0}
 
 
+def hora_do_buscador():
+    """O buscador pago (Tavily) só roda nos HORAS_BUSCADOR. Vale também para as rodadas que o relógio do
+    Cloudflare dispara (elas chegam como "workflow_dispatch"); antes elas passavam direto, gastavam a cota do dia
+    na OLX logo cedo e o Mercado Livre ficava sem vez. Para forçar numa rodada manual: FORCAR_BUSCADOR=1."""
+    if os.environ.get("FORCAR_BUSCADOR") == "1" or not os.environ.get("GITHUB_EVENT_NAME"):
+        return True
+    return datetime.now(FUSO).hour in HORAS_BUSCADOR
+
+
 def cota_ok(n):
     """Trava de cota: divide o que sobra do mês pelos dias que faltam e não deixa passar da cota do dia."""
     import calendar
@@ -450,8 +459,7 @@ def ler_olx_extract(f):
     chave_api = os.environ.get("TAVILY_API_KEY")
     if not chave_api:
         return []
-    hora = datetime.now(FUSO).hour
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and hora not in HORAS_BUSCADOR:
+    if not hora_do_buscador():
         raise RuntimeError("fora do horário do buscador")
     termo = f.get("busca_pagina", "camisa vitoria")
     urls = [f"https://www.olx.com.br/brasil?q={quote_plus(termo)}" + (f"&o={n}" if n > 1 else "")
@@ -611,9 +619,8 @@ def via_buscador(f, dominio, padrao):
     if not chave:
         return None
     # Cota grátis do buscador: só 4 rodadas por dia (ou quando rodar na mão), com trava mensal.
-    hora = datetime.now(FUSO).hour
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and hora not in HORAS_BUSCADOR:
-        raise RuntimeError("buscador só roda às 5h, 11h, 17h e 23h (cota grátis)")
+    if not hora_do_buscador():
+        raise RuntimeError("buscador só roda às " + ", ".join(f"{h}h" for h in HORAS_BUSCADOR) + " (cota grátis)")
     if not cota_ok(len(f.get("buscas", []))):
         raise RuntimeError("cota do dia do buscador já usada")
     itens, vistos = [], set()
@@ -805,13 +812,43 @@ def completar_olx_jina(anuncios, maximo=12):
         time.sleep(3.5)
 
 
+UA_CELULAR = {"User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Mobile Safari/537.36",
+              "Accept-Language": "pt-BR,pt;q=0.9"}
+
+
+def completar_fotos_ml_direto(anuncios, maximo=12):
+    """Mercado Livre sem foto: abre a página do anúncio e pega a foto de capa (og:image).
+    Não usa o buscador, então não gasta crédito e roda em toda rodada. Tenta no máximo 3 vezes por anúncio."""
+    fila = [a for a in anuncios if a.get("disponivel") and a.get("loja") == "Mercado Livre"
+            and not a.get("foto") and a.get("foto_tentativas_pagina", 0) < 3][:maximo]
+    achou = 0
+    for a in fila:
+        a["foto_tentativas_pagina"] = a.get("foto_tentativas_pagina", 0) + 1
+        try:
+            r = requests.get(a["url"], headers=UA_CELULAR, timeout=25, allow_redirects=True)
+        except requests.RequestException:
+            continue
+        if r.status_code != 200:
+            continue
+        m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', r.text) or \
+            re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', r.text)
+        foto = html.unescape(m.group(1)).replace("http://", "https://") if m else ""
+        if re.search(r"mlstatic\.com/D_", foto) and not re.search(r"logo|icon|sprite", foto, re.I):
+            a["foto"] = foto
+            achou += 1
+            print("   foto (página do ML):", a["titulo"][:40])
+        time.sleep(2)
+    if fila:
+        print(f"   fotos do Mercado Livre pela página: {achou} de {len(fila)}")
+
+
 def completar_fotos(anuncios, maximo=5):
     """Anúncios da OLX e do Mercado Livre que vieram sem foto: pede ao Tavily para abrir a página de cada um
     e pega a primeira foto. Tenta no máximo 2 vezes por anúncio e só gasta crédito se houver cota."""
     chave_api = os.environ.get("TAVILY_API_KEY")
     if not chave_api:
         return
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and datetime.now(FUSO).hour not in HORAS_BUSCADOR:
+    if not hora_do_buscador():
         return
     def falta_foto(a):
         return not a.get("foto") and a.get("foto_tentativas", 0) < 2
@@ -901,6 +938,7 @@ def main():
     anuncios = juntar(antigos.get("anuncios", []), novos, fontes_ok, agora)
     anuncios = separar_bloqueados(anuncios)
     completar_olx_jina(anuncios)
+    completar_fotos_ml_direto(anuncios)
     completar_fotos(anuncios)
     saida = {
         "atualizado_em": agora.strftime("%d/%m/%Y às %H:%M"),

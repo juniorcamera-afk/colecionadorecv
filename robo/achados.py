@@ -9,6 +9,7 @@ Colunas da planilha: link, nome, preco, foto, ativo, categoria.
 """
 import csv
 import hashlib
+import html
 import io
 import json
 import re
@@ -32,31 +33,59 @@ SINAIS_FORA = re.compile(r"produto n[aã]o (encontrado|existe|est[aá] mais disp
 FORA = []
 
 
+VERSAO_CHECAGEM = 2  # subir este número zera as falhas antigas (a v1 escondia anúncios bons do Mercado Livre)
+
+
+def e_mercadolivre(link):
+    l = link.lower()
+    return "meli.la" in l or "mercadolivre" in l or "mercadolibre" in l
+
+
+def trecho_principal(html_txt):
+    """Só o título e os metadados da página. O resto do HTML (menus, textos de ajuda e traduções embutidas)
+    traz frases como "página não encontrada" mesmo em produto que está no ar, e isso escondia produto bom."""
+    partes = re.findall(r"<title[^>]*>(.*?)</title>", html_txt[:300000], re.I | re.S)
+    partes += re.findall(r'<meta[^>]+(?:property|name)=["\'](?:og:title|og:description|description)["\'][^>]+content=["\']([^"\']*)', html_txt[:300000], re.I)
+    partes += re.findall(r"<h1[^>]*>(.*?)</h1>", html_txt[:300000], re.I | re.S)[:2]
+    return " ".join(partes)
+
+
 def checar_links(itens, por_rodada=15):
-    """Abre cada link no máximo 1 vez por dia. Duas falhas seguidas (erro 404 ou "produto não encontrado")
-    escondem o produto; se voltar a abrir, ele reaparece. Bloqueio de robô (403/429) não conta como falha."""
+    """Abre cada link no máximo 1 vez por dia. Duas falhas seguidas (erro 404 ou "produto não encontrado"
+    no título da página) escondem o produto; se voltar a abrir, ele reaparece. Bloqueio de robô (403/429) não conta.
+    Mercado Livre não é conferido: o site deles mostra tela de segurança ao robô do GitHub e os links de
+    afiliado (meli.la) são escolhidos a dedo na planilha; para tirar um, use a coluna "ativo"."""
     try:
         reg = json.loads(ARQ_CHECAGEM.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         reg = {}
+    for k, v in list(reg.items()):
+        if v.get("v") != VERSAO_CHECAGEM:
+            reg[k] = {"falhas": 0, "v": VERSAO_CHECAGEM}
     hoje = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    for it in itens:
+        if e_mercadolivre(it["link"]):
+            reg[it["link"]] = {"falhas": 0, "v": VERSAO_CHECAGEM, "dia": hoje, "obs": "Mercado Livre não é conferido"}
     fila = [i for i in itens if reg.get(i["link"], {}).get("dia") != hoje][:por_rodada]
     for it in fila:
-        r0 = reg.setdefault(it["link"], {"falhas": 0})
-        fora = None
+        r0 = reg.setdefault(it["link"], {"falhas": 0, "v": VERSAO_CHECAGEM})
+        fora, motivo = None, ""
         try:
             r = requests.get(it["link"], headers=UA, timeout=20, allow_redirects=True)
             final = urlparse(r.url)
             if r.status_code in (404, 410):
-                fora = True
+                fora, motivo = True, f"HTTP {r.status_code}"
             elif r.status_code == 200:
-                fora = bool(SINAIS_FORA.search(r.text[:200000])) or (final.path in ("", "/") and "shopee" in final.netloc and "s.shopee" not in final.netloc)
+                m = SINAIS_FORA.search(trecho_principal(r.text))
+                volta_inicio = final.path in ("", "/") and "shopee" in final.netloc and "s.shopee" not in final.netloc
+                fora = bool(m) or volta_inicio
+                motivo = f'"{m.group(0)}" no título' if m else ("caiu na página inicial" if volta_inicio else "")
         except requests.RequestException:
             fora = None
         r0["dia"] = hoje
         if fora is True:
             r0["falhas"] = r0.get("falhas", 0) + 1
-            print(f"   link fora do ar ({r0['falhas']}x): {it['nome'][:50]}")
+            print(f"   link fora do ar ({r0['falhas']}x, {motivo}): {it['nome'][:50]}")
         elif fora is False:
             r0["falhas"] = 0
     ativos = {i["link"] for i in itens}
@@ -68,6 +97,8 @@ def checar_links(itens, por_rodada=15):
     global FORA
     FORA = [i["link"] for i in escondidos]
     return [i for i in itens if reg.get(i["link"], {}).get("falhas", 0) < 2]
+
+
 PASTA_IMG = DOCS / "img" / "achados"
 UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Mobile Safari/537.36"}
 NAO = {"não", "nao", "n", "0", "false", "inativo", "off"}
@@ -104,7 +135,10 @@ def foto_da_pagina(link):
         r = requests.get(link, headers=UA, timeout=25, allow_redirects=True)
         m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', r.text) or \
             re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', r.text)
-        return m.group(1) if m else ""
+        foto = html.unescape(m.group(1)) if m else ""
+        if foto and e_mercadolivre(link) and not re.search(r"mlstatic\.com/D_", foto):
+            return ""  # tela de segurança do Mercado Livre: a imagem é o logo, não o produto
+        return foto
     except requests.RequestException:
         return ""
 
