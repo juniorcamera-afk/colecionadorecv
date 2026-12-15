@@ -1,5 +1,5 @@
 {
- "atualizado_em": "15/12/2026 às 17:17",
+ "atualizado_em": "15/12/2026 às 18:17",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "15/12/2026 17:17"
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "15/12/2026 17:17"
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "15/12/2026 17:17"
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,15 +31,15 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "15/12/2026 17:17"
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "Memórias do Esporte",
    "tipo": "woocommerce",
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
-   "qtd": 22,
-   "ultima_leitura": "15/12/2026 17:17"
+   "qtd": 20,
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "15/12/2026 17:17"
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "15/12/2026 17:17"
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "15/12/2026 17:17"
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "15/12/2026 17:17"
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "15/12/2026 17:17"
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "15/12/2026 17:17"
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "15/12/2026 17:17"
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "15/12/2026 17:17"
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "15/12/2026 17:17"
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "BK Camisas",
@@ -128,15 +128,15 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "15/12/2026 17:17"
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 19,
-   "ultima_leitura": "15/12/2026 17:17"
+   "qtd": 45,
+   "ultima_leitura": "15/12/2026 18:17"
   },
   {
    "nome": "Mercado Livre",
@@ -1025,7 +1025,7 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-11-30",
    "visto_em": "2026-12-15",
    "pid": "6d125ae286"
@@ -1083,7 +1083,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Monumento",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "884f758346"
   },
   {
@@ -1098,7 +1098,7 @@
    "tamanho": "GG",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-11-30",
    "visto_em": "2026-12-15",
    "pid": "984bd4b026"
@@ -1192,7 +1192,7 @@
    "local": "Ribeirão Preto, Centro",
    "desde": "2026-12-01",
    "preco_anterior": 400.0,
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "6796fd8d8c"
   },
   {
@@ -1314,7 +1314,7 @@
    "local": "Salvador, Acupe de Brotas",
    "desde": "2026-12-01",
    "preco_anterior": 250.0,
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "25aaa141e3"
   },
   {
@@ -1365,7 +1365,7 @@
    "tamanho": "GG",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-12-01",
    "visto_em": "2026-12-15",
    "pid": "fe5be2d03a"
@@ -1419,7 +1419,7 @@
    "origem": "buscador",
    "local": "Salvador, Trobogy",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "8c6b429124"
   },
   {
@@ -1436,7 +1436,7 @@
    "origem": "buscador",
    "local": "Salvador, Trobogy",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "aa64d719f8"
   },
   {
@@ -1453,7 +1453,7 @@
    "origem": "buscador",
    "local": "Salvador, Trobogy",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "fad4b44977"
   },
   {
@@ -1520,7 +1520,7 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-12-01",
    "visto_em": "2026-12-15",
    "pid": "52edcf96d8"
@@ -1557,7 +1557,7 @@
    "local": "",
    "desde": "2026-12-01",
    "preco_anterior": 200.0,
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "47208e4bb7"
   },
   {
@@ -1575,7 +1575,7 @@
    "local": "Salvador, Engenho Velho de Brotas",
    "desde": "2026-12-01",
    "preco_anterior": 140.0,
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "c1d897b74c"
   },
   {
@@ -1610,7 +1610,7 @@
    "local": "Salvador, Cabula",
    "desde": "2026-12-01",
    "preco_anterior": 180.0,
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "d7e573521a"
   },
   {
@@ -1646,7 +1646,7 @@
    "local": "Salvador, Lobato",
    "desde": "2026-12-01",
    "preco_anterior": 32.0,
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "b5862d4cc4"
   },
   {
@@ -1663,7 +1663,7 @@
    "origem": "buscador",
    "local": "Abreu e Lima, Caetés III",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "07343ea34a"
   },
   {
@@ -1714,7 +1714,7 @@
    "origem": "buscador",
    "local": "Salvador, Sete de Abril",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "a4478dcae6"
   },
   {
@@ -1731,7 +1731,7 @@
    "origem": "buscador",
    "local": "Salvador, Cabula",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "8772f0c1b9"
   },
   {
@@ -1748,7 +1748,7 @@
    "origem": "buscador",
    "local": "Salvador, Campinas de Pirajá",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "0233323c1a"
   },
   {
@@ -1834,7 +1834,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "07ce4b6c52"
   },
   {
@@ -2124,7 +2124,7 @@
    "origem": "buscador",
    "local": "Salvador, Caminho das Árvores",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "df3daaded2"
   },
   {
@@ -2141,7 +2141,7 @@
    "origem": "buscador",
    "local": "Lauro de Freitas, Vila Praiana",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "45b931eddc"
   },
   {
@@ -2158,7 +2158,7 @@
    "origem": "buscador",
    "local": "Salvador, Ribeira",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "129b7cf290"
   },
   {
@@ -2176,7 +2176,7 @@
    "local": "Salvador, Novo Marotinho",
    "desde": "2026-12-01",
    "preco_anterior": 34.0,
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "8aaa2865b8"
   },
   {
@@ -2193,7 +2193,7 @@
    "origem": "buscador",
    "local": "Salvador, Águas Claras",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "068a3ecda7"
   },
   {
@@ -2261,7 +2261,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "010f921b98"
   },
   {
@@ -2293,7 +2293,7 @@
    "tamanho": "G",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "Salvador, Itaigara",
    "desde": "2026-12-01",
    "preco_anterior": 149.0,
    "visto_em": "2026-12-15",
@@ -2317,10 +2317,10 @@
    "pid": "6abba9414e"
   },
   {
-   "titulo": "camisa original 2025 2026 lampions vitória tamanho m ...",
+   "titulo": "camisa original 2025 2026 lampions vitória tamanho m vermelha preto copa nordeste",
    "loja": "OLX",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/roupas/camisa-original-2025-2026-lampions-vitoria-tamanho-m-vermelha-preto-copa-nordeste-1554559792",
-   "preco": null,
+   "preco": 98.0,
    "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/25/250694221409875.webp",
    "disponivel": true,
@@ -2328,14 +2328,9 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
+   "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-12-01",
    "visto_em": "2026-12-15",
-   "preco_tentativas_jina_dia": "2026-12-15",
-   "preco_tentativas_jina": 2,
-   "preco_dias_jina": 1,
-   "foto_tentativas_jina_dia": "2026-12-15",
-   "foto_tentativas_jina": 0,
-   "foto_dias_jina": 1,
    "pid": "a4abf74ddb"
   },
   {
@@ -2352,7 +2347,7 @@
    "origem": "buscador",
    "local": "Salvador, Costa Azul",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "5a5ce63e5d"
   },
   {
@@ -2386,7 +2381,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-13",
+   "visto_em": "2026-12-15",
    "pid": "40ccad64fe"
   },
   {
