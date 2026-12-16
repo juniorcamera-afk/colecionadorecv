@@ -1,176 +1,6 @@
 {
- "atualizado": "2026-12-15 16:40",
- "fora": [
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-56035/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-sou-mais-vitoria-56132/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-black-2-55775/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-pai-e-filho-torcedor-56036/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-silhueta-mascote-fundo-transparente-56499/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-transparente-ecv-54232/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-009-54220/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-uniforme-2-55782/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-camisa-vitoria-2025-56337/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-001-54212/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-versao-transparente-deus-me-livre-nao-ser-vitoria-56131-08/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-001-54213/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-008-54219/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-rubro-negro-vertical-55778/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-pai-e-filho-56133/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-006-54217/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-camisa-10-vermelha-55780/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-camisa-10-branca-55779/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-sombras-55776/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-003-54214/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-pai-e-filho-torcedor-vitoria2-56036-seu-nome/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-005-54216/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-007-54218/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-pai-e-filho-torcedor-vitoria2-56036/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-vitoria2-56035/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-uniforme-55777/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-black-1-55774/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-frases-55781/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-004-54215/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-pai-e-filho-1-seu-nome/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-pai-e-filho-2-seu-nome/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-frases/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-preta-tpu-001/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-preta-tpu-002/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-003/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-004/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-005/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-006/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-007/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-008/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-black-1/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-black-2/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-camisa-10-branca/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-escudo-horizontal/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-frases-preta/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-sombras/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-vertical/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-uniforme-2/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-uniforme/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-vermelha/",
-  "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-turbo/",
-  "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-ultraportatil/",
-  "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-cabos-integrados/",
-  "https://meli.la/2cenmzX",
-  "https://meli.la/1a9DK5G",
-  "https://meli.la/1TdjnPb",
-  "https://meli.la/1zm9sk6",
-  "https://meli.la/1jpacJd",
-  "https://meli.la/1kHYZQK",
-  "https://meli.la/2Mvm3YF",
-  "https://meli.la/1z1iGSL",
-  "https://meli.la/2hiv84h",
-  "https://meli.la/23k8FC8",
-  "https://meli.la/2X23sFm",
-  "https://meli.la/1tQC4Wj",
-  "https://meli.la/29uuQEh",
-  "https://meli.la/32mt7Mo",
-  "https://meli.la/2xrRr8T",
-  "https://meli.la/2gVJMy6",
-  "https://meli.la/1rbTotA",
-  "https://meli.la/21jLUxT",
-  "https://meli.la/1nytDBc",
-  "https://meli.la/1XLGcX3",
-  "https://meli.la/1CgDoCN",
-  "https://meli.la/12rGEg6",
-  "https://meli.la/2DuXBL1",
-  "https://meli.la/2ZjKCaG",
-  "https://meli.la/1Kb8K9M",
-  "https://meli.la/312vvRL",
-  "https://meli.la/1xoZfpm",
-  "https://meli.la/13L7jij",
-  "https://meli.la/1SLbf7z",
-  "https://meli.la/2Gfsm2M",
-  "https://meli.la/2ZdRJHc",
-  "https://meli.la/2yFRB67",
-  "https://meli.la/18kv3UW",
-  "https://meli.la/2Q8JEmw",
-  "https://meli.la/1kKJxXT",
-  "https://meli.la/1Xd1Fxa",
-  "https://meli.la/1jnEkdc",
-  "https://meli.la/1mg14wo",
-  "https://meli.la/2dijUQk",
-  "https://meli.la/2zA2bWH",
-  "https://meli.la/2nk5Amd",
-  "https://meli.la/1hF3D5J",
-  "https://meli.la/18HsCPB",
-  "https://meli.la/2uKVC8f",
-  "https://meli.la/2wf7GTc",
-  "https://meli.la/1fu4xc8",
-  "https://meli.la/29b1q18",
-  "https://meli.la/1J3xxpA",
-  "https://meli.la/12kx9Ws",
-  "https://meli.la/25fKDVa",
-  "https://meli.la/2GBR6mX",
-  "https://meli.la/2W7L9dA",
-  "https://meli.la/1rcKWWs",
-  "https://meli.la/2ajKLrN",
-  "https://meli.la/1m88QuY",
-  "https://meli.la/2WgadjB",
-  "https://meli.la/2F8cqro",
-  "https://meli.la/2CXP1p8",
-  "https://meli.la/2qtkuCg",
-  "https://meli.la/2osj6T2",
-  "https://meli.la/2YzhtHX",
-  "https://meli.la/1a2fFPK",
-  "https://meli.la/28sJcN9",
-  "https://meli.la/1vD15UX",
-  "https://meli.la/1HgLyNf",
-  "https://meli.la/2KRjwhE",
-  "https://meli.la/1DJoQb1",
-  "https://meli.la/16j3E5B",
-  "https://meli.la/1JTNHGs",
-  "https://meli.la/13pDpJN",
-  "https://meli.la/2VTFu24",
-  "https://meli.la/16MhLcJ",
-  "https://meli.la/2VKdKoX",
-  "https://meli.la/2Tvv8DN",
-  "https://meli.la/2ybnUZw",
-  "https://meli.la/1HQYfsU",
-  "https://meli.la/1tvndc1",
-  "https://meli.la/2YjQV6E",
-  "https://meli.la/1UWXC9v",
-  "https://meli.la/2vRLNAb",
-  "https://meli.la/1pJR3Fw",
-  "https://meli.la/1qBHViB",
-  "https://meli.la/2L21vyQ",
-  "https://meli.la/22icmSw",
-  "https://meli.la/1QbRWPA",
-  "https://meli.la/1iE8pZo",
-  "https://meli.la/1JeSRFC",
-  "https://meli.la/1YuqzmJ",
-  "https://meli.la/2wyNF1b",
-  "https://meli.la/2g8WMWz",
-  "https://meli.la/2F2ttLn",
-  "https://meli.la/2vxVQyA",
-  "https://meli.la/2aKyntQ",
-  "https://meli.la/1vPtQJV",
-  "https://meli.la/1ZsWs2T",
-  "https://meli.la/2ZUSwbr",
-  "https://meli.la/183ngz5",
-  "https://meli.la/2RCDuR8",
-  "https://meli.la/2H537zV",
-  "https://meli.la/1BKDDcC",
-  "https://meli.la/2J6vRa3",
-  "https://meli.la/1GYAYzW",
-  "https://meli.la/2rjfsuK",
-  "https://meli.la/1PZMKBQ",
-  "https://meli.la/2uUUpLM",
-  "https://meli.la/23bRGCY",
-  "https://meli.la/2VydqA4",
-  "https://meli.la/1SEqaTS",
-  "https://meli.la/2xSTpqx",
-  "https://meli.la/1Zv8K3b",
-  "https://meli.la/31GqjZy",
-  "https://meli.la/2SnW6hh",
-  "https://meli.la/2A8HGCm",
-  "https://meli.la/1trF2ZQ",
-  "https://meli.la/27mDC2g",
-  "https://meli.la/1QN1gD3"
- ],
+ "atualizado": "2026-12-16 00:00",
+ "fora": [],
  "itens": [
   {
    "id": "8c9e2a41b1cc",
@@ -605,6 +435,186 @@
    "categoria": "Uso-diario"
   },
   {
+   "id": "3ace83ca042c",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-56035/",
+   "nome": "Capa Oficial Vitória Básica Casal Torcedor 56035",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/3ace83ca042c.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "60a624e2a503",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-sou-mais-vitoria-56132/",
+   "nome": "Capa Oficial Vitória Sou Mais Vitória 56132",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/60a624e2a503.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "e4449dde23ee",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-black-2-55775/",
+   "nome": "Capa Personalizada Vitória Black 2 55775",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/e4449dde23ee.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "41bcc97a31fb",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-pai-e-filho-torcedor-56036/",
+   "nome": "Capa Oficial Vitória pai e filho Torcedor 56036",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/41bcc97a31fb.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "aa9c9b7f5fb0",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-silhueta-mascote-fundo-transparente-56499/",
+   "nome": "Capa Personalizada Vitória Silhueta Mascote Fundo Transparente 56499",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/aa9c9b7f5fb0.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "9cebce64e500",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-transparente-ecv-54232/",
+   "nome": "Capa Personalizada TRANSPARENTE ECV 54232",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/9cebce64e500.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "c245b84eb997",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-009-54220/",
+   "nome": "Capa Personalizada Vitória ECV 009 54220",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/c245b84eb997.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "c41f1feb52c6",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-uniforme-2-55782/",
+   "nome": "Capa Personalizada Vitória Uniforme 2 55782",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/c41f1feb52c6.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "f571a2f547d5",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-camisa-vitoria-2025-56337/",
+   "nome": "Capa Personalizada Camisa Vitória 2025 56337",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/f571a2f547d5.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "9158a723dcf0",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-001-54212/",
+   "nome": "Capa Personalizada Vitória ECV 001 54212",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/9158a723dcf0.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "3da397ba3e02",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-versao-transparente-deus-me-livre-nao-ser-vitoria-56131-08/",
+   "nome": "Capa Personalizada Versão Transparente Deus me livre não ser Vitória 56131-08",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/3da397ba3e02.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "6148b542a47d",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-001-54213/",
+   "nome": "Capa Personalizada Vitória ECV 001 54213",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/6148b542a47d.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "d0c101fb9663",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-008-54219/",
+   "nome": "Capa Personalizada Vitória ECV 008 54219",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/d0c101fb9663.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "f77f66ce90c1",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-rubro-negro-vertical-55778/",
+   "nome": "Capa Personalizada Vitória Rubro Negro Vertical 55778",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/f77f66ce90c1.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "3a8772fefce6",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-pai-e-filho-56133/",
+   "nome": "Capa Oficial Vitória Básica Pai e Filho 56133",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/3a8772fefce6.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "234de417f844",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-006-54217/",
+   "nome": "Capa Personalizada Vitória ECV 006 54217",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/234de417f844.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "310dc80c9b22",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-camisa-10-vermelha-55780/",
+   "nome": "Capa Personalizada Vitória Camisa 10 Vermelha 55780",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/310dc80c9b22.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "7713acc6f16d",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-camisa-10-branca-55779/",
+   "nome": "Capa Personalizada Vitória Camisa 10 Branca 55779",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/7713acc6f16d.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "122c64444d3b",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-sombras-55776/",
+   "nome": "Capa Personalizada Vitória Sombras 55776",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/122c64444d3b.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "059ca2faf9f1",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-003-54214/",
+   "nome": "Capa Personalizada Vitória ECV 003 54214",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/059ca2faf9f1.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
    "id": "1c77507aca47",
    "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-capa-deus-me-livre-nao-ser-vitoria-2-56131/",
    "nome": "Capa Oficial Vitória Deus me Livre 56131",
@@ -619,6 +629,24 @@
    "nome": "Capa Personalizada Vitória Camisa Amarela 56338",
    "preco": "R$ 69,90",
    "foto": "img/achados/b54a97d2df92.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "132d0f3ac4c5",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-pai-e-filho-torcedor-vitoria2-56036-seu-nome/",
+   "nome": "Capa Oficial Vitória pai e filho Torcedor Vitória2 56036 Seu Nome",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/132d0f3ac4c5.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "c0f62cdf0500",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-005-54216/",
+   "nome": "Capa Personalizada Vitória ECV 005 54216",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/c0f62cdf0500.jpg",
    "loja": "Fullphone",
    "categoria": "Fullphone"
   },
@@ -650,6 +678,51 @@
    "categoria": "Fullphone"
   },
   {
+   "id": "795d26fd30db",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-007-54218/",
+   "nome": "Capa Personalizada Vitória ECV 007 54218",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/795d26fd30db.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "8ad1f623e748",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-pai-e-filho-torcedor-vitoria2-56036/",
+   "nome": "Capa Oficial Vitória pai e filho Torcedor Vitória2 56036",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/8ad1f623e748.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "00c0d2c79f41",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-vitoria2-56035/",
+   "nome": "Capa Oficial Vitória Básica Casal Torcedor Vitória2 56035",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/00c0d2c79f41.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "3b0bc89f959f",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-uniforme-55777/",
+   "nome": "Capa Personalizada Vitória Uniforme 55777",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/3b0bc89f959f.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "6f8e17f0ce0b",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-black-1-55774/",
+   "nome": "Capa Personalizada Vitória Black 1 55774",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/6f8e17f0ce0b.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
    "id": "f7b49a887656",
    "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-capa-basica-garras-ecv-56134/",
    "nome": "Capa Oficial Vitória Básica Garras 56135",
@@ -668,11 +741,245 @@
    "categoria": "Fullphone"
   },
   {
+   "id": "9b3460c67d82",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-frases-55781/",
+   "nome": "Capa Personalizada Vitória Frases 55781",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/9b3460c67d82.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "20af8646b7ac",
+   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-004-54215/",
+   "nome": "Capa Personalizada Vitória ECV 004 54215",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/20af8646b7ac.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "7541be12f054",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-pai-e-filho-1-seu-nome/",
+   "nome": "Capa Oficial Vitória Pai e Filho 1 Seu Nome",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/7541be12f054.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "92d1bc0fe3e0",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-pai-e-filho-2-seu-nome/",
+   "nome": "Capa Oficial Vitória Pai e Filho 2 Seu Nome",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/92d1bc0fe3e0.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "c2ed1a3c5d3b",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-frases/",
+   "nome": "Capa Oficial Vitória Frases",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/c2ed1a3c5d3b.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "3153e90a2d64",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-preta-tpu-001/",
+   "nome": "Capa Oficial Vitória Preta TPU 001",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/3153e90a2d64.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "dc3fd33c7bad",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-preta-tpu-002/",
+   "nome": "Capa Oficial Vitória Preta TPU 002",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/dc3fd33c7bad.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "2eb6fbb78e97",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-003/",
+   "nome": "Capa Oficial Vitória 003",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/2eb6fbb78e97.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "78153cfffa1d",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-004/",
+   "nome": "Capa Oficial Vitória 004",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/78153cfffa1d.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "827c5516f5ef",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-005/",
+   "nome": "Capa Oficial Vitória 005",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/827c5516f5ef.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "be2bab0028fe",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-006/",
+   "nome": "Capa Oficial Vitória 006",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/be2bab0028fe.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "566c13814360",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-007/",
+   "nome": "Capa Oficial Vitória 007",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/566c13814360.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "7c859d7a0cc4",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-008/",
+   "nome": "Capa Oficial Vitória 008",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/7c859d7a0cc4.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "f1e88b7784bb",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-black-1/",
+   "nome": "Capa Oficial Vitória Black 1",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/f1e88b7784bb.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "291f6086bdcc",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-black-2/",
+   "nome": "Capa Oficial Vitória Black 2",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/291f6086bdcc.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "68ea110f05f3",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-camisa-10-branca/",
+   "nome": "Capa Oficial Vitória Camisa 10 Branca",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/68ea110f05f3.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "a9759da48a1e",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-escudo-horizontal/",
+   "nome": "Capa Oficial Vitória Escudo Horizontal",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/a9759da48a1e.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "2cd0ec3fc571",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-frases-preta/",
+   "nome": "Capa Oficial Vitória Frases Preta",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/2cd0ec3fc571.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "aea0e5ba4c64",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-sombras/",
+   "nome": "Capa Oficial Vitória Sombras",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/aea0e5ba4c64.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "f6a385259af0",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-vertical/",
+   "nome": "Capa Oficial Vitória Vertical",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/f6a385259af0.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "cd9735504ed5",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-uniforme-2/",
+   "nome": "Capa Oficial Vitória Uniforme 2",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/cd9735504ed5.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "71dce038a41d",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-uniforme/",
+   "nome": "Capa Oficial Vitória Uniforme",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/71dce038a41d.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "53f7af2bab80",
+   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-vermelha/",
+   "nome": "Capa Oficial Vitória Vermelha",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/53f7af2bab80.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
    "id": "8bbc52c7e8f8",
    "link": "https://fullphone.com.br/produtos/adesivo/kit-5-adesivos-dtf-esporte-clube-vitoria/",
    "nome": "Kit Adesivos Vitória",
    "preco": "R$ 20,00",
    "foto": "https://fullphone.com.br/wp-content/uploads/2025/08/kit_5_adesivos_dtf_esporte_clube_vitoria_1_20250828103234_0eaac8a47a0f.webp",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "b6619ba55319",
+   "link": "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-turbo/",
+   "nome": "Power Bank Vitória Turbo",
+   "preco": "R$ 159,00",
+   "foto": "img/achados/b6619ba55319.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "09f82e2ca604",
+   "link": "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-ultraportatil/",
+   "nome": "Power Bank Vitória Ultraportátil",
+   "preco": "R$ 159,00",
+   "foto": "img/achados/09f82e2ca604.jpg",
+   "loja": "Fullphone",
+   "categoria": "Fullphone"
+  },
+  {
+   "id": "bafa222a527c",
+   "link": "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-cabos-integrados/",
+   "nome": "Power Bank Vitória Cabos Integrados",
+   "preco": "R$ 159,00",
+   "foto": "img/achados/bafa222a527c.jpg",
    "loja": "Fullphone",
    "categoria": "Fullphone"
   },
@@ -1262,6 +1569,960 @@
    "categoria": "Colecionador"
   },
   {
+   "id": "c9b4eff09cc8",
+   "link": "https://meli.la/2cenmzX",
+   "nome": "Kit Bebê Vitória 3 Peças Menina Torcida Baby Tamanho M Vermelho",
+   "preco": "R$ 169,90",
+   "foto": "img/achados/c9b4eff09cc8.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Infantil"
+  },
+  {
+   "id": "124ed144db44",
+   "link": "https://meli.la/1a9DK5G",
+   "nome": "Body Vestido Vitória Torcida Baby Com Corações Para Bebês, Branco M Liso",
+   "preco": "R$ 119,90",
+   "foto": "img/achados/124ed144db44.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Infantil"
+  },
+  {
+   "id": "bd83f2d1cbd9",
+   "link": "https://meli.la/1TdjnPb",
+   "nome": "Camisa Vitória Edição Especial Campeão Brasileiro Série B",
+   "preco": "R$ 189,99",
+   "foto": "img/achados/bd83f2d1cbd9.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "170ce8abf319",
+   "link": "https://meli.la/1zm9sk6",
+   "nome": "Camisa Vitória Ba Adulto Camiseta Oficial",
+   "preco": "R$ 77,90",
+   "foto": "img/achados/170ce8abf319.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "8db6db78d5ce",
+   "link": "https://meli.la/1jpacJd",
+   "nome": "Camisa Vitória I Volt 2026/27 Oficial Masculina",
+   "preco": "R$ 177,97",
+   "foto": "img/achados/8db6db78d5ce.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "675499145a6b",
+   "link": "https://meli.la/1kHYZQK",
+   "nome": "Camisa Do Vitória Clássica Masculina Retrômania",
+   "preco": "R$ 189,90",
+   "foto": "img/achados/675499145a6b.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "40cde4a298d6",
+   "link": "https://meli.la/2Mvm3YF",
+   "nome": "Rara Camisa Do Vitória - Especial 115 Anos - 2014/2015 #14",
+   "preco": "R$ 300,70",
+   "foto": "img/achados/40cde4a298d6.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "26c32e64701b",
+   "link": "https://meli.la/1z1iGSL",
+   "nome": "Ônibus Brinquedo Miniatura Fc  Vitória - Usual",
+   "preco": "R$ 95,90",
+   "foto": "img/achados/26c32e64701b.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Colecionador"
+  },
+  {
+   "id": "fbf6888247a9",
+   "link": "https://meli.la/2hiv84h",
+   "nome": "Busão Do Vitória Torcedor Time Rubro Negro Usual Brinquedos",
+   "preco": "R$ 115,99",
+   "foto": "img/achados/fbf6888247a9.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Colecionador"
+  },
+  {
+   "id": "1f7b4c71cb07",
+   "link": "https://meli.la/23k8FC8",
+   "nome": "Body Bebê Rn Vitória Manga Longa Mimos Baby",
+   "preco": "R$ 125,90",
+   "foto": "img/achados/1f7b4c71cb07.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Infantil"
+  },
+  {
+   "id": "e26e7e65d03b",
+   "link": "https://meli.la/2X23sFm",
+   "nome": "Copo Térmico Vitória Da Bahia  Inox Com Abridor - 500ml",
+   "preco": "R$ 149,00",
+   "foto": "img/achados/e26e7e65d03b.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "3808c4a5c716",
+   "link": "https://meli.la/1tQC4Wj",
+   "nome": "Meia Pantufa Bebê Vitória 0 A 3 Meses 100% Algodão Oficial",
+   "preco": "R$ 27,90",
+   "foto": "img/achados/3808c4a5c716.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Infantil"
+  },
+  {
+   "id": "011eb6194301",
+   "link": "https://meli.la/29uuQEh",
+   "nome": "Copo Térmico Futebol Vitória Inox 473ml Tampa",
+   "preco": "R$ 42,90",
+   "foto": "img/achados/011eb6194301.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "7ac8fb1d08f4",
+   "link": "https://meli.la/32mt7Mo",
+   "nome": "Copo Térmico 1,2l Personalizado Vitória + Nome",
+   "preco": "R$ 118,70",
+   "foto": "img/achados/7ac8fb1d08f4.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "e61edb020b13",
+   "link": "https://meli.la/2xrRr8T",
+   "nome": "Copo Térmico 473ml Vitória Com Abridor Presente Dia Dos Pais",
+   "preco": "R$ 59,30",
+   "foto": "img/achados/e61edb020b13.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "3c411a46659f",
+   "link": "https://meli.la/2gVJMy6",
+   "nome": "Kit Churrasco Vitória + Copo Térmico + Tábua 34x24",
+   "preco": "R$ 149,90",
+   "foto": "img/achados/3c411a46659f.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "3363ae52fea5",
+   "link": "https://meli.la/1rbTotA",
+   "nome": "Camisa Torcedor Vitória Bahia Masculina 2026",
+   "preco": "R$ 199,80",
+   "foto": "img/achados/3363ae52fea5.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "4b1e41098908",
+   "link": "https://meli.la/21jLUxT",
+   "nome": "Camisa Vitória Sc Branca 26/27 Torcedor",
+   "preco": "R$ 199,90",
+   "foto": "img/achados/4b1e41098908.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "30da48a19ce7",
+   "link": "https://meli.la/1nytDBc",
+   "nome": "Camisa Vitória Réveillon Torcedor Masculino 2026",
+   "preco": "R$ 229,99",
+   "foto": "img/achados/30da48a19ce7.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "b192c4bf9c57",
+   "link": "https://meli.la/1XLGcX3",
+   "nome": "Camisa Vitoria Home I 2026/27 Torcedor (envio Imediato)",
+   "preco": "R$ 189,89",
+   "foto": "img/achados/b192c4bf9c57.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "04389b68e68c",
+   "link": "https://meli.la/1CgDoCN",
+   "nome": "Camisa Fem Vitória I 2018 S/no Topper Original 4201621-172",
+   "preco": "R$ 191,99",
+   "foto": "img/achados/04389b68e68c.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "5dfc83c5ea7a",
+   "link": "https://meli.la/12rGEg6",
+   "nome": "Camisa Vitória Polo Listrada Adulto Feminina Oficial",
+   "preco": "R$ 78,90",
+   "foto": "img/achados/5dfc83c5ea7a.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "b306bfb32010",
+   "link": "https://meli.la/2DuXBL1",
+   "nome": "Camisa Vitória 25/26 Home Iii Estilo Retrô Modelo Torcedor",
+   "preco": "R$ 173,42",
+   "foto": "img/achados/b306bfb32010.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "9df0b9af5853",
+   "link": "https://meli.la/2ZjKCaG",
+   "nome": "Camiseta Branca Infantil E Adulto Vitória Mineblox",
+   "preco": "R$ 47,97",
+   "foto": "img/achados/9df0b9af5853.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "7050b650116c",
+   "link": "https://meli.la/1Kb8K9M",
+   "nome": "Camisa Vitória Retrô 1990",
+   "preco": "R$ 199,90",
+   "foto": "img/achados/7050b650116c.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "47da4eb78d57",
+   "link": "https://meli.la/312vvRL",
+   "nome": "Relógio De Parede Redondo Vitória",
+   "preco": "R$ 89,99",
+   "foto": "img/achados/47da4eb78d57.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "387c31f4d469",
+   "link": "https://meli.la/1xoZfpm",
+   "nome": "Relógio De Parede Com Borda Silencioso Vitória",
+   "preco": "R$ 89,99",
+   "foto": "img/achados/387c31f4d469.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "f611b7fe4603",
+   "link": "https://meli.la/13L7jij",
+   "nome": "Nova Garrafa Térmica Vitória Prata - 350ml",
+   "preco": "R$ 124,96",
+   "foto": "img/achados/f611b7fe4603.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "cf860d8f43c3",
+   "link": "https://meli.la/1SLbf7z",
+   "nome": "Garrafa Térmica Vitória Gocase Fresh Inox Quente E Frio",
+   "preco": "R$ 160,27",
+   "foto": "img/achados/cf860d8f43c3.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "650c9379d487",
+   "link": "https://meli.la/2Gfsm2M",
+   "nome": "Mini Mochila Escolar + Estojo - Tema Vitória - Lançamento",
+   "preco": "R$ 44,90",
+   "foto": "img/achados/650c9379d487.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Papelaria"
+  },
+  {
+   "id": "eebb37dfffbe",
+   "link": "https://meli.la/2ZdRJHc",
+   "nome": "Garrafa Térmica Vitória 800ml Personalizada Com Nome Inox",
+   "preco": "R$ 87,90",
+   "foto": "img/achados/eebb37dfffbe.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "7749610f71a8",
+   "link": "https://meli.la/2yFRB67",
+   "nome": "Garrafa Térmica Inox 500ml Preta Vitoria",
+   "preco": "R$ 66,90",
+   "foto": "img/achados/7749610f71a8.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "cde848eb3e0e",
+   "link": "https://meli.la/18kv3UW",
+   "nome": "Chinelo Dupelô Masculino Vitória Oficial (camisa 1)",
+   "preco": "R$ 79,90",
+   "foto": "img/achados/cde848eb3e0e.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "9f803a438488",
+   "link": "https://meli.la/2Q8JEmw",
+   "nome": "Boné Vitória  Escudo Bordado Aba Curva Esportivo New Era Vermelho Preto",
+   "preco": "R$ 142,40",
+   "foto": "img/achados/9f803a438488.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "738b1eea9f70",
+   "link": "https://meli.la/1kKJxXT",
+   "nome": "Camisa Vitória Retrô 1990 Feminina",
+   "preco": "R$ 149,41",
+   "foto": "img/achados/738b1eea9f70.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "46f95d71175d",
+   "link": "https://meli.la/1Xd1Fxa",
+   "nome": "Regata Feminina Vitória Time De Futebol Escudo Retrô",
+   "preco": "R$ 78,90",
+   "foto": "img/achados/46f95d71175d.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "9d79f0bea55b",
+   "link": "https://meli.la/1jnEkdc",
+   "nome": "Camisa Futebol Vitória Retrô 1999/2000 Vermelha E Preta",
+   "preco": "R$ 198,93",
+   "foto": "img/achados/9d79f0bea55b.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "31229f86775c",
+   "link": "https://meli.la/1mg14wo",
+   "nome": "Camisa Do Vitória Clássica Licenciada Retrômania Original",
+   "preco": "R$ 189,90",
+   "foto": "img/achados/31229f86775c.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "6c6ac9314d96",
+   "link": "https://meli.la/2dijUQk",
+   "nome": "Camisa Retrô Vitória E.c 1992/93",
+   "preco": "R$ 188,90",
+   "foto": "img/achados/6c6ac9314d96.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "5f4051078d38",
+   "link": "https://meli.la/2zA2bWH",
+   "nome": "Camisa Vitória Classic Vermelha E Preta",
+   "preco": "R$ 136,85",
+   "foto": "img/achados/5f4051078d38.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "e7e1dd6b7c84",
+   "link": "https://meli.la/2nk5Amd",
+   "nome": "Camisa Volt Vitória Ii 2026",
+   "preco": "R$ 353,15",
+   "foto": "img/achados/e7e1dd6b7c84.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "2373c267a9c5",
+   "link": "https://meli.la/1hF3D5J",
+   "nome": "Camisa Vitória Jacquard Preta E Dourada",
+   "preco": "R$ 129,77",
+   "foto": "img/achados/2373c267a9c5.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "2103dbc02026",
+   "link": "https://meli.la/18HsCPB",
+   "nome": "Camisa Vitória Retrô 1980",
+   "preco": "R$ 221,55",
+   "foto": "img/achados/2103dbc02026.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "a6a7bd3ee65d",
+   "link": "https://meli.la/2uKVC8f",
+   "nome": "Escudo Vitória 34x40cm Aço 2mm Parede",
+   "preco": "R$ 284,05",
+   "foto": "img/achados/a6a7bd3ee65d.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Colecionador"
+  },
+  {
+   "id": "80ffc062dd06",
+   "link": "https://meli.la/2wf7GTc",
+   "nome": "Adesivo Escudo Vitória 60x65cm Parede Geladeira Carro",
+   "preco": "R$ 32,90",
+   "foto": "img/achados/80ffc062dd06.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "a3e83d69dfdb",
+   "link": "https://meli.la/1fu4xc8",
+   "nome": "Quadro 120x60 Decorativo Vitória Escudo Bordado Camisa 3 Pçs",
+   "preco": "R$ 64,99",
+   "foto": "img/achados/a3e83d69dfdb.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "0750956bd4f9",
+   "link": "https://meli.la/29b1q18",
+   "nome": "Quadro Vitoria Ba Escudo Listras Madeira Rv C/moldura",
+   "preco": "R$ 89,00",
+   "foto": "img/achados/0750956bd4f9.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "43c143bbe639",
+   "link": "https://meli.la/1J3xxpA",
+   "nome": "Quadro 120x60 Decorativo Vitória Escudo Minimalista 3 Pçs",
+   "preco": "R$ 64,99",
+   "foto": "img/achados/43c143bbe639.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "aa9598b462ab",
+   "link": "https://meli.la/12kx9Ws",
+   "nome": "Placa Decorativa Escudo Ec Vitória Mdf Bmk Art's",
+   "preco": "R$ 99,90",
+   "foto": "img/achados/aa9598b462ab.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "4d1a4daa9085",
+   "link": "https://meli.la/25fKDVa",
+   "nome": "Quadro 120x60 Decorativo Vitória Escudo Geométrico 3 Pçs",
+   "preco": "R$ 64,99",
+   "foto": "img/achados/4d1a4daa9085.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "0bde666304d3",
+   "link": "https://meli.la/2GBR6mX",
+   "nome": "Quadro 120x60 Decorativo Vitória Leão Mascote 3 Pçs",
+   "preco": "R$ 64,99",
+   "foto": "img/achados/0bde666304d3.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "10a993d9daf9",
+   "link": "https://meli.la/2W7L9dA",
+   "nome": "Body Bebê Vitória Rosa Gola Polo Meninas Oficial",
+   "preco": "R$ 95,90",
+   "foto": "img/achados/10a993d9daf9.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Infantil"
+  },
+  {
+   "id": "1e573a1ef637",
+   "link": "https://meli.la/1rcKWWs",
+   "nome": "Copo Térmico Vitória Gluck 591ml Black Com Tampa Oficial",
+   "preco": "R$ 199,29",
+   "foto": "img/achados/1e573a1ef637.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "e8e558b02115",
+   "link": "https://meli.la/2ajKLrN",
+   "nome": "Caneca Personalizada 3d Times Vitoria + Copo Aluminio",
+   "preco": "R$ 132,05",
+   "foto": "img/achados/e8e558b02115.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "8385e8b8b578",
+   "link": "https://meli.la/1m88QuY",
+   "nome": "Tba005 Esporte Clube Vitória Patch Bordado Termo Adesivo",
+   "preco": "R$ 23,90",
+   "foto": "img/achados/8385e8b8b578.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Colecionador"
+  },
+  {
+   "id": "4c4f56e6ae36",
+   "link": "https://meli.la/2WgadjB",
+   "nome": "Adesivo Para Carro Eu Amo Vitória - I Love Vitória",
+   "preco": "R$ 26,01",
+   "foto": "img/achados/4c4f56e6ae36.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "e248ad0320eb",
+   "link": "https://meli.la/2F8cqro",
+   "nome": "Toalha De Banho Praia Vitória Fc Oficial Aveludada Estampada",
+   "preco": "R$ 94,91",
+   "foto": "img/achados/e248ad0320eb.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "edc792199d71",
+   "link": "https://meli.la/2CXP1p8",
+   "nome": "Kit Mochila Vitória Costas Estojo Duplo Esportiva Reforçada",
+   "preco": "R$ 287,26",
+   "foto": "img/achados/edc792199d71.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Papelaria"
+  },
+  {
+   "id": "e65a75b814b9",
+   "link": "https://meli.la/2qtkuCg",
+   "nome": "Toalha de Banho Praia Futebol Piscina Clube Vitória da Bahia",
+   "preco": "R$ 34,00",
+   "foto": "img/achados/e65a75b814b9.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "ba5318115339",
+   "link": "https://meli.la/2osj6T2",
+   "nome": "Boneco Mascote Vitória",
+   "preco": "R$ 66,90",
+   "foto": "img/achados/ba5318115339.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Colecionador"
+  },
+  {
+   "id": "6621a418afe3",
+   "link": "https://meli.la/2YzhtHX",
+   "nome": "Caneca Xícara Clube Vitória Ec Leão Da Barra Torcedor 325ml",
+   "preco": "R$ 40,96",
+   "foto": "img/achados/6621a418afe3.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "0ea81302ac17",
+   "link": "https://meli.la/1a2fFPK",
+   "nome": "Caneca Vitória Leão Da Barra Futebol Torcedor Rubro Negro",
+   "preco": "R$ 32,90",
+   "foto": "img/achados/0ea81302ac17.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "e3a4e44823bb",
+   "link": "https://meli.la/28sJcN9",
+   "nome": "Caneca Vitória Personalizada Com Nome É O Leão",
+   "preco": "R$ 32,90",
+   "foto": "img/achados/e3a4e44823bb.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "c23b3962234d",
+   "link": "https://meli.la/1vD15UX",
+   "nome": "Camisa Polo Vitória Listrada Adulto Estilo Retrô Oficial",
+   "preco": "R$ 78,90",
+   "foto": "img/achados/c23b3962234d.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "f53de850fc19",
+   "link": "https://meli.la/1HgLyNf",
+   "nome": "Mascote Vitória Leão Miniatura Oficial Fut Toy",
+   "preco": "R$ 76,99",
+   "foto": "img/achados/f53de850fc19.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Colecionador"
+  },
+  {
+   "id": "d0b0c129c1c1",
+   "link": "https://meli.la/2KRjwhE",
+   "nome": "Camisa Vitória Branca Volt 2026/2027 Torcedor Oficial",
+   "preco": "R$ 176,99",
+   "foto": "img/achados/d0b0c129c1c1.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "7530f0497706",
+   "link": "https://meli.la/1DJoQb1",
+   "nome": "Camisa Masculina Vitória I 2026 Mod.  Torcedor",
+   "preco": "R$ 189,90",
+   "foto": "img/achados/7530f0497706.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "8c10313e4fc0",
+   "link": "https://meli.la/16j3E5B",
+   "nome": "Camisa Futebol Ec Vitória Retro 99/00 Torcedor Masculina",
+   "preco": "R$ 221,73",
+   "foto": "img/achados/8c10313e4fc0.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "3fa110ddea5a",
+   "link": "https://meli.la/1JTNHGs",
+   "nome": "Camisa Vitória Volt Oficial Torcedor 2026/27 Masculina",
+   "preco": "R$ 179,11",
+   "foto": "img/achados/3fa110ddea5a.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "e1037a23542d",
+   "link": "https://meli.la/13pDpJN",
+   "nome": "Camisa Vitória 25/26 Home Iii Retrô Polo Preta Torcedor",
+   "preco": "R$ 168,00",
+   "foto": "img/achados/e1037a23542d.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "f0ed5859dc7e",
+   "link": "https://meli.la/2VTFu24",
+   "nome": "Camisa Vitória Oficial Volt Torcedor Masculino 26/27",
+   "preco": "R$ 178,95",
+   "foto": "img/achados/f0ed5859dc7e.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "5a1f0c6ac89b",
+   "link": "https://meli.la/16MhLcJ",
+   "nome": "Camisa Vitória 26/27 Home I Tradicional Rubro Negra Torcedor",
+   "preco": "R$ 159,00",
+   "foto": "img/achados/5a1f0c6ac89b.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "82bc8d54a6fa",
+   "link": "https://meli.la/2VKdKoX",
+   "nome": "Camisa Vitória 1990 Retrô Bordada Torcedor Nacional",
+   "preco": "R$ 99,50",
+   "foto": "img/achados/82bc8d54a6fa.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "7effbdfe393a",
+   "link": "https://meli.la/2Tvv8DN",
+   "nome": "Camisa Volt Vitória I 2026",
+   "preco": "R$ 351,55",
+   "foto": "img/achados/7effbdfe393a.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "d3f35116dec4",
+   "link": "https://meli.la/2ybnUZw",
+   "nome": "Toalha De Banho Futebol Estampada Vitória Buettner 2026",
+   "preco": "R$ 108,15",
+   "foto": "img/achados/d3f35116dec4.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "7d89a2d290bc",
+   "link": "https://meli.la/1HQYfsU",
+   "nome": "Mascote Vitória 15cm Action Figure Boneco Colecionável",
+   "preco": "R$ 110,40",
+   "foto": "img/achados/7d89a2d290bc.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Colecionador"
+  },
+  {
+   "id": "119d7952ff4a",
+   "link": "https://meli.la/1tvndc1",
+   "nome": "Bola Futebol Campo Sportcom Vitória Tamanho 5 Vermelha Pvc Vermelho",
+   "preco": "R$ 109,99",
+   "foto": "img/achados/119d7952ff4a.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Colecionador"
+  },
+  {
+   "id": "4e85b5b2153a",
+   "link": "https://meli.la/2YjQV6E",
+   "nome": "Bola De Futebol Allpha Recreativa Vitória",
+   "preco": "R$ 113,90",
+   "foto": "img/achados/4e85b5b2153a.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Colecionador"
+  },
+  {
+   "id": "ad6cacb13670",
+   "link": "https://meli.la/1UWXC9v",
+   "nome": "Conjunto Uniforme Vitória Bebê Infantil Kit Dry Torcida Baby",
+   "preco": "R$ 233,90",
+   "foto": "img/achados/ad6cacb13670.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Infantil"
+  },
+  {
+   "id": "f989929a6c64",
+   "link": "https://meli.la/2vRLNAb",
+   "nome": "Conjunto Infantil Vitória Branco Completo Torcedor Nacional",
+   "preco": "R$ 81,99",
+   "foto": "img/achados/f989929a6c64.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Infantil"
+  },
+  {
+   "id": "fe99d8e3c3d9",
+   "link": "https://meli.la/1pJR3Fw",
+   "nome": "Copo Térmico Personalizado 360 Ec Vitória 473ml",
+   "preco": "R$ 69,90",
+   "foto": "img/achados/fe99d8e3c3d9.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "25e1997f1592",
+   "link": "https://meli.la/1qBHViB",
+   "nome": "Kit Escolar Vitória com Mochila de Costas e Estojo Duplo Vermelho Estampado",
+   "preco": "R$ 283,30",
+   "foto": "img/achados/25e1997f1592.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Infantil"
+  },
+  {
+   "id": "18c5aef01aab",
+   "link": "https://meli.la/2L21vyQ",
+   "nome": "Kit Escolar Vitória Mochila Costas Roda + Estojo",
+   "preco": "R$ 410,78",
+   "foto": "img/achados/18c5aef01aab.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Infantil"
+  },
+  {
+   "id": "81f30287c4a7",
+   "link": "https://meli.la/22icmSw",
+   "nome": "Mochila Oficial Vitória Escudo Bordado Costas Reforçadas",
+   "preco": "R$ 202,25",
+   "foto": "img/achados/81f30287c4a7.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Infantil"
+  },
+  {
+   "id": "1374c7358c2c",
+   "link": "https://meli.la/1QbRWPA",
+   "nome": "Copo Térmico E.c Vitória Lucky Licenciado 591ml Tampa Glück",
+   "preco": "R$ 184,90",
+   "foto": "img/achados/1374c7358c2c.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "71c71fdf4f1f",
+   "link": "https://meli.la/1iE8pZo",
+   "nome": "Copo Do Vitória Térmico Inox Com Tampa Abridor 473ml",
+   "preco": "R$ 55,00",
+   "foto": "img/achados/71c71fdf4f1f.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "21062bcbd135",
+   "link": "https://meli.la/1JeSRFC",
+   "nome": "Copo Térmico Vitória Personalizado Com Nome 500ml Inox",
+   "preco": "R$ 59,90",
+   "foto": "img/achados/21062bcbd135.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Casa"
+  },
+  {
+   "id": "c6ddb7a3a6f6",
+   "link": "https://meli.la/1YuqzmJ",
+   "nome": "Adesivo De Carro Eu Amo Vitória - I Love Vitória",
+   "preco": "R$ 29,99",
+   "foto": "img/achados/c6ddb7a3a6f6.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "09ab3c127c02",
+   "link": "https://meli.la/2wyNF1b",
+   "nome": "Porta Chaves Vitória Ecv Mdf Preto Leão Da Barra Decorativo",
+   "preco": "R$ 24,90",
+   "foto": "img/achados/09ab3c127c02.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "9ef24740e4ad",
+   "link": "https://meli.la/2g8WMWz",
+   "nome": "Bone Vitoria Bord Frontal Ecv Dora U Preto",
+   "preco": "R$ 123,49",
+   "foto": "img/achados/9ef24740e4ad.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "d4be3f21d261",
+   "link": "https://meli.la/2F2ttLn",
+   "nome": "Chuteira De Botinha Society + Meião + Caneleira + Bolsinha",
+   "preco": "R$ 189,90",
+   "foto": "img/achados/d4be3f21d261.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Futebol"
+  },
+  {
+   "id": "f538ef7c1a46",
+   "link": "https://meli.la/2vxVQyA",
+   "nome": "Chuteira Oxn Campo Profissional",
+   "preco": "R$ 111,90",
+   "foto": "img/achados/f538ef7c1a46.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Futebol"
+  },
+  {
+   "id": "b48b78e2dbd9",
+   "link": "https://meli.la/2aKyntQ",
+   "nome": "Bola Campo Penalty Líder Xxvi Grama Natural Oficial Futebol",
+   "preco": "R$ 131,99",
+   "foto": "img/achados/b48b78e2dbd9.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Futebol"
+  },
+  {
+   "id": "cc98daff720f",
+   "link": "https://meli.la/1vPtQJV",
+   "nome": "Camisa Termica Para Jogar Futebol Esportiva Proteção Solar",
+   "preco": "R$ 87,98",
+   "foto": "img/achados/cc98daff720f.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Futebol"
+  },
+  {
+   "id": "96566c33d429",
+   "link": "https://meli.la/1ZsWs2T",
+   "nome": "Calça Legging Selene Peluciada Felpa Térmica Esportiva",
+   "preco": "R$ 102,06",
+   "foto": "img/achados/96566c33d429.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Futebol"
+  },
+  {
+   "id": "742e0f150169",
+   "link": "https://meli.la/2ZUSwbr",
+   "nome": "Mochila Alça Transversal Kvn Esportiva Academia Moto 25 L",
+   "preco": "R$ 144,66",
+   "foto": "img/achados/742e0f150169.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "1d68af116565",
+   "link": "https://meli.la/183ngz5",
+   "nome": "Bolsa Pequena Academia Futebol Esporte Porta Chuteira",
+   "preco": "R$ 32,90",
+   "foto": "img/achados/1d68af116565.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Futebol"
+  },
+  {
+   "id": "8f89f2c84aec",
+   "link": "https://meli.la/2RCDuR8",
+   "nome": "Garrafa Térmica Inox Esportiva Academia Vacuum 800ml",
+   "preco": "R$ 87,14",
+   "foto": "img/achados/8f89f2c84aec.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "5faa280996df",
+   "link": "https://meli.la/2H537zV",
+   "nome": "Kit 50 Chaveiros Troféu Taça Copa Do Mundo Dourada Miniatura",
+   "preco": "R$ 125,90",
+   "foto": "img/achados/5faa280996df.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Futebol"
+  },
+  {
+   "id": "3b8961f66ca3",
+   "link": "https://meli.la/1BKDDcC",
+   "nome": "Álbum Copa Do Mundo Feminina 2019 Completo Figurinhas Colar",
+   "preco": "R$ 610,90",
+   "foto": "img/achados/3b8961f66ca3.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Futebol"
+  },
+  {
+   "id": "5cd391a78584",
+   "link": "https://meli.la/2J6vRa3",
+   "nome": "Relógio Esportivo Hw20 Smartwatch Impermeável",
+   "preco": "R$ 151,16",
+   "foto": "img/achados/5cd391a78584.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "28f6031a2212",
+   "link": "https://meli.la/1GYAYzW",
+   "nome": "Fone De Ouvido Sem Fio Bluetooth Musica Touch Treino Corrida",
+   "preco": "R$ 40,75",
+   "foto": "img/achados/28f6031a2212.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "0f8cbf1b037e",
+   "link": "https://meli.la/2rjfsuK",
+   "nome": "Suporte Universal Celular Articulado Pescoço Ganso Mesa Cama",
+   "preco": "R$ 31,90",
+   "foto": "img/achados/0f8cbf1b037e.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "145d47285993",
+   "link": "https://meli.la/1PZMKBQ",
+   "nome": "Cadeira Gamer Pro Reclinável Giratória Gallant Preto/azul",
+   "preco": "R$ 800,00",
+   "foto": "img/achados/145d47285993.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "38293437efd0",
+   "link": "https://meli.la/2uUUpLM",
+   "nome": "Chuteira Society Penalty Bravo Y 3.0 - Original",
+   "preco": "R$ 179,90",
+   "foto": "img/achados/38293437efd0.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Futebol"
+  },
+  {
+   "id": "a03cb6aa5a24",
+   "link": "https://meli.la/23bRGCY",
+   "nome": "Bola Campo De Futebol Penalty Bravo Oficial + Bomba De Ar",
+   "preco": "R$ 159,90",
+   "foto": "img/achados/a03cb6aa5a24.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Futebol"
+  },
+  {
    "id": "5ffd36b00c58",
    "link": "https://s.shopee.com.br/3B9jWjCXht",
    "nome": "Cabide de Veludo Preto Slim Antideslizante - Kit 5 Unidades",
@@ -1349,6 +2610,96 @@
    "preco": "R$ 25,90",
    "foto": "img/achados/af42124ddcd8.jpg",
    "loja": "Shopee",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "2673addd0172",
+   "link": "https://meli.la/2VydqA4",
+   "nome": "Kit 50 Cabides de Veludo Slim Premium Antideslizante Adulto",
+   "preco": "R$ 89,99",
+   "foto": "img/achados/2673addd0172.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "90c9c1537489",
+   "link": "https://meli.la/1SEqaTS",
+   "nome": "Kit 50 Cabide de Acrílico Transparente Adulto Organizador",
+   "preco": "R$ 59,70",
+   "foto": "img/achados/90c9c1537489.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "0a02a50e6abd",
+   "link": "https://meli.la/2xSTpqx",
+   "nome": "Kit Cabides de Veludo Preto Slim Resistente",
+   "preco": "R$ 52,00",
+   "foto": "img/achados/0a02a50e6abd.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "738989725326",
+   "link": "https://meli.la/1Zv8K3b",
+   "nome": "Kit 21 Cabides Madeira Multiuso Camisas Blusas e Calças",
+   "preco": "R$ 128,99",
+   "foto": "img/achados/738989725326.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "ce94c328ee31",
+   "link": "https://meli.la/31GqjZy",
+   "nome": "Kit 50 Cabides Acrílicos Transparentes Adulto 8mm Fino",
+   "preco": "R$ 99,90",
+   "foto": "img/achados/ce94c328ee31.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "1930712bca1b",
+   "link": "https://meli.la/2SnW6hh",
+   "nome": "Cabide Acrílico Kit 12 Unidades Adulto Resistente Transparente",
+   "preco": "R$ 49,99",
+   "foto": "img/achados/1930712bca1b.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "04ffc7a70bf5",
+   "link": "https://meli.la/2A8HGCm",
+   "nome": "Kit 100 Cabides Veludo Antideslizante Slim Adulto Bege Preto",
+   "preco": "R$ 209,90",
+   "foto": "img/achados/04ffc7a70bf5.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "3f973b373c76",
+   "link": "https://meli.la/1trF2ZQ",
+   "nome": "Cabide Transparente Acrílico Slim 9mm Kit 50 Unidades Forte",
+   "preco": "R$ 135,90",
+   "foto": "img/achados/3f973b373c76.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "fdbcec3fecee",
+   "link": "https://meli.la/27mDC2g",
+   "nome": "Kit 3 Cabides de Madeira Reforçados para Camisas e Calças",
+   "preco": "R$ 22,80",
+   "foto": "img/achados/fdbcec3fecee.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "682235ab887f",
+   "link": "https://meli.la/1QN1gD3",
+   "nome": "Cabide Acrílico Transparente Adulto Reforçado Kit Fábrica",
+   "preco": "R$ 66,40",
+   "foto": "img/achados/682235ab887f.jpg",
+   "loja": "Mercado Livre",
    "categoria": "Uso-diario"
   },
   {
