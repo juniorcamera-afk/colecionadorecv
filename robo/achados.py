@@ -201,6 +201,17 @@ def tirar_logos(itens, minimo=3):
                 it["foto"] = ""
 
 
+# Cupom de 10% da Fullphone (vale só para produtos elegíveis). Vazio = não mostra nada.
+# Se mudar aqui, mude também em docs/achados-vivo.js (CUPOM_FULLPHONE).
+CUPOM_FULLPHONE = ""
+
+
+def selo_cupom(it):
+    if not CUPOM_FULLPHONE or it["loja"] != "Fullphone":
+        return ""
+    return f'<span class="cpm">Cupom <b>{PG.esc(CUPOM_FULLPHONE)}</b>: 10% em produtos elegíveis</span>'
+
+
 def card(it):
     src = it["foto"] if it["foto"].startswith("http") else f'/{it["foto"]}'
     img = f'<img src="{PG.esc(src)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' if it["foto"] else ""
@@ -209,7 +220,7 @@ def card(it):
     return (f'<article class="ac2" data-cat="{PG.esc(it["categoria"])}" data-loja="{PG.esc(it["loja"])}">'
             f'<a href="{PG.esc(it["link"])}" target="_blank" rel="sponsored noopener">'
             f'<div class="ai"><span class="ph">1899</span>{img}<span class="pc">Parceiro</span></div>'
-            f'<div class="at"><small class="lj {cls}">{PG.esc(it["loja"])}</small><h3>{PG.esc(it["nome"])}</h3>{preco}'
+            f'<div class="at"><small class="lj {cls}">{PG.esc(it["loja"])}</small><h3>{PG.esc(it["nome"])}</h3>{preco}{selo_cupom(it)}'
             f'<span class="vb {cls}">{ {"Shopee": "Ver na Shopee", "Mercado Livre": "Ver no Mercado Livre", "Loja parceira": "Ver na loja"}.get(it["loja"], "Ver na " + it["loja"])}</span></div></a></article>')
 
 
@@ -221,7 +232,7 @@ function card(i){var src=/^https?:/.test(i.foto)?i.foto:"/"+i.foto,cls=i.loja===
  bt={"Shopee":"Ver na Shopee","Mercado Livre":"Ver no Mercado Livre","Loja parceira":"Ver na loja"}[i.loja]||("Ver na "+i.loja);
  return '<article class="ac2" data-cat="'+esc(i.categoria)+'" data-loja="'+esc(i.loja)+'"><a href="'+esc(i.link)+'" target="_blank" rel="sponsored noopener"><div class="ai"><span class="ph">1899</span>'+
  (i.foto?'<img src="'+esc(src)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">':"")+'<span class="pc">Parceiro</span></div><div class="at"><small class="lj '+cls+'">'+esc(i.loja)+'</small><h3>'+esc(i.nome)+'</h3>'+
- (i.preco?'<b class="ap">'+esc(i.preco)+'</b>':"")+'<span class="vb '+cls+'">'+esc(bt)+'</span></div></a></article>'}
+ (i.preco?'<b class="ap">'+esc(i.preco)+'</b>':"")+(window.seloCupom?seloCupom(i):"")+'<span class="vb '+cls+'">'+esc(bt)+'</span></div></a></article>'}
 function chips(L){var cats={},lojas={};L.forEach(function(i){if(i.categoria)cats[i.categoria]=(cats[i.categoria]||0)+1;lojas[i.loja]=1});
  var h='<button class="ch on" type="button" aria-pressed="true" data-g="cat" data-f=""><b>Tudo</b><small>'+L.length+'</small></button>';
  Object.keys(cats).sort().forEach(function(c){h+='<button class="ch" type="button" aria-pressed="false" data-g="cat" data-f="'+esc(c)+'"><b>'+esc(c)+'</b><small>'+cats[c]+'</small></button>'});

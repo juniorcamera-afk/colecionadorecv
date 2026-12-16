@@ -32,6 +32,13 @@
     var v = p.indexOf(",") > -1 ? parseFloat(p.replace(/\./g, "").replace(",", ".")) : parseFloat(p);
     return isNaN(v) ? p : v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" }).replace(/ /g, " ");
   }
+  // Cupom de 10% da Fullphone (vale só para produtos elegíveis). Vazio = não mostra nada.
+  var CUPOM_FULLPHONE = "";
+  window.seloCupom = function (i) {
+    if (!CUPOM_FULLPHONE || !i || i.loja !== "Fullphone") return "";
+    var c = String(CUPOM_FULLPHONE).replace(/[&<>"']/g, "");
+    return '<span class="cpm">Cupom <b>' + c + '</b>: 10% em produtos elegíveis</span>';
+  };
   function cap(t) { t = (t || "").trim().toLowerCase(); return t ? t.charAt(0).toUpperCase() + t.slice(1) : ""; }
   window.carregarAchados = function () {
     var base = { itens: [], fora: [] };

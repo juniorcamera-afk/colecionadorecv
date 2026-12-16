@@ -144,7 +144,7 @@ nav.fix{position:sticky;top:0;z-index:30}
 @media(max-width:600px){.axs{grid-auto-columns:62%}}
 .card.achc{background:#111;color:#fff;border:1px solid rgba(255,31,61,.35)}
 .card.achc .im{background:#fff;aspect-ratio:1}.card.achc .im img{object-fit:contain}
-.card.achc .cb{padding:12px 12px 14px}.card.achc .cb h3{color:#fff}.card.achc .cb p{color:#bbb}
+.card.achc .cb{padding:12px 12px 14px}.card.achc .cpm{display:block;margin-top:8px;padding:6px 8px;border:1px dashed #ffcf33;color:#ffcf33;font:600 12px/1.3 Oswald,sans-serif;letter-spacing:.04em}.card.achc .cpm b{color:#fff}.card.achc .cb h3{color:#fff}.card.achc .cb p{color:#bbb}
 .card.achc .pc{position:absolute;z-index:2;left:10px;top:10px;background:#0b0b0b;color:#fff;font:600 11px Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:5px 9px}
 .card.achc .ir{display:flex;align-items:center;justify-content:center;gap:8px;height:40px;margin-top:10px;background:#ee4d2d;color:#fff;font:600 13px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase}
 .card.achc .ir::after{content:"→"}.card.achc .ir.fp{background:#dc0f2c}
@@ -453,7 +453,7 @@ const fix=root=>root.querySelectorAll(".im img").forEach(i=>i.addEventListener("
 let ACH=[];
 const acard=i=>{const src=/^https?:/.test(i.foto)?i.foto:"/"+i.foto,sp=i.loja==="Shopee";
   return `<a class="card achc" href="${esc(i.link)}" target="_blank" rel="sponsored noopener"><div class="im"><div class="ph"><span>1899</span></div>${i.foto?`<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:""}<span class="pc">Parceiro</span>${i.preco?`<span class="pr">${esc(i.preco)}</span>`:""}</div>
-   <div class="cb"><h3>${esc(i.nome)}</h3><p>${esc(i.loja)} · Achados do Leão</p><span class="ir${sp?"":" fp"}">${sp?"Ver na Shopee":"Ver na "+esc(i.loja)}</span></div></a>`};
+   <div class="cb"><h3>${esc(i.nome)}</h3><p>${esc(i.loja)} · Achados do Leão</p>${window.seloCupom?seloCupom(i):""}<span class="ir${sp?"":" fp"}">${sp?"Ver na Shopee":"Ver na "+esc(i.loja)}</span></div></a>`};
 (window.carregarAchados?carregarAchados():Promise.resolve([])).then(L=>{
   L=L||[];if(!L.length)return;
   const dia=new Date().toISOString().slice(0,10),h=t=>[...(dia+t)].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);

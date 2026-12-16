@@ -153,6 +153,7 @@ button{font:inherit;color:inherit}
 .at h3{margin:0;font:600 17px/1.22 Oswald,sans-serif;text-transform:uppercase;color:#fff;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .ap{font:400 26px/1 Anton,sans-serif;color:#fff;margin-top:auto;padding-top:6px}
 .vb{display:flex;align-items:center;justify-content:center;gap:8px;height:42px;margin-top:10px;background:var(--red);color:#fff;font:600 13.5px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;transition:filter .2s}
+.cpm{display:block;margin-top:8px;padding:6px 8px;border:1px dashed #ffcf33;color:#ffcf33;font:600 12px/1.3 Oswald,sans-serif;letter-spacing:.04em}.cpm b{color:#fff}
 .vb::after{content:"→"}.ac2:hover .vb{filter:brightness(1.12)}
 .vb.sh{background:#ee4d2d}.vb.ml{background:#ffe600;color:#2d3277}
 .avp{margin:34px 0 0;color:var(--mut);font-size:13px;text-align:center}.avp a{text-decoration:underline}
