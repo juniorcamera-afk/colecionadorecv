@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16 00:00",
+ "atualizado": "2026-12-16 01:00",
  "fora": [],
  "itens": [
   {
@@ -2710,6 +2710,42 @@
    "foto": "img/achados/9a16c91d89ce.jpg",
    "loja": "Shopee",
    "categoria": "Casa"
+  },
+  {
+   "id": "51807dcb825a",
+   "link": "https://s.shopee.com.br/20xpXwyVws",
+   "nome": "Bandeira Esporte Clube Vitória Tecido Oxford",
+   "preco": "R$ 35,35",
+   "foto": "img/achados/51807dcb825a.jpg",
+   "loja": "Shopee",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "aafc4b5a0507",
+   "link": "https://s.shopee.com.br/2BHFkFxsbv",
+   "nome": "Copo Térmico Esporte Clube Vitória 473ML com Tampa e Abridor em Aço Inoxidável",
+   "preco": "R$ 27,98",
+   "foto": "img/achados/aafc4b5a0507.jpg",
+   "loja": "Shopee",
+   "categoria": "Casa"
+  },
+  {
+   "id": "6c1fc1783530",
+   "link": "https://s.shopee.com.br/8Krt5aaP68",
+   "nome": "Kit Chaveiro EC Vitória Lembrancinha",
+   "preco": "R$ 14,99",
+   "foto": "img/achados/6c1fc1783530.jpg",
+   "loja": "Shopee",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "8e15a3bfd03b",
+   "link": "https://s.shopee.com.br/8VBJHtZllB",
+   "nome": "Bola Esporte Clube Vitória Campo Oficial 5 Licenciada",
+   "preco": "R$ 78,90",
+   "foto": "img/achados/8e15a3bfd03b.jpg",
+   "loja": "Shopee",
+   "categoria": "Futebol"
   }
  ]
 }
