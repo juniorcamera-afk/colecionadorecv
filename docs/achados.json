@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17 00:40",
+ "atualizado": "2026-12-17 01:01",
  "fora": [
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-56035/",
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-sou-mais-vitoria-56132/",
@@ -35,7 +35,22 @@
   "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-frases/",
   "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-preta-tpu-001/",
   "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-preta-tpu-002/",
-  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-003/"
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-003/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-004/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-005/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-006/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-007/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-008/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-black-1/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-black-2/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-camisa-10-branca/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-escudo-horizontal/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-frases-preta/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-sombras/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-vertical/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-uniforme-2/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-uniforme/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-vermelha/"
  ],
  "itens": [
   {
@@ -530,141 +545,6 @@
    "nome": "Capa Oficial Vitória Básica Vermelha 56136",
    "preco": "R$ 69,90",
    "foto": "img/achados/07d38eebb8d6.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "78153cfffa1d",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-004/",
-   "nome": "Capa Oficial Vitória 004",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/78153cfffa1d.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "827c5516f5ef",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-005/",
-   "nome": "Capa Oficial Vitória 005",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/827c5516f5ef.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "be2bab0028fe",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-006/",
-   "nome": "Capa Oficial Vitória 006",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/be2bab0028fe.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "566c13814360",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-007/",
-   "nome": "Capa Oficial Vitória 007",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/566c13814360.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "7c859d7a0cc4",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-008/",
-   "nome": "Capa Oficial Vitória 008",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/7c859d7a0cc4.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "f1e88b7784bb",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-black-1/",
-   "nome": "Capa Oficial Vitória Black 1",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/f1e88b7784bb.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "291f6086bdcc",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-black-2/",
-   "nome": "Capa Oficial Vitória Black 2",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/291f6086bdcc.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "68ea110f05f3",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-camisa-10-branca/",
-   "nome": "Capa Oficial Vitória Camisa 10 Branca",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/68ea110f05f3.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "a9759da48a1e",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-escudo-horizontal/",
-   "nome": "Capa Oficial Vitória Escudo Horizontal",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/a9759da48a1e.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "2cd0ec3fc571",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-frases-preta/",
-   "nome": "Capa Oficial Vitória Frases Preta",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/2cd0ec3fc571.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "aea0e5ba4c64",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-sombras/",
-   "nome": "Capa Oficial Vitória Sombras",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/aea0e5ba4c64.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "f6a385259af0",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-vertical/",
-   "nome": "Capa Oficial Vitória Vertical",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/f6a385259af0.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "cd9735504ed5",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-uniforme-2/",
-   "nome": "Capa Oficial Vitória Uniforme 2",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/cd9735504ed5.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "71dce038a41d",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-uniforme/",
-   "nome": "Capa Oficial Vitória Uniforme",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/71dce038a41d.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "53f7af2bab80",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-vermelha/",
-   "nome": "Capa Oficial Vitória Vermelha",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/53f7af2bab80.jpg",
    "loja": "Fullphone",
    "categoria": "Fullphone"
   },
