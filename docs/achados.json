@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17 00:20",
+ "atualizado": "2026-12-17 00:30",
  "fora": [
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-56035/",
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-sou-mais-vitoria-56132/",
@@ -12,7 +12,17 @@
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-camisa-vitoria-2025-56337/",
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-001-54212/",
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-versao-transparente-deus-me-livre-nao-ser-vitoria-56131-08/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-001-54213/"
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-001-54213/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-008-54219/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-rubro-negro-vertical-55778/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-pai-e-filho-56133/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-006-54217/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-camisa-10-vermelha-55780/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-camisa-10-branca-55779/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-sombras-55776/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-003-54214/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-pai-e-filho-torcedor-vitoria2-56036-seu-nome/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-005-54216/"
  ],
  "itens": [
   {
@@ -448,78 +458,6 @@
    "categoria": "Uso-diario"
   },
   {
-   "id": "d0c101fb9663",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-008-54219/",
-   "nome": "Capa Personalizada Vitória ECV 008 54219",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/d0c101fb9663.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "f77f66ce90c1",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-rubro-negro-vertical-55778/",
-   "nome": "Capa Personalizada Vitória Rubro Negro Vertical 55778",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/f77f66ce90c1.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "3a8772fefce6",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-pai-e-filho-56133/",
-   "nome": "Capa Oficial Vitória Básica Pai e Filho 56133",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/3a8772fefce6.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "234de417f844",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-006-54217/",
-   "nome": "Capa Personalizada Vitória ECV 006 54217",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/234de417f844.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "310dc80c9b22",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-camisa-10-vermelha-55780/",
-   "nome": "Capa Personalizada Vitória Camisa 10 Vermelha 55780",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/310dc80c9b22.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "7713acc6f16d",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-camisa-10-branca-55779/",
-   "nome": "Capa Personalizada Vitória Camisa 10 Branca 55779",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/7713acc6f16d.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "122c64444d3b",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-sombras-55776/",
-   "nome": "Capa Personalizada Vitória Sombras 55776",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/122c64444d3b.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "059ca2faf9f1",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-003-54214/",
-   "nome": "Capa Personalizada Vitória ECV 003 54214",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/059ca2faf9f1.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
    "id": "1c77507aca47",
    "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-capa-deus-me-livre-nao-ser-vitoria-2-56131/",
    "nome": "Capa Oficial Vitória Deus me Livre 56131",
@@ -534,24 +472,6 @@
    "nome": "Capa Personalizada Vitória Camisa Amarela 56338",
    "preco": "R$ 69,90",
    "foto": "img/achados/b54a97d2df92.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "132d0f3ac4c5",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-pai-e-filho-torcedor-vitoria2-56036-seu-nome/",
-   "nome": "Capa Oficial Vitória pai e filho Torcedor Vitória2 56036 Seu Nome",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/132d0f3ac4c5.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "c0f62cdf0500",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-005-54216/",
-   "nome": "Capa Personalizada Vitória ECV 005 54216",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/c0f62cdf0500.jpg",
    "loja": "Fullphone",
    "categoria": "Fullphone"
   },
