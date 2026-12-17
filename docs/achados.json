@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17 10:40",
+ "atualizado": "2026-12-17 18:50",
  "fora": [
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-56035/",
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-sou-mais-vitoria-56132/",
@@ -2314,6 +2314,60 @@
    "foto": "img/achados/8e15a3bfd03b.jpg",
    "loja": "Shopee",
    "categoria": "Futebol"
+  },
+  {
+   "id": "9fc7d60a2a2b",
+   "link": "https://meli.la/1RC4yhW",
+   "nome": "Camisa Jogo Volt Vitória Branca 2025 L.aucélio 47 M",
+   "preco": "R$ 499,90",
+   "foto": "img/achados/9fc7d60a2a2b.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Camisas"
+  },
+  {
+   "id": "fc0380b83f21",
+   "link": "https://meli.la/1iaHFAK",
+   "nome": "Bandeira Vitória Oficial Dupla Face - 256cm X 180cm",
+   "preco": "R$ 399,00",
+   "foto": "img/achados/fc0380b83f21.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "aed1c9b6ebca",
+   "link": "https://meli.la/2zcV2Kt",
+   "nome": "Bandeira Do Esporte Clube Vitória 4p (2,56 X 1,80) Oficial",
+   "preco": "R$ 380,00",
+   "foto": "img/achados/aed1c9b6ebca.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "9c2949a53c54",
+   "link": "https://meli.la/2KFBGK5",
+   "nome": "Bandeira Vitória Da Bahia Oficial Dupla Face - 220cm X 150cm",
+   "preco": "R$ 369,00",
+   "foto": "img/achados/9c2949a53c54.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Acessórios"
+  },
+  {
+   "id": "9ebb3ff5cc6b",
+   "link": "https://meli.la/2kn3AUA",
+   "nome": "Mochila Esportiva Bolso Térmico E. C. Vitória Bahia 22120",
+   "preco": "R$ 218,50",
+   "foto": "img/achados/9ebb3ff5cc6b.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
+  },
+  {
+   "id": "63f6b8f3ecfc",
+   "link": "https://meli.la/1fnSKF7",
+   "nome": "Tênis Vitória Volt Branco Masculino Licenciado",
+   "preco": "R$ 147,90",
+   "foto": "img/achados/63f6b8f3ecfc.jpg",
+   "loja": "Mercado Livre",
+   "categoria": "Uso-diario"
   }
  ]
 }
