@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17 00:30",
+ "atualizado": "2026-12-17 00:40",
  "fora": [
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-56035/",
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-sou-mais-vitoria-56132/",
@@ -22,7 +22,20 @@
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-sombras-55776/",
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-003-54214/",
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-pai-e-filho-torcedor-vitoria2-56036-seu-nome/",
-  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-005-54216/"
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-005-54216/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-007-54218/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-pai-e-filho-torcedor-vitoria2-56036/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-vitoria2-56035/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-uniforme-55777/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-black-1-55774/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-frases-55781/",
+  "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-004-54215/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-pai-e-filho-1-seu-nome/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-pai-e-filho-2-seu-nome/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-frases/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-preta-tpu-001/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-preta-tpu-002/",
+  "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-003/"
  ],
  "itens": [
   {
@@ -503,51 +516,6 @@
    "categoria": "Fullphone"
   },
   {
-   "id": "795d26fd30db",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-007-54218/",
-   "nome": "Capa Personalizada Vitória ECV 007 54218",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/795d26fd30db.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "8ad1f623e748",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-pai-e-filho-torcedor-vitoria2-56036/",
-   "nome": "Capa Oficial Vitória pai e filho Torcedor Vitória2 56036",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/8ad1f623e748.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "00c0d2c79f41",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-vitoria2-56035/",
-   "nome": "Capa Oficial Vitória Básica Casal Torcedor Vitória2 56035",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/00c0d2c79f41.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "3b0bc89f959f",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-uniforme-55777/",
-   "nome": "Capa Personalizada Vitória Uniforme 55777",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/3b0bc89f959f.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "6f8e17f0ce0b",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-black-1-55774/",
-   "nome": "Capa Personalizada Vitória Black 1 55774",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/6f8e17f0ce0b.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
    "id": "f7b49a887656",
    "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-capa-basica-garras-ecv-56134/",
    "nome": "Capa Oficial Vitória Básica Garras 56135",
@@ -562,78 +530,6 @@
    "nome": "Capa Oficial Vitória Básica Vermelha 56136",
    "preco": "R$ 69,90",
    "foto": "img/achados/07d38eebb8d6.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "9b3460c67d82",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-frases-55781/",
-   "nome": "Capa Personalizada Vitória Frases 55781",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/9b3460c67d82.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "20af8646b7ac",
-   "link": "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-personalizada-vitoria-ecv-004-54215/",
-   "nome": "Capa Personalizada Vitória ECV 004 54215",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/20af8646b7ac.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "7541be12f054",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-pai-e-filho-1-seu-nome/",
-   "nome": "Capa Oficial Vitória Pai e Filho 1 Seu Nome",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/7541be12f054.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "92d1bc0fe3e0",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-pai-e-filho-2-seu-nome/",
-   "nome": "Capa Oficial Vitória Pai e Filho 2 Seu Nome",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/92d1bc0fe3e0.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "c2ed1a3c5d3b",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-frases/",
-   "nome": "Capa Oficial Vitória Frases",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/c2ed1a3c5d3b.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "3153e90a2d64",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-preta-tpu-001/",
-   "nome": "Capa Oficial Vitória Preta TPU 001",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/3153e90a2d64.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "dc3fd33c7bad",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-preta-tpu-002/",
-   "nome": "Capa Oficial Vitória Preta TPU 002",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/dc3fd33c7bad.jpg",
-   "loja": "Fullphone",
-   "categoria": "Fullphone"
-  },
-  {
-   "id": "2eb6fbb78e97",
-   "link": "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-003/",
-   "nome": "Capa Oficial Vitória 003",
-   "preco": "R$ 69,90",
-   "foto": "img/achados/2eb6fbb78e97.jpg",
    "loja": "Fullphone",
    "categoria": "Fullphone"
   },
