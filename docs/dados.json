@@ -1,5 +1,5 @@
 {
- "atualizado_em": "17/12/2026 às 23:58",
+ "atualizado_em": "18/12/2026 às 00:17",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 12,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 20,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "BK Camisas",
@@ -128,15 +128,15 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "17/12/2026 23:58"
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 54,
-   "ultima_leitura": "17/12/2026 23:58"
+   "qtd": 65,
+   "ultima_leitura": "18/12/2026 00:17"
   },
   {
    "nome": "Mercado Livre",
@@ -151,8 +151,8 @@
  "buscador_uso": {
   "mes": "2026-12",
   "creditos": 606,
-  "dia": "2026-12-17",
-  "inicio_dia": 592
+  "dia": "2026-12-18",
+  "inicio_dia": 606
  },
  "anuncios": [
   {
@@ -169,7 +169,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 278.79,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "512f487219"
   },
   {
@@ -186,7 +186,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 424.99,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "beeb9a8a56"
   },
   {
@@ -203,7 +203,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 297.49,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "bf8926c996"
   },
   {
@@ -220,7 +220,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 251.59,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "0f3a6357b4"
   },
   {
@@ -237,7 +237,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 339.99,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "0be9dcbb86"
   },
   {
@@ -253,7 +253,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "ef5efb820e"
   },
   {
@@ -269,7 +269,7 @@
    "tipo": "Jogador",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "993f1b9666"
   },
   {
@@ -285,7 +285,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "9d898d8e22"
   },
   {
@@ -302,7 +302,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 289.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "d0a843e8a6"
   },
   {
@@ -318,7 +318,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "fddad6d874"
   },
   {
@@ -334,7 +334,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "2bc0b4da75"
   },
   {
@@ -350,7 +350,7 @@
    "tipo": "Treino",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "8158c7cd51"
   },
   {
@@ -366,7 +366,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "be07ab9e70"
   },
   {
@@ -382,7 +382,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "8a1e8881cc"
   },
   {
@@ -398,7 +398,7 @@
    "tipo": "Jogador",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "6723c4be31"
   },
   {
@@ -414,7 +414,7 @@
    "tipo": "Retrô",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "b10f12bad8"
   },
   {
@@ -430,24 +430,8 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "7109af2f8e"
-  },
-  {
-   "titulo": "Vitória 2025 Segunda Camisa Tam M N 22 L. Braga.",
-   "loja": "Brechó do Futebol",
-   "url": "https://brechodofutebol.com/products/vitoria-2025-segunda-camisa-tam-m-n-22-l-braga",
-   "preco": 295.0,
-   "preco_de": null,
-   "foto": "https://cdn.shopify.com/s/files/1/0940/8269/5487/files/IMG_4601-Photoroom.jpg?v=1785606207",
-   "disponivel": true,
-   "ano": 2025,
-   "tamanho": "M",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
-   "pid": "b2e4ba80f6"
   },
   {
    "titulo": "Vitória 2025 Segunda Camisa Tam M N 50 Paulo.",
@@ -462,7 +446,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "f48f8fe788"
   },
   {
@@ -478,7 +462,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "d27c177f7b"
   },
   {
@@ -494,7 +478,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "34aa32619c"
   },
   {
@@ -510,7 +494,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "76cbe5ebdd"
   },
   {
@@ -526,7 +510,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "4611a8bc11"
   },
   {
@@ -542,7 +526,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "88cf8d8a91"
   },
   {
@@ -558,7 +542,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "abcf0178c3"
   },
   {
@@ -574,7 +558,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "3021f1c285"
   },
   {
@@ -590,7 +574,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "5e8beaea01"
   },
   {
@@ -606,7 +590,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "a74c0249e3"
   },
   {
@@ -622,7 +606,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "37d70cac76"
   },
   {
@@ -638,7 +622,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "0bce451758"
   },
   {
@@ -654,7 +638,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "4671c08b64"
   },
   {
@@ -670,7 +654,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "43f0330de9"
   },
   {
@@ -686,7 +670,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "6b1feedead"
   },
   {
@@ -702,7 +686,7 @@
    "tipo": "Treino",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "d8e0c0266c"
   },
   {
@@ -718,7 +702,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "3a5631441f"
   },
   {
@@ -734,7 +718,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "0395fd1814"
   },
   {
@@ -751,7 +735,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 107.07,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "032df8d5e9"
   },
   {
@@ -768,7 +752,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "preco_anterior": 263.92,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "f4f20214a8"
   },
   {
@@ -784,7 +768,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "669f801911"
   },
   {
@@ -800,7 +784,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "8d58015179"
   },
   {
@@ -816,7 +800,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "1a23fd9fd2"
   },
   {
@@ -832,7 +816,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "d5ae448707"
   },
   {
@@ -848,7 +832,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "ffa1bc91ae"
   },
   {
@@ -864,7 +848,7 @@
    "tipo": "Jogador",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "bba5093f51"
   },
   {
@@ -880,7 +864,7 @@
    "tipo": "Jogador",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "f616eb4719"
   },
   {
@@ -896,7 +880,7 @@
    "tipo": "Usada em jogo",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "cfea76b928"
   },
   {
@@ -912,7 +896,7 @@
    "tipo": "Jogador",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "c585c6b6d7"
   },
   {
@@ -928,7 +912,7 @@
    "tipo": "Jogador",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "0fa2d25066"
   },
   {
@@ -944,7 +928,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "113ae2557f"
   },
   {
@@ -960,7 +944,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "c748891309"
   },
   {
@@ -978,7 +962,7 @@
    "local": "Salvador, São Rafael",
    "desde": "2026-11-30",
    "preco_anterior": 150.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "7e4515a06b"
   },
   {
@@ -995,7 +979,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "6d125ae286"
   },
   {
@@ -1013,7 +997,7 @@
    "desde": "2026-11-30",
    "visto_em": "2026-12-15",
    "preco_tentativas_jina_dia": "2026-12-18",
-   "preco_tentativas_jina": 1,
+   "preco_tentativas_jina": 2,
    "preco_dias_jina": 4,
    "foto_tentativas_jina_dia": "2026-12-18",
    "foto_tentativas_jina": 0,
@@ -1034,7 +1018,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Monumento",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "884f758346"
   },
   {
@@ -1051,7 +1035,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "984bd4b026"
   },
   {
@@ -1069,7 +1053,7 @@
    "desde": "2026-11-30",
    "visto_em": "2026-12-15",
    "preco_tentativas_jina_dia": "2026-12-18",
-   "preco_tentativas_jina": 1,
+   "preco_tentativas_jina": 2,
    "preco_dias_jina": 4,
    "foto_tentativas_jina_dia": "2026-12-18",
    "foto_tentativas_jina": 0,
@@ -1123,7 +1107,7 @@
    "origem": "buscador",
    "local": "Salvador, Vila Laura",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "0cd735d50f"
   },
   {
@@ -1159,7 +1143,7 @@
    "local": "Ribeirão Preto, Centro",
    "desde": "2026-12-01",
    "preco_anterior": 400.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "6796fd8d8c"
   },
   {
@@ -1197,23 +1181,6 @@
    "pid": "f119112fae"
   },
   {
-   "titulo": "Camisa vitória rubro 2026",
-   "loja": "OLX",
-   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-rubro-2026-1515633000",
-   "preco": 147.0,
-   "preco_de": null,
-   "foto": "https://img.olx.com.br/thumbs700x500/94/945668662896394.webp",
-   "disponivel": true,
-   "ano": 2026,
-   "tamanho": "",
-   "tipo": "",
-   "origem": "buscador",
-   "local": "Salvador, Tancredo Neves",
-   "desde": "2026-12-01",
-   "visto_em": "2026-12-03",
-   "pid": "d0f2af0293"
-  },
-  {
    "titulo": "Camisa oficial do vitória GG 2026",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-oficial-do-vitoria-gg-2026-1524664664",
@@ -1228,7 +1195,7 @@
    "local": "Salvador, Acupe de Brotas",
    "desde": "2026-12-01",
    "preco_anterior": 250.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "25aaa141e3"
   },
   {
@@ -1246,7 +1213,7 @@
    "local": "São Paulo, Brooklin Paulista",
    "desde": "2026-12-01",
    "preco_anterior": 399.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "123f2fd92a"
   },
   {
@@ -1264,7 +1231,7 @@
    "local": "Camaçari, Busca Vida (Abrantes)",
    "desde": "2026-12-01",
    "preco_anterior": 120.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "a0adf50ea1"
   },
   {
@@ -1281,7 +1248,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "fe5be2d03a"
   },
   {
@@ -1298,7 +1265,7 @@
    "origem": "buscador",
    "local": "Juazeiro, Maringá",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "e5aa5466f4"
   },
   {
@@ -1316,7 +1283,7 @@
    "local": "São Paulo, Vila Joaniza",
    "desde": "2026-12-01",
    "preco_anterior": 149.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "39e92c2ab9"
   },
   {
@@ -1419,7 +1386,7 @@
    "local": "Salvador, Monte Serrat",
    "desde": "2026-12-01",
    "preco_anterior": 100.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "4178856de2"
   },
   {
@@ -1436,7 +1403,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "52edcf96d8"
   },
   {
@@ -1471,7 +1438,7 @@
    "local": "",
    "desde": "2026-12-01",
    "preco_anterior": 200.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "47208e4bb7"
   },
   {
@@ -1489,25 +1456,8 @@
    "local": "Salvador, Engenho Velho de Brotas",
    "desde": "2026-12-01",
    "preco_anterior": 140.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "c1d897b74c"
-  },
-  {
-   "titulo": "Camisa do Vitória 2024 Volt Third",
-   "loja": "OLX",
-   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/roupas/camisa-do-vitoria-2024-volt-third-1548685288",
-   "preco": 80.0,
-   "preco_de": null,
-   "foto": "https://img.olx.com.br/thumbs700x500/16/168685457815750.webp",
-   "disponivel": true,
-   "ano": 2024,
-   "tamanho": "",
-   "tipo": "",
-   "origem": "buscador",
-   "local": "São Caetano do Sul, Nova Gerty",
-   "desde": "2026-12-01",
-   "visto_em": "2026-12-03",
-   "pid": "31ee971e8b"
   },
   {
    "titulo": "Camisa Do Vitoria II 2026",
@@ -1524,7 +1474,7 @@
    "local": "Salvador, Cabula",
    "desde": "2026-12-01",
    "preco_anterior": 180.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "d7e573521a"
   },
   {
@@ -1542,7 +1492,7 @@
    "local": "São Paulo, Vila Fernandes",
    "desde": "2026-12-01",
    "preco_anterior": 99.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "1276ab9f5f"
   },
   {
@@ -1560,7 +1510,7 @@
    "local": "Salvador, Lobato",
    "desde": "2026-12-01",
    "preco_anterior": 32.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "b5862d4cc4"
   },
   {
@@ -1577,7 +1527,7 @@
    "origem": "buscador",
    "local": "Abreu e Lima, Caetés III",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "07343ea34a"
   },
   {
@@ -1594,7 +1544,7 @@
    "origem": "buscador",
    "local": "Fortaleza, Messejana",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "a6bd8fc8d7"
   },
   {
@@ -1611,7 +1561,7 @@
    "origem": "buscador",
    "local": "Salvador, Brotas",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "38390a354e"
   },
   {
@@ -1628,7 +1578,7 @@
    "origem": "buscador",
    "local": "Salvador, Sete de Abril",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "a4478dcae6"
   },
   {
@@ -1645,7 +1595,7 @@
    "origem": "buscador",
    "local": "Salvador, Cabula",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "8772f0c1b9"
   },
   {
@@ -1662,7 +1612,7 @@
    "origem": "buscador",
    "local": "Salvador, Campinas de Pirajá",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "0233323c1a"
   },
   {
@@ -1679,7 +1629,7 @@
    "origem": "buscador",
    "local": "Salvador, Trobogy",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "dd3db1327f"
   },
   {
@@ -1699,23 +1649,6 @@
    "preco_anterior": 130.0,
    "visto_em": "2026-12-13",
    "pid": "dbe578f585"
-  },
-  {
-   "titulo": "Camisa Vitória Volt 2023 III Doação de Órgãos - Tamanho GG",
-   "loja": "OLX",
-   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-volt-2023-iii-doacao-de-orgaos-tamanho-gg-1552166764",
-   "preco": 180.0,
-   "preco_de": null,
-   "foto": "https://img.olx.com.br/thumbs700x500/69/695680227978855.webp",
-   "disponivel": true,
-   "ano": 2023,
-   "tamanho": "GG",
-   "tipo": "",
-   "origem": "buscador",
-   "local": "Salvador, Pituba",
-   "desde": "2026-12-01",
-   "visto_em": "2026-12-03",
-   "pid": "6be743b484"
   },
   {
    "titulo": "Camisa Vitória Volt 2023 II Reserva - Tamanho GG - Roupas",
@@ -1748,7 +1681,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "07ce4b6c52"
   },
   {
@@ -1765,7 +1698,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "450ddbede5"
   },
   {
@@ -1782,25 +1715,8 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "834d415e3d"
-  },
-  {
-   "titulo": "Camisa Vitória Penalty 2013 Titular OAS Imóveis Feminina - Tamanho GG",
-   "loja": "OLX",
-   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-penalty-2013-titular-oas-imoveis-feminina-tamanho-gg-1552162631",
-   "preco": 120.0,
-   "preco_de": null,
-   "foto": "https://img.olx.com.br/thumbs700x500/39/397608585501424.webp",
-   "disponivel": true,
-   "ano": 2013,
-   "tamanho": "GG",
-   "tipo": "",
-   "origem": "buscador",
-   "local": "Salvador, Pituba",
-   "desde": "2026-12-01",
-   "visto_em": "2026-12-03",
-   "pid": "f4a89066c2"
   },
   {
    "titulo": "Camisa Vitória Campanha de Sangue 2012 - Tamanho M - Roupas - Pituba, Salvador 1552162004",
@@ -1833,7 +1749,7 @@
    "origem": "buscador",
    "local": "Salvador, São Rafael",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "e76b07037d"
   },
   {
@@ -1850,7 +1766,7 @@
    "origem": "buscador",
    "local": "Santa Maria, Nossa Senhora de Fátima",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "87f93891c9"
   },
   {
@@ -1867,7 +1783,7 @@
    "origem": "buscador",
    "local": "Fortaleza, Jardim Guanabara",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "a7dde419ac"
   },
   {
@@ -1901,7 +1817,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Monumento",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "ef4e3a3ad7"
   },
   {
@@ -1918,7 +1834,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Nova York",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "2ac6a0693a"
   },
   {
@@ -1935,7 +1851,7 @@
    "origem": "buscador",
    "local": "São Paulo, Cambuci",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "f455fe50cf"
   },
   {
@@ -1952,7 +1868,7 @@
    "origem": "buscador",
    "local": "Fortaleza, Prefeito José Walter",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "ca89281a76"
   },
   {
@@ -1970,25 +1886,8 @@
    "local": "Salvador, São Gonçalo",
    "desde": "2026-12-01",
    "preco_anterior": 147.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "9570e7c6c2"
-  },
-  {
-   "titulo": "Camisa Vitória- Muriel 10- infantil tamanho P",
-   "loja": "OLX",
-   "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/roupas/camisa-vitoria-muriel-10-infantil-tamanho-p-1398027165",
-   "preco": 50.0,
-   "preco_de": null,
-   "foto": "https://img.olx.com.br/thumbs700x500/82/823558758550678.webp",
-   "disponivel": true,
-   "ano": null,
-   "tamanho": "P",
-   "tipo": "",
-   "origem": "buscador",
-   "local": "Rio de Janeiro, Botafogo",
-   "desde": "2026-12-01",
-   "visto_em": "2026-12-03",
-   "pid": "2ff519ce23"
   },
   {
    "titulo": "CAMISA DO VITÓRIA 2026",
@@ -2004,25 +1903,8 @@
    "origem": "buscador",
    "local": "Salvador, Jardim das Margaridas",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "f707fb5e3f"
-  },
-  {
-   "titulo": "Camisa do Vitória da consciência negra",
-   "loja": "OLX",
-   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-do-vitoria-da-consciencia-negra-1556164305",
-   "preco": 80.0,
-   "preco_de": null,
-   "foto": "https://img.olx.com.br/thumbs700x500/38/380619821385617.webp",
-   "disponivel": true,
-   "ano": null,
-   "tamanho": "",
-   "tipo": "",
-   "origem": "buscador",
-   "local": "Salvador, Caminho das Árvores",
-   "desde": "2026-12-01",
-   "visto_em": "2026-12-03",
-   "pid": "f53aca23e1"
   },
   {
    "titulo": "Camisa do Vitória de viagem",
@@ -2039,7 +1921,7 @@
    "local": "Salvador, Caminho das Árvores",
    "desde": "2026-12-01",
    "preco_anterior": 100.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "df3daaded2"
   },
   {
@@ -2056,7 +1938,7 @@
    "origem": "buscador",
    "local": "Lauro de Freitas, Vila Praiana",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "45b931eddc"
   },
   {
@@ -2073,7 +1955,7 @@
    "origem": "buscador",
    "local": "Salvador, Ribeira",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "129b7cf290"
   },
   {
@@ -2125,42 +2007,8 @@
    "origem": "buscador",
    "local": "Camaçari, Barra do Jacuípe",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "3cc3f495ca"
-  },
-  {
-   "titulo": "Camisa do Vitória outubro Rosa 2023",
-   "loja": "OLX",
-   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-do-vitoria-outubro-rosa-2023-1551904242",
-   "preco": 150.0,
-   "preco_de": null,
-   "foto": "https://img.olx.com.br/thumbs700x500/43/437657945041612.webp",
-   "disponivel": true,
-   "ano": 2023,
-   "tamanho": "",
-   "tipo": "",
-   "origem": "buscador",
-   "local": "Salvador, Caminho das Árvores",
-   "desde": "2026-12-01",
-   "visto_em": "2026-12-03",
-   "pid": "45d666e09a"
-  },
-  {
-   "titulo": "Camisa do Vitória (GG)",
-   "loja": "OLX",
-   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-do-vitoria-gg-1549932472",
-   "preco": 50.0,
-   "preco_de": null,
-   "foto": "https://img.olx.com.br/thumbs700x500/17/178644462088770.webp",
-   "disponivel": true,
-   "ano": null,
-   "tamanho": "GG",
-   "tipo": "",
-   "origem": "buscador",
-   "local": "Salvador, Amaralina",
-   "desde": "2026-12-01",
-   "visto_em": "2026-12-03",
-   "pid": "2ee5c3ed7b"
   },
   {
    "titulo": "Camisa Vitória Puma modelo 2014",
@@ -2176,7 +2024,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "010f921b98"
   },
   {
@@ -2211,7 +2059,7 @@
    "local": "Salvador, Itaigara",
    "desde": "2026-12-01",
    "preco_anterior": 149.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "8eb2fd3379"
   },
   {
@@ -2245,7 +2093,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "a4abf74ddb"
   },
   {
@@ -2279,7 +2127,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "0b030a0e29"
   },
   {
@@ -2313,7 +2161,7 @@
    "origem": "buscador",
    "local": "Salvador, Graça",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "aa20849b2b"
   },
   {
@@ -2422,7 +2270,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "96d1d1c5c4"
   },
   {
@@ -2473,7 +2321,7 @@
    "origem": "buscador",
    "local": "Rio de Janeiro, Tijuca",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "d3177f7820"
   },
   {
@@ -2508,7 +2356,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "14d703a2f7"
   },
   {
@@ -2640,7 +2488,7 @@
    "tipo": "Autografada",
    "origem": "loja",
    "desde": "2026-12-05",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "c9a00dd928"
   },
   {
@@ -2656,7 +2504,7 @@
    "tipo": "Autografada",
    "origem": "loja",
    "desde": "2026-12-05",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "acf1cbf84b"
   },
   {
@@ -2672,7 +2520,7 @@
    "tipo": "Autografada",
    "origem": "loja",
    "desde": "2026-12-05",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "f3a90a413d"
   },
   {
@@ -2740,7 +2588,7 @@
    "titulo": "calção de jogo oficial do vitória, padrão 3, G. comemorativo 2022, pelo acesso à série b. - Roupas Esportivas - Costa Azul, Salvador 1474721685",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/esportes-e-lazer/roupas-esportivas/calcao-de-jogo-oficial-do-vitoria-padrao-3-g-comemorativo-2022-pelo-acesso-a-serie-b-1474721685",
-   "preco": null,
+   "preco": 130.0,
    "preco_de": null,
    "foto": "https://img.olx.com.br/images/34/349646375514120.jpg",
    "disponivel": true,
@@ -2750,7 +2598,7 @@
    "origem": "buscador",
    "desde": "2026-12-05",
    "visto_em": "2026-12-06",
-   "preco_tentativas_jina": 1,
+   "preco_tentativas_jina": 2,
    "pid": "46faee9b23",
    "preco_tentativas_jina_dia": "2026-12-18",
    "preco_dias_jina": 6,
@@ -2907,7 +2755,7 @@
    "origem": "buscador",
    "local": "Salvador, Imbuí",
    "desde": "2026-12-06",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "ef28bf7524"
   },
   {
@@ -2924,7 +2772,7 @@
    "origem": "buscador",
    "local": "Rio de Janeiro, Realengo",
    "desde": "2026-12-06",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "162dfe1cc3"
   },
   {
@@ -3049,7 +2897,7 @@
    "visto_em": "2026-12-15",
    "pid": "17bb223e04",
    "preco_tentativas_jina_dia": "2026-12-18",
-   "preco_tentativas_jina": 1,
+   "preco_tentativas_jina": 2,
    "preco_dias_jina": 4,
    "foto_tentativas_jina_dia": "2026-12-18",
    "foto_tentativas_jina": 0,
@@ -3068,7 +2916,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-08",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "e8133ef049"
   },
   {
@@ -3085,7 +2933,7 @@
    "origem": "buscador",
    "local": "Ribeirão das Neves, Pedra Branca (Justinópolis)",
    "desde": "2026-12-08",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "dba095d6d0"
   },
   {
@@ -3102,7 +2950,7 @@
    "origem": "buscador",
    "desde": "2026-12-10",
    "visto_em": "2026-12-12",
-   "preco_tentativas_jina": 1,
+   "preco_tentativas_jina": 2,
    "pid": "cef08e9525",
    "preco_tentativas_jina_dia": "2026-12-18",
    "preco_dias_jina": 6,
@@ -3143,7 +2991,7 @@
    "desde": "2026-12-11",
    "visto_em": "2026-12-12",
    "pid": "f10b4b79d2",
-   "preco_tentativas_jina": 1,
+   "preco_tentativas_jina": 2,
    "preco_tentativas_jina_dia": "2026-12-18",
    "preco_dias_jina": 6,
    "foto_tentativas_jina_dia": "2026-12-18",
@@ -3198,7 +3046,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-12",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "7df8e822ce"
   },
   {
@@ -3232,7 +3080,7 @@
    "origem": "buscador",
    "local": "Salvador, Campinas de Pirajá",
    "desde": "2026-12-13",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "75ea6252ef"
   },
   {
@@ -3249,7 +3097,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-13",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "12c32c141a"
   },
   {
@@ -3283,7 +3131,7 @@
    "origem": "buscador",
    "local": "Curitiba, Santa Cândida",
    "desde": "2026-12-13",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "828ee2c4e3"
   },
   {
@@ -3334,7 +3182,7 @@
    "origem": "buscador",
    "local": "Feira de Santana, Centro",
    "desde": "2026-12-14",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "f6fa05f5d8"
   },
   {
@@ -3447,7 +3295,7 @@
    "origem": "buscador",
    "local": "Lauro de Freitas, Portão",
    "desde": "2026-12-15",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "26d5f9e847"
   },
   {
@@ -3462,10 +3310,10 @@
    "tamanho": "",
    "tipo": "Retrô",
    "origem": "buscador",
-   "local": "São Paulo, Vila Carrão",
+   "local": "",
    "desde": "2026-12-15",
    "preco_anterior": 79.0,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "7c33abda45"
   },
   {
@@ -3481,7 +3329,7 @@
    "tipo": "Treino",
    "origem": "loja",
    "desde": "2026-12-15",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "32e442354f"
   },
   {
@@ -3498,7 +3346,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "182f5d6818"
   },
   {
@@ -3515,7 +3363,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "64484b1625"
   },
   {
@@ -4190,7 +4038,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-17",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "3ba120d926"
   },
   {
@@ -4207,7 +4055,7 @@
    "origem": "buscador",
    "local": "Salvador, Cabula",
    "desde": "2026-12-17",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "preco_tentativas_jina_dia": "2026-12-18",
    "preco_tentativas_jina": 0,
    "preco_dias_jina": 1,
@@ -4217,20 +4065,21 @@
    "pid": "9f97b26fba"
   },
   {
-   "titulo": "Vitória 2025 Primeira Camisa Tam 7G.",
+   "titulo": "Vitória 2025 Segunda Camisa Tam M N 22 L. Braga.",
    "loja": "Brechó do Futebol",
-   "url": "https://brechodofutebol.com/products/vitoria-2025-primeira-camisa-tam-7g",
-   "preco": 185.0,
+   "url": "https://brechodofutebol.com/products/vitoria-2025-segunda-camisa-tam-m-n-22-l-braga",
+   "preco": 295.0,
    "preco_de": null,
-   "foto": "https://cdn.shopify.com/s/files/1/0940/8269/5487/files/IMG_6481-Photoroom_3466c079-f54c-4fd1-937e-b7f562404702.jpg?v=1797534311",
-   "disponivel": true,
+   "foto": "https://cdn.shopify.com/s/files/1/0940/8269/5487/files/IMG_4601-Photoroom.jpg?v=1785606207",
+   "disponivel": false,
    "ano": 2025,
-   "tamanho": "",
+   "tamanho": "M",
    "tipo": "",
    "origem": "loja",
-   "desde": "2026-12-17",
+   "desde": "2026-11-30",
    "visto_em": "2026-12-17",
-   "pid": "230aab28b8"
+   "pid": "b2e4ba80f6",
+   "vendida_em": "2026-12-18"
   },
   {
    "titulo": "Vitória 2026 Segunda Camisa Tam M N 69 Wanderson.",
@@ -4332,7 +4181,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-12-12",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "3f1880a24c"
   },
   {
@@ -4487,7 +4336,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "0b36c469b6"
   },
   {
@@ -4504,7 +4353,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "0c0a37770b"
   },
   {
@@ -4538,7 +4387,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "b945c3cd3d"
   },
   {
@@ -4555,7 +4404,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "9387df6651"
   },
   {
@@ -4572,7 +4421,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "18cf8fd596"
   },
   {
@@ -4589,7 +4438,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "f67dfcd290"
   },
   {
@@ -4606,7 +4455,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "726af76707"
   },
   {
@@ -4623,7 +4472,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "65ae5e402c"
   },
   {
@@ -4640,7 +4489,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "e7a7de9cff"
   },
   {
@@ -4657,7 +4506,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "560f31fc86"
   },
   {
@@ -4674,7 +4523,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "0f9fa264dd"
   },
   {
@@ -4691,7 +4540,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "0b0002891a"
   },
   {
@@ -4708,7 +4557,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "fb6381c5f3"
   },
   {
@@ -4725,7 +4574,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "66df62484f"
   },
   {
@@ -4742,7 +4591,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "0a5d002d6a"
   },
   {
@@ -4759,7 +4608,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "069b20dd23"
   },
   {
@@ -4776,7 +4625,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "24e4feba7c"
   },
   {
@@ -4793,7 +4642,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "e3b1047cd0"
   },
   {
@@ -4810,7 +4659,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "006c88e039"
   },
   {
@@ -4827,7 +4676,7 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "f2dbab2c7f"
   },
   {
@@ -4844,8 +4693,152 @@
    "origem": "loja",
    "desde": "2026-11-30",
    "vendida_em": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "f1b4d48fdc"
+  },
+  {
+   "titulo": "Camisa vitória rubro 2026",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-rubro-2026-1515633000",
+   "preco": 147.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/94/945668662896394.webp",
+   "disponivel": false,
+   "ano": 2026,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "local": "Salvador, Tancredo Neves",
+   "desde": "2026-12-01",
+   "visto_em": "2026-12-03",
+   "pid": "d0f2af0293",
+   "vendida_em": "2026-12-18"
+  },
+  {
+   "titulo": "Camisa do Vitória 2024 Volt Third",
+   "loja": "OLX",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/roupas/camisa-do-vitoria-2024-volt-third-1548685288",
+   "preco": 80.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/16/168685457815750.webp",
+   "disponivel": false,
+   "ano": 2024,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "local": "São Caetano do Sul, Nova Gerty",
+   "desde": "2026-12-01",
+   "visto_em": "2026-12-03",
+   "pid": "31ee971e8b",
+   "vendida_em": "2026-12-18"
+  },
+  {
+   "titulo": "Camisa Vitória Volt 2023 III Doação de Órgãos - Tamanho GG",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-volt-2023-iii-doacao-de-orgaos-tamanho-gg-1552166764",
+   "preco": 180.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/69/695680227978855.webp",
+   "disponivel": false,
+   "ano": 2023,
+   "tamanho": "GG",
+   "tipo": "",
+   "origem": "buscador",
+   "local": "Salvador, Pituba",
+   "desde": "2026-12-01",
+   "visto_em": "2026-12-03",
+   "pid": "6be743b484",
+   "vendida_em": "2026-12-18"
+  },
+  {
+   "titulo": "Camisa Vitória Penalty 2013 Titular OAS Imóveis Feminina - Tamanho GG",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-penalty-2013-titular-oas-imoveis-feminina-tamanho-gg-1552162631",
+   "preco": 120.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/39/397608585501424.webp",
+   "disponivel": false,
+   "ano": 2013,
+   "tamanho": "GG",
+   "tipo": "",
+   "origem": "buscador",
+   "local": "Salvador, Pituba",
+   "desde": "2026-12-01",
+   "visto_em": "2026-12-03",
+   "pid": "f4a89066c2",
+   "vendida_em": "2026-12-18"
+  },
+  {
+   "titulo": "Camisa Vitória- Muriel 10- infantil tamanho P",
+   "loja": "OLX",
+   "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/roupas/camisa-vitoria-muriel-10-infantil-tamanho-p-1398027165",
+   "preco": 50.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/82/823558758550678.webp",
+   "disponivel": false,
+   "ano": null,
+   "tamanho": "P",
+   "tipo": "",
+   "origem": "buscador",
+   "local": "Rio de Janeiro, Botafogo",
+   "desde": "2026-12-01",
+   "visto_em": "2026-12-03",
+   "pid": "2ff519ce23",
+   "vendida_em": "2026-12-18"
+  },
+  {
+   "titulo": "Camisa do Vitória da consciência negra",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-do-vitoria-da-consciencia-negra-1556164305",
+   "preco": 80.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/38/380619821385617.webp",
+   "disponivel": false,
+   "ano": null,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "local": "Salvador, Caminho das Árvores",
+   "desde": "2026-12-01",
+   "visto_em": "2026-12-03",
+   "pid": "f53aca23e1",
+   "vendida_em": "2026-12-18"
+  },
+  {
+   "titulo": "Camisa do Vitória outubro Rosa 2023",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-do-vitoria-outubro-rosa-2023-1551904242",
+   "preco": 150.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/43/437657945041612.webp",
+   "disponivel": false,
+   "ano": 2023,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "local": "Salvador, Caminho das Árvores",
+   "desde": "2026-12-01",
+   "visto_em": "2026-12-03",
+   "pid": "45d666e09a",
+   "vendida_em": "2026-12-18"
+  },
+  {
+   "titulo": "Camisa do Vitória (GG)",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-do-vitoria-gg-1549932472",
+   "preco": 50.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/17/178644462088770.webp",
+   "disponivel": false,
+   "ano": null,
+   "tamanho": "GG",
+   "tipo": "",
+   "origem": "buscador",
+   "local": "Salvador, Amaralina",
+   "desde": "2026-12-01",
+   "visto_em": "2026-12-03",
+   "pid": "2ee5c3ed7b",
+   "vendida_em": "2026-12-18"
   },
   {
    "titulo": "Camisa Vitória Liga Retrô Home Original",
@@ -4941,7 +4934,7 @@
    "origem": "loja",
    "desde": "2026-12-01",
    "vendida_em": "2026-12-07",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "de2687b457"
   },
   {
@@ -5063,7 +5056,7 @@
    "origem": "loja",
    "desde": "2026-12-02",
    "vendida_em": "2026-12-12",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "3ede774590"
   },
   {
@@ -5662,6 +5655,23 @@
    "visto_em": "2026-12-16",
    "pid": "e763b2462a",
    "vendida_em": "2026-12-17"
+  },
+  {
+   "titulo": "Vitória 2025 Primeira Camisa Tam 7G.",
+   "loja": "Brechó do Futebol",
+   "url": "https://brechodofutebol.com/products/vitoria-2025-primeira-camisa-tam-7g",
+   "preco": 185.0,
+   "preco_de": null,
+   "foto": "https://cdn.shopify.com/s/files/1/0940/8269/5487/files/IMG_6481-Photoroom_3466c079-f54c-4fd1-937e-b7f562404702.jpg?v=1797534311",
+   "disponivel": false,
+   "ano": 2025,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-17",
+   "visto_em": "2026-12-17",
+   "pid": "230aab28b8",
+   "vendida_em": "2026-12-18"
   }
  ]
 }
