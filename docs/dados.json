@@ -1,5 +1,5 @@
 {
- "atualizado_em": "18/12/2026 às 00:17",
+ "atualizado_em": "18/12/2026 às 00:59",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 12,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 20,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "BK Camisas",
@@ -128,7 +128,7 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "OLX",
@@ -136,16 +136,15 @@
    "site": "",
    "estado": "ok",
    "qtd": 65,
-   "ultima_leitura": "18/12/2026 00:17"
+   "ultima_leitura": "18/12/2026 00:59"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 11h, 17h, 23h (cota grátis)",
-   "qtd": 5,
-   "ultima_leitura": "17/12/2026 23:17"
+   "estado": "ok",
+   "qtd": 47,
+   "ultima_leitura": "18/12/2026 00:59"
   }
  ],
  "buscador_uso": {
@@ -1073,7 +1072,7 @@
    "tipo": "Treino",
    "origem": "loja",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "9f3e5a1ea4"
   },
   {
@@ -1401,7 +1400,7 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Dona Sara",
+   "local": "",
    "desde": "2026-12-01",
    "visto_em": "2026-12-18",
    "pid": "52edcf96d8"
@@ -1832,7 +1831,7 @@
    "tamanho": "GG",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Nova York",
+   "local": "",
    "desde": "2026-12-01",
    "visto_em": "2026-12-18",
    "pid": "2ac6a0693a"
@@ -2214,25 +2213,6 @@
    "visto_em": "2026-12-17",
    "preco_tentativas": 1,
    "pid": "1bba360f2b"
-  },
-  {
-   "titulo": "Camisa Do Vitoria Retrô Exclusiva | Parcelamento sem juros",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-do-vitoria-retro-exclusiva/up/MLBU4669254604",
-   "preco": null,
-   "preco_de": null,
-   "foto": "",
-   "disponivel": true,
-   "ano": null,
-   "tamanho": "",
-   "tipo": "Retrô",
-   "origem": "buscador",
-   "desde": "2026-12-03",
-   "visto_em": "2026-12-03",
-   "foto_tentativas": 3,
-   "preco_tentativas": 1,
-   "pid": "69e7ab9bbe",
-   "foto_tentativas_pagina": 3
   },
   {
    "titulo": "Camisa vitória - Roupas Esportivas",
@@ -2655,7 +2635,7 @@
    "tipo": "Retrô",
    "origem": "loja",
    "desde": "2026-12-05",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "45fe38d380"
   },
   {
@@ -2671,7 +2651,7 @@
    "tipo": "Retrô",
    "origem": "loja",
    "desde": "2026-12-05",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "3783da9c6c"
   },
   {
@@ -2687,7 +2667,7 @@
    "tipo": "Retrô",
    "origem": "loja",
    "desde": "2026-12-05",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "6bc25ecd40"
   },
   {
@@ -2704,7 +2684,7 @@
    "origem": "loja",
    "desde": "2026-12-05",
    "preco_anterior": 150.44,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "ca20a760e3"
   },
   {
@@ -2721,7 +2701,7 @@
    "origem": "loja",
    "desde": "2026-12-05",
    "preco_anterior": 158.95,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "9889a07fcf"
   },
   {
@@ -3029,7 +3009,7 @@
    "tipo": "Treino",
    "origem": "loja",
    "desde": "2026-12-11",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "d188fc7ad5"
   },
   {
@@ -3379,7 +3359,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "0c605a50e2"
   },
   {
@@ -3395,7 +3375,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "d30743982c"
   },
   {
@@ -3411,7 +3391,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "1017118059"
   },
   {
@@ -3427,7 +3407,7 @@
    "tipo": "Retrô",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "8990c0c6ac"
   },
   {
@@ -3443,7 +3423,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "47485afa5e"
   },
   {
@@ -3459,7 +3439,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "c197b07d12"
   },
   {
@@ -3475,7 +3455,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "d6473c76b5"
   },
   {
@@ -3491,7 +3471,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "602c09ffce"
   },
   {
@@ -3507,7 +3487,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "54da6bb812"
   },
   {
@@ -3523,7 +3503,7 @@
    "tipo": "Retrô",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "8215a51fec"
   },
   {
@@ -3540,7 +3520,7 @@
    "origem": "loja",
    "desde": "2026-12-16",
    "preco_anterior": 152.45,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "c04c275156"
   },
   {
@@ -3556,7 +3536,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "9b872524d8"
   },
   {
@@ -3572,7 +3552,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "929f798389"
   },
   {
@@ -3588,7 +3568,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "12e65cd0fa"
   },
   {
@@ -3604,7 +3584,7 @@
    "tipo": "Treino",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "cf389e431f"
   },
   {
@@ -3620,7 +3600,7 @@
    "tipo": "Retrô",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "ef4368fcaf"
   },
   {
@@ -3636,7 +3616,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "cb5bf14851"
   },
   {
@@ -3652,7 +3632,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "b8bbf02a8d"
   },
   {
@@ -3668,7 +3648,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "75694a864c"
   },
   {
@@ -3684,7 +3664,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "8f38a716f2"
   },
   {
@@ -3700,7 +3680,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "82d47b4548"
   },
   {
@@ -3716,7 +3696,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "ee2d087854"
   },
   {
@@ -3732,7 +3712,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "d5c1f9f9ae"
   },
   {
@@ -3748,7 +3728,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "27559b70ec"
   },
   {
@@ -3764,7 +3744,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "da8ed505a9"
   },
   {
@@ -3780,7 +3760,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "cbfacd28f0"
   },
   {
@@ -3796,7 +3776,7 @@
    "tipo": "Treino",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "67551ae63b"
   },
   {
@@ -3812,7 +3792,7 @@
    "tipo": "Retrô",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "5b914fa101"
   },
   {
@@ -3828,7 +3808,7 @@
    "tipo": "Treino",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "ef9e3fd604"
   },
   {
@@ -3844,7 +3824,7 @@
    "tipo": "Jogador",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "56dba27284"
   },
   {
@@ -3860,7 +3840,7 @@
    "tipo": "Treino",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "9585781068"
   },
   {
@@ -3876,7 +3856,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "7a24e2e6c2"
   },
   {
@@ -3892,7 +3872,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "6a31e4534f"
   },
   {
@@ -3908,7 +3888,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "aae2883b9d"
   },
   {
@@ -3924,24 +3904,8 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "daed3195df"
-  },
-  {
-   "titulo": "Camisa Vitória I Rubro Negra 2026/27 Torcedor Home Masculina",
-   "loja": "Mercado Livre",
-   "url": "https://produto.mercadolivre.com.br/MLB-5483377701-camisa-vitoria-i-rubro-negra-202627-torcedor-home-masculina-_JM",
-   "preco": 199.22,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_816546-MLB118742603202_102026-O.webp",
-   "disponivel": true,
-   "ano": 2026,
-   "tamanho": "",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
-   "pid": "c69d7c9898"
   },
   {
    "titulo": "Camisa Fem Vitória I 2018 S/no Topper Original 4201621-172 Multicolorido P",
@@ -3956,7 +3920,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "a2971a0a60"
   },
   {
@@ -3972,7 +3936,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "ab9a57576d"
   },
   {
@@ -3988,7 +3952,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-16",
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "94d1e64af7"
   },
   {
@@ -4005,24 +3969,8 @@
    "origem": "loja",
    "desde": "2026-12-17",
    "preco_anterior": 161.25,
-   "visto_em": "2026-12-17",
+   "visto_em": "2026-12-18",
    "pid": "24534df264"
-  },
-  {
-   "titulo": "Camisa Feminina Vitória I 2018 S/no Topper Vermelho E Preto Preto E Vermelho S/no P",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-feminina-vitoria-i-2018-sno-topper-vermelho-e-preto/up/MLBU6203481887",
-   "preco": 199.99,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_NQ_NP_876874-MLB123500061857_122026-F.jpg",
-   "disponivel": true,
-   "ano": 2018,
-   "tamanho": "P",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-17",
-   "visto_em": "2026-12-17",
-   "pid": "b8ba88a63a"
   },
   {
    "titulo": "Vitória Premium",
@@ -4063,6 +4011,22 @@
    "foto_tentativas_jina": 1,
    "foto_dias_jina": 1,
    "pid": "9f97b26fba"
+  },
+  {
+   "titulo": "Camisa Vitória 26/27 Home Ii Torcedor Lançamento",
+   "loja": "Mercado Livre",
+   "url": "https://produto.mercadolivre.com.br/MLB-7736754098-camisa-vitoria-2627-home-ii-torcedor-lancamento-_JM",
+   "preco": 169.0,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_632144-MLB118590940513_102026-O.jpg",
+   "disponivel": true,
+   "ano": 2026,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-18",
+   "visto_em": "2026-12-18",
+   "pid": "e0d8b4911b"
   },
   {
    "titulo": "Vitória 2025 Segunda Camisa Tam M N 22 L. Braga.",
@@ -5060,6 +5024,26 @@
    "pid": "3ede774590"
   },
   {
+   "titulo": "Camisa Do Vitoria Retrô Exclusiva | Parcelamento sem juros",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-do-vitoria-retro-exclusiva/up/MLBU4669254604",
+   "preco": null,
+   "preco_de": null,
+   "foto": "",
+   "disponivel": false,
+   "ano": null,
+   "tamanho": "",
+   "tipo": "Retrô",
+   "origem": "buscador",
+   "desde": "2026-12-03",
+   "visto_em": "2026-12-03",
+   "foto_tentativas": 3,
+   "preco_tentativas": 1,
+   "pid": "69e7ab9bbe",
+   "foto_tentativas_pagina": 3,
+   "vendida_em": "2026-12-18"
+  },
+  {
    "titulo": "Camisa Retrô Vitória E.c 1992/93 Preto/vermelho Alex Alves G",
    "loja": "Mercado Livre",
    "url": "https://www.mercadolivre.com.br/camisa-retro-vitoria-ec-199293/up/MLBU4813959190",
@@ -5453,6 +5437,23 @@
    "vendida_em": "2026-12-16"
   },
   {
+   "titulo": "Camisa Vitória I Rubro Negra 2026/27 Torcedor Home Masculina",
+   "loja": "Mercado Livre",
+   "url": "https://produto.mercadolivre.com.br/MLB-5483377701-camisa-vitoria-i-rubro-negra-202627-torcedor-home-masculina-_JM",
+   "preco": 199.22,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_816546-MLB118742603202_102026-O.webp",
+   "disponivel": false,
+   "ano": 2026,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-16",
+   "visto_em": "2026-12-17",
+   "pid": "c69d7c9898",
+   "vendida_em": "2026-12-18"
+  },
+  {
    "titulo": "Camisa Futebol Ec Vitória Retro 99/00 Torcedor Masculina Vitória 1999/2000 Egg",
    "loja": "Mercado Livre",
    "url": "https://www.mercadolivre.com.br/camisa-futebol-ec-vitoria-retro-9900-torcedor-masculina/up/MLBU4647256686",
@@ -5655,6 +5656,23 @@
    "visto_em": "2026-12-16",
    "pid": "e763b2462a",
    "vendida_em": "2026-12-17"
+  },
+  {
+   "titulo": "Camisa Feminina Vitória I 2018 S/no Topper Vermelho E Preto Preto E Vermelho S/no P",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-feminina-vitoria-i-2018-sno-topper-vermelho-e-preto/up/MLBU6203481887",
+   "preco": 199.99,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_876874-MLB123500061857_122026-F.jpg",
+   "disponivel": false,
+   "ano": 2018,
+   "tamanho": "P",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-17",
+   "visto_em": "2026-12-17",
+   "pid": "b8ba88a63a",
+   "vendida_em": "2026-12-18"
   },
   {
    "titulo": "Vitória 2025 Primeira Camisa Tam 7G.",
