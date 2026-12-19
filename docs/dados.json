@@ -1,5 +1,5 @@
 {
- "atualizado_em": "19/12/2026 às 20:17",
+ "atualizado_em": "19/12/2026 às 20:42",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,15 +7,15 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "19/12/2026 20:17"
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "Brechó do Futebol",
    "tipo": "shopify",
    "site": "https://brechodofutebol.com",
    "estado": "ok",
-   "qtd": 11,
-   "ultima_leitura": "19/12/2026 20:17"
+   "qtd": 12,
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,16 +23,15 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "19/12/2026 20:17"
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "Vestiário Futebol",
    "tipo": "woocommerce",
    "site": "https://vestiariofutebol.com.br",
-   "estado": "erro",
-   "erro": "HTTPSConnectionPool(host='vestiariofutebol.com.br', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/produ",
+   "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "19/12/2026 19:45"
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "Memórias do Esporte",
@@ -40,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 18,
-   "ultima_leitura": "19/12/2026 20:17"
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "Minas Retrô",
@@ -48,16 +47,15 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "19/12/2026 20:17"
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "Hall da Fama",
    "tipo": "woocommerce",
    "site": "https://halldafama.com.br",
-   "estado": "erro",
-   "erro": "HTTPSConnectionPool(host='halldafama.com.br', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?se",
+   "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "19/12/2026 19:45"
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "Chanti Sports",
@@ -65,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "19/12/2026 20:17"
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "Arara de Jogo",
@@ -73,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "19/12/2026 20:17"
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "Atrox Casual Club",
@@ -81,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "19/12/2026 20:17"
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "Originais do Fut",
@@ -89,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "19/12/2026 20:17"
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -97,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "19/12/2026 20:17"
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -105,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "19/12/2026 20:17"
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "Futclassics",
@@ -113,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "19/12/2026 20:17"
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "BK Camisas",
@@ -130,25 +128,23 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "19/12/2026 20:17"
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 11h, 17h, 23h (cota grátis)",
-   "qtd": 42,
-   "ultima_leitura": "19/12/2026 19:45"
+   "estado": "ok",
+   "qtd": 17,
+   "ultima_leitura": "19/12/2026 20:42"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 11h, 17h, 23h (cota grátis)",
-   "qtd": 4,
-   "ultima_leitura": "19/12/2026 17:48"
+   "estado": "ok",
+   "qtd": 31,
+   "ultima_leitura": "19/12/2026 20:42"
   }
  ],
  "buscador_uso": {
@@ -3688,6 +3684,23 @@
    "pid": "e763b2462a"
   },
   {
+   "titulo": "Camisa Vitória Goleiro Volt 2026 Masculino",
+   "loja": "Mercado Livre",
+   "url": "https://produto.mercadolivre.com.br/MLB-5147826455-camisa-vitoria-goleiro-volt-2026-masculino-_JM",
+   "preco": 219.99,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_903450-MLA115412484670_082026-O.jpg",
+   "disponivel": true,
+   "ano": 2026,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-16",
+   "preco_anterior": 152.45,
+   "visto_em": "2026-12-19",
+   "pid": "c04c275156"
+  },
+  {
    "titulo": "Camisa Vitória Retrô 1972 Vermelho - G",
    "loja": "Mercado Livre",
    "url": "https://www.mercadolivre.com.br/camisa-vitoria-retro-1972/up/MLBU3706364624",
@@ -3784,7 +3797,7 @@
    "tamanho": "PP",
    "tipo": "",
    "origem": "buscador",
-   "local": "Salvador, Stella Maris",
+   "local": "",
    "desde": "2026-12-18",
    "visto_em": "2026-12-19",
    "pid": "23b8510a6d"
@@ -3827,7 +3840,7 @@
    "titulo": "Camisa Masculina Vitória I 2026 Mod. Torcedor",
    "loja": "Mercado Livre",
    "url": "https://produto.mercadolivre.com.br/MLB-5960136604-camisa-masculina-vitoria-i-2026-mod-torcedor-_JM",
-   "preco": 189.9,
+   "preco": 180.4,
    "preco_de": null,
    "foto": "http://http2.mlstatic.com/D_686886-MLB117479292917_092026-O.jpg",
    "disponivel": true,
@@ -3836,6 +3849,7 @@
    "tipo": "",
    "origem": "loja",
    "desde": "2026-12-18",
+   "preco_anterior": 189.9,
    "visto_em": "2026-12-19",
    "pid": "58eceac37c"
   },
@@ -5279,24 +5293,6 @@
    "desde": "2026-12-16",
    "visto_em": "2026-12-18",
    "pid": "8215a51fec",
-   "vendida_em": "2026-12-19"
-  },
-  {
-   "titulo": "Camisa Vitória Goleiro Volt 2026 Masculino",
-   "loja": "Mercado Livre",
-   "url": "https://produto.mercadolivre.com.br/MLB-5147826455-camisa-vitoria-goleiro-volt-2026-masculino-_JM",
-   "preco": 219.99,
-   "preco_de": null,
-   "foto": "http://http2.mlstatic.com/D_903450-MLA115412484670_082026-O.jpg",
-   "disponivel": false,
-   "ano": 2026,
-   "tamanho": "",
-   "tipo": "",
-   "origem": "loja",
-   "desde": "2026-12-16",
-   "preco_anterior": 152.45,
-   "visto_em": "2026-12-18",
-   "pid": "c04c275156",
    "vendida_em": "2026-12-19"
   },
   {
