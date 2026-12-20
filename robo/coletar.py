@@ -393,7 +393,7 @@ def jina(url, tentativas=2):
 def ler_olx_jina(f):
     """OLX pelo Jina Reader (grátis): lê as primeiras páginas da busca, com preço, preço riscado, foto e cidade."""
     # (termo, ordem, máximo de páginas): "&sf=1" = mais recentes primeiro (é onde mais aparece camisa do Vitória)
-    buscas = f.get("buscas_jina") or [("camisa vitoria", "&sf=1", 15), ("camisa vitoria", "", 3), ("camisa vitoria antiga", "", 3),
+    buscas = f.get("buscas_jina") or [("camisa vitoria", "&sf=1", 30), ("camisa vitoria", "", 3), ("camisa vitoria antiga", "", 3),
                                       ("camisa vitoria de jogo", "", 3), ("camisa ec vitoria", "", 3), ("manto vitoria", "", 2)]
     itens, vistos = [], set()
     for termo, ordem, maximo in [(b, "", 3) if isinstance(b, str) else tuple(b) for b in buscas]:
@@ -405,6 +405,9 @@ def ler_olx_jina(f):
         except RuntimeError as e:
             print(f"     OLX pelo Jina ({termo}): {e}")
             break
+        if n == 1:
+            tm = re.search(r"([\d\.]+)\s+(?:resultados?|an[uú]ncios? encontrados?)", txt, re.I)
+            print(f"     OLX, '{termo}'{' (recentes)' if ordem else ''}: a busca mostra {tm.group(1) if tm else '(total não aparece na página)'} resultados")
         blocos = re.split(r"\n#{1,3} (?=\[)", txt)
         achou = 0
         for bl in blocos[1:]:
@@ -425,10 +428,12 @@ def ler_olx_jina(f):
             lm = re.search(r"sem juros\s*\n([^\n#\[!]{3,60}, [^\n#\[!]{2,60})\n", corpo)
             item["local"] = lm.group(1).strip() if lm else ""
             itens.append(item)
-        print(f"     OLX pelo Jina, '{termo}'{' (recentes)' if ordem else ''} página {n}: {achou} anúncios novos do Vitória")
+        na_pagina = len({re.match(r"\[[^\]]{3,200}\]\((https?://[^)\s]*olx\.com\.br/[^)\s?]+)", b).group(1)
+                         for b in blocos[1:] if re.match(r"\[[^\]]{3,200}\]\((https?://[^)\s]*olx\.com\.br/[^)\s?]+)", b)})
+        print(f"     OLX pelo Jina, '{termo}'{' (recentes)' if ordem else ''} página {n}: {achou} anúncios novos do Vitória (de {na_pagina} na página)")
         time.sleep(4)
         vazias = vazias + 1 if achou == 0 else 0
-        if vazias >= 2 or (achou == 0 and n == 1):
+        if vazias >= 3 or (achou == 0 and n == 1):
             break
     if not itens:
         raise RuntimeError("Jina abriu a OLX mas não achou anúncios")
