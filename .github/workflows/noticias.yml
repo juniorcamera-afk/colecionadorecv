@@ -26,6 +26,9 @@ jobs:
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
         run: python robo/noticias.py
+      - name: Ler os posts das lojas do Instagram (planilha do Make)
+        run: python robo/instagram_lojas.py
+        continue-on-error: true
       - name: Salvar
         run: |
           git config user.name "robo-colecionadorecv"
