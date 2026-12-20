@@ -16,8 +16,8 @@ import re  # noqa: E402
 from instagram import e_anuncio, preco_da, VENDIDA, DIAS_VALIDOS, VITORIA  # noqa: E402
 from coletar import normalizar, e_do_vitoria  # noqa: E402
 
-# Lojas do próprio clube: tudo que vendem é do Leão, então a legenda não precisa citar o nome
-LOJAS_DO_CLUBE = {"lojadovitoriaoficial", "lojadoleaocapemi"}
+# Perfis que não vendem pelo Instagram (só anunciam): o Jorge pediu para não puxar (20/12/2026)
+FORA = {"lojadovitoriaoficial", "lojadoleaocapemi", "barganheibrecho", "brechodofutebolfsa"}
 # sinais de venda que as lojas usam sem "camisa" nem "R$": "Vitória. G. 240,00", "disponível", "tam M"
 VENDA_SOLTA = re.compile(r"\b\d{2,4},\d{2}\b|r\$|\bpreco|\bvalor|disponive|a venda|vend[eo]|vendid|\btam(anho)?\b|"
                          r"\b(pp|p|m|g|gg|eg|xg|exg|g[123])\b|direct|\bdm\b|chegou|chegaram|lancamento|ultimas pecas|pix")
@@ -27,13 +27,13 @@ NAO_CAMISA = re.compile(r"\bbone|caneca|chaveiro|toalha|\bmeia|copo|garrafa|sque
 
 def e_post_do_leao(loja, legenda):
     """Anúncio de camisa do Leão? Mais aberto que o filtro antigo, que exigia 'camisa' + 'Vitória' + palavra de venda."""
+    if loja in FORA:
+        return False
     if e_anuncio(legenda):
         return True
     n = normalizar(legenda)
     if not n.strip() or NAO_CAMISA.search(n) or not VENDA_SOLTA.search(n):
         return False
-    if loja in LOJAS_DO_CLUBE:
-        return True
     return bool(VITORIA.search(n)) and e_do_vitoria("vitoria " + n[:120] if "vitoria" not in n[:120] else n[:120], n)
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -88,7 +88,8 @@ def main():
     agora = datetime.now(timezone.utc)
     limite = (agora - timedelta(days=DIAS_VALIDOS)).strftime("%Y-%m-%d")
     # só fica post com foto guardada no site (os links antigos do Instagram já expiraram)
-    posts = {p["link"]: p for p in dados.get("posts", []) if str(p.get("foto", "")).startswith(PASTA)}
+    posts = {p["link"]: p for p in dados.get("posts", [])
+             if str(p.get("foto", "")).startswith(PASTA) and p.get("perfil") not in FORA}
     vistos = novos = 0
     for l in linhas:
         loja, mid, quando, tipo, link, midia = (c.strip() for c in l[1:7])
