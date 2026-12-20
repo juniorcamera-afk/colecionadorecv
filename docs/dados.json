@@ -1,5 +1,5 @@
 {
- "atualizado_em": "20/12/2026 às 17:17",
+ "atualizado_em": "20/12/2026 às 18:05",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "20/12/2026 17:17"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 12,
-   "ultima_leitura": "20/12/2026 17:17"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,16 +23,15 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "20/12/2026 17:17"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "Vestiário Futebol",
    "tipo": "woocommerce",
    "site": "https://vestiariofutebol.com.br",
-   "estado": "erro",
-   "erro": "HTTPSConnectionPool(host='vestiariofutebol.com.br', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/produ",
+   "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "20/12/2026 16:54"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "Memórias do Esporte",
@@ -40,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "20/12/2026 17:17"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "Minas Retrô",
@@ -48,16 +47,15 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "20/12/2026 17:17"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "Hall da Fama",
    "tipo": "woocommerce",
    "site": "https://halldafama.com.br",
-   "estado": "erro",
-   "erro": "HTTPSConnectionPool(host='halldafama.com.br', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?se",
+   "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "20/12/2026 16:54"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "Chanti Sports",
@@ -65,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "20/12/2026 17:17"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "Arara de Jogo",
@@ -73,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "20/12/2026 17:17"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "Atrox Casual Club",
@@ -81,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "20/12/2026 17:17"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "Originais do Fut",
@@ -89,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "20/12/2026 17:17"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -97,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "20/12/2026 17:17"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -105,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "20/12/2026 17:17"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "Futclassics",
@@ -113,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "20/12/2026 17:17"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "BK Camisas",
@@ -130,21 +128,22 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "20/12/2026 17:17"
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 47,
-   "ultima_leitura": "20/12/2026 17:17"
+   "qtd": 56,
+   "ultima_leitura": "20/12/2026 18:05"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "buscador só roda às 11h, 17h, 23h (cota grátis)",
    "qtd": 3,
    "ultima_leitura": "20/12/2026 17:17"
   }
@@ -1018,7 +1017,7 @@
    "tamanho": "GG",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Dona Sara",
+   "local": "",
    "desde": "2026-11-30",
    "visto_em": "2026-12-20",
    "pid": "984bd4b026"
@@ -1782,7 +1781,7 @@
    "tamanho": "",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "São Paulo, Vila Monumento",
    "desde": "2026-12-01",
    "visto_em": "2026-12-20",
    "pid": "ef4e3a3ad7"
@@ -1799,7 +1798,7 @@
    "tamanho": "GG",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Nova York",
+   "local": "",
    "desde": "2026-12-01",
    "visto_em": "2026-12-20",
    "pid": "2ac6a0693a"
@@ -2041,7 +2040,7 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Dona Sara",
+   "local": "",
    "desde": "2026-12-01",
    "visto_em": "2026-12-20",
    "pid": "a4abf74ddb"
