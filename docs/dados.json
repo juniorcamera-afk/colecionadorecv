@@ -1,5 +1,5 @@
 {
- "atualizado_em": "20/12/2026 às 00:17",
+ "atualizado_em": "20/12/2026 às 00:55",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 12,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "BK Camisas",
@@ -128,15 +128,15 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "20/12/2026 00:17"
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 47,
-   "ultima_leitura": "20/12/2026 00:17"
+   "qtd": 58,
+   "ultima_leitura": "20/12/2026 00:55"
   },
   {
    "nome": "Mercado Livre",
@@ -981,7 +981,7 @@
    "desde": "2026-11-30",
    "visto_em": "2026-12-15",
    "preco_tentativas_jina_dia": "2026-12-20",
-   "preco_tentativas_jina": 1,
+   "preco_tentativas_jina": 2,
    "preco_dias_jina": 6,
    "foto_tentativas_jina_dia": "2026-12-20",
    "foto_tentativas_jina": 0,
@@ -1002,7 +1002,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Monumento",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-19",
+   "visto_em": "2026-12-20",
    "pid": "884f758346"
   },
   {
@@ -1037,7 +1037,7 @@
    "desde": "2026-11-30",
    "visto_em": "2026-12-15",
    "preco_tentativas_jina_dia": "2026-12-20",
-   "preco_tentativas_jina": 1,
+   "preco_tentativas_jina": 2,
    "preco_dias_jina": 6,
    "foto_tentativas_jina_dia": "2026-12-20",
    "foto_tentativas_jina": 0,
@@ -1215,7 +1215,7 @@
    "origem": "buscador",
    "local": "Juazeiro, Maringá",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-19",
+   "visto_em": "2026-12-20",
    "pid": "e5aa5466f4"
   },
   {
@@ -1336,7 +1336,7 @@
    "local": "Salvador, Monte Serrat",
    "desde": "2026-12-01",
    "preco_anterior": 100.0,
-   "visto_em": "2026-12-19",
+   "visto_em": "2026-12-20",
    "pid": "4178856de2"
   },
   {
@@ -1406,7 +1406,7 @@
    "local": "Salvador, Engenho Velho de Brotas",
    "desde": "2026-12-01",
    "preco_anterior": 140.0,
-   "visto_em": "2026-12-19",
+   "visto_em": "2026-12-20",
    "pid": "c1d897b74c"
   },
   {
@@ -1494,7 +1494,7 @@
    "origem": "buscador",
    "local": "Fortaleza, Messejana",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-19",
+   "visto_em": "2026-12-20",
    "pid": "a6bd8fc8d7"
   },
   {
@@ -1631,7 +1631,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-19",
+   "visto_em": "2026-12-20",
    "pid": "07ce4b6c52"
   },
   {
@@ -1733,7 +1733,7 @@
    "origem": "buscador",
    "local": "Fortaleza, Jardim Guanabara",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-19",
+   "visto_em": "2026-12-20",
    "pid": "a7dde419ac"
   },
   {
@@ -1767,7 +1767,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Monumento",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-19",
+   "visto_em": "2026-12-20",
    "pid": "ef4e3a3ad7"
   },
   {
@@ -2947,7 +2947,7 @@
    "visto_em": "2026-12-15",
    "pid": "17bb223e04",
    "preco_tentativas_jina_dia": "2026-12-20",
-   "preco_tentativas_jina": 1,
+   "preco_tentativas_jina": 2,
    "preco_dias_jina": 6,
    "foto_tentativas_jina_dia": "2026-12-20",
    "foto_tentativas_jina": 0,
@@ -3098,7 +3098,7 @@
    "origem": "buscador",
    "local": "Salvador, Campinas de Pirajá",
    "desde": "2026-12-13",
-   "visto_em": "2026-12-19",
+   "visto_em": "2026-12-20",
    "pid": "75ea6252ef"
   },
   {
