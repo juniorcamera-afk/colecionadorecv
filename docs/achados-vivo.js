@@ -33,7 +33,7 @@
     return isNaN(v) ? p : v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" }).replace(/ /g, " ");
   }
   // Cupom de 10% da Fullphone (vale só para produtos elegíveis). Vazio = não mostra nada.
-  var CUPOM_FULLPHONE = "";
+  var CUPOM_FULLPHONE = "colecionadorecv";
   window.seloCupom = function (i) {
     if (!CUPOM_FULLPHONE || !i || i.loja !== "Fullphone") return "";
     var c = String(CUPOM_FULLPHONE).replace(/[&<>"']/g, "");

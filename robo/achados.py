@@ -203,7 +203,7 @@ def tirar_logos(itens, minimo=3):
 
 # Cupom de 10% da Fullphone (vale só para produtos elegíveis). Vazio = não mostra nada.
 # Se mudar aqui, mude também em docs/achados-vivo.js (CUPOM_FULLPHONE).
-CUPOM_FULLPHONE = ""
+CUPOM_FULLPHONE = "colecionadorecv"
 
 
 def selo_cupom(it):
