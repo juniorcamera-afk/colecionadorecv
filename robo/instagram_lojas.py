@@ -12,8 +12,29 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).parent))
-from instagram import e_anuncio, preco_da, VENDIDA, DIAS_VALIDOS  # noqa: E402
-from coletar import normalizar  # noqa: E402
+import re  # noqa: E402
+from instagram import e_anuncio, preco_da, VENDIDA, DIAS_VALIDOS, VITORIA  # noqa: E402
+from coletar import normalizar, e_do_vitoria  # noqa: E402
+
+# Lojas do próprio clube: tudo que vendem é do Leão, então a legenda não precisa citar o nome
+LOJAS_DO_CLUBE = {"lojadovitoriaoficial", "lojadoleaocapemi"}
+# sinais de venda que as lojas usam sem "camisa" nem "R$": "Vitória. G. 240,00", "disponível", "tam M"
+VENDA_SOLTA = re.compile(r"\b\d{2,4},\d{2}\b|r\$|\bpreco|\bvalor|disponive|a venda|vend[eo]|vendid|\btam(anho)?\b|"
+                         r"\b(pp|p|m|g|gg|eg|xg|exg|g[123])\b|direct|\bdm\b|chegou|chegaram|lancamento|ultimas pecas|pix")
+NAO_CAMISA = re.compile(r"\bbone|caneca|chaveiro|toalha|\bmeia|copo|garrafa|squeeze|chinelo|mochila|bolsa|\bshort|"
+                        r"bermuda|\bsaia|almofada|bandeira|cachecol|horario|funcionamento")
+
+
+def e_post_do_leao(loja, legenda):
+    """Anúncio de camisa do Leão? Mais aberto que o filtro antigo, que exigia 'camisa' + 'Vitória' + palavra de venda."""
+    if e_anuncio(legenda):
+        return True
+    n = normalizar(legenda)
+    if not n.strip() or NAO_CAMISA.search(n) or not VENDA_SOLTA.search(n):
+        return False
+    if loja in LOJAS_DO_CLUBE:
+        return True
+    return bool(VITORIA.search(n)) and e_do_vitoria("vitoria " + n[:120] if "vitoria" not in n[:120] else n[:120], n)
 
 RAIZ = Path(__file__).resolve().parent.parent
 DOCS = RAIZ / "docs"
@@ -74,7 +95,7 @@ def main():
         legenda = l[7] if len(l) > 7 else ""
         vistos += 1
         data = quando[:10]
-        if not link or data < limite or not e_anuncio(legenda):
+        if not link or data < limite or not e_post_do_leao(loja, legenda):
             continue
         if link in posts:
             posts[link]["vendida"] = posts[link]["vendida"] or bool(VENDIDA.search(normalizar(legenda)))

@@ -186,6 +186,7 @@ nav.fix{position:sticky;top:0;z-index:30}
 .mgr a:hover{border-color:var(--red);color:var(--red)}
 .sub{margin:28px 0 12px;font:600 18px Oswald,sans-serif;text-transform:uppercase}
 .ipc .im{aspect-ratio:4/5}
+.igl{grid-column:1/-1;margin-top:12px}
 .ilj{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-bottom:16px}
 .ilj a{display:block;padding:12px 14px;border:1px solid #e5e5e5;background:#fff;color:inherit;text-decoration:none}
 .ilj a:hover{border-color:var(--red)}
@@ -451,11 +452,12 @@ const fix=root=>root.querySelectorAll(".im img").forEach(i=>i.addEventListener("
 }));
 
 // Achados (lojas parceiras): faixa da página principal e um cartão a cada 12 camisas na vitrine
-let ACH=[],IGP=[];
+let ACH=[],IGP=[],IGL=[];
 // posts das lojas do Instagram: viram um filtro ("Instagram") na busca da vitrine
 const igcard=p=>`<a class="card ipc${p.vendida?" sold":""}" href="${esc(p.link)}" target="_blank" rel="noopener"><div class="im"><div class="ph"><span>1899</span></div><img src="/${esc(p.foto)}" alt="Post de @${esc(p.perfil)}" loading="lazy"></div><div class="cb"><small>${esc(new Date(p.data+"T12:00:00").toLocaleDateString("pt-BR",{day:"numeric",month:"long"}))}${p.vendida?" · vendida":""}</small><h3>@${esc(p.perfil)}</h3>${p.preco?`<p>${brl(p.preco)}</p>`:""}</div></a>`;
-const igtab=()=>{const t=$("tabs");if(!IGP.length||!t||!t.children.length||t.querySelector('[data-t="ig"]'))return;
-  t.insertAdjacentHTML("beforeend",`<button class="tab" type="button" role="tab" data-t="ig">Instagram<small>${IGP.filter(p=>!p.vendida).length}</small></button>`)};
+const igtab=()=>{const t=$("tabs");if(!t||!t.children.length)return;const n=IGP.filter(p=>!p.vendida).length,h=`Instagram${n?`<small>${n}</small>`:""}`;
+  const b=t.querySelector('[data-t="ig"]');if(b){b.innerHTML=h;return}
+  t.insertAdjacentHTML("beforeend",`<button class="tab" type="button" role="tab" data-t="ig">${h}</button>`)};
 const acard=i=>{const src=/^https?:/.test(i.foto)?i.foto:"/"+i.foto,sp=i.loja==="Shopee";
   return `<a class="card achc" href="${esc(i.link)}" target="_blank" rel="sponsored noopener"><div class="im"><div class="ph"><span>1899</span></div>${i.foto?`<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:""}<span class="pc">Parceiro</span>${i.preco?`<span class="pr">${esc(i.preco)}</span>`:""}</div>
    <div class="cb"><h3>${esc(i.nome)}</h3><p>${esc(i.loja)} · Achados do Leão</p>${window.seloCupom?seloCupom(i):""}<span class="ir${sp?"":" fp"}">${sp?"Ver na Shopee":"Ver na "+esc(i.loja)}</span></div></a>`};
@@ -490,7 +492,8 @@ const render=()=>{
     r.sort(o==="p"?(a,b)=>(a.preco??1e9)-(b.preco??1e9):o==="P"?(a,b)=>(b.preco??-1)-(a.preco??-1):(a,b)=>(b.data||"").localeCompare(a.data||""));
     $("count").textContent=`${r.length} ${r.length===1?"post":"posts"} de lojas do Instagram`;
     const vis=r.slice(0,st.n);
-    $("grid").innerHTML=r.length?vis.map(igcard).join(""):`<div class="empty">Nenhum post de loja nessa busca agora. Limpe a busca ou veja as outras abas.</div>`;
+    const lst=IGL.filter(l=>!q||norm(`${l.u} ${l.nome}`).includes(q));
+    $("grid").innerHTML=r.length?vis.map(igcard).join(""):`<div class="empty">${q?"Nenhum post de loja nessa busca agora.":"As lojas ainda não postaram camisa do Leão nesses dias. Enquanto isso, visite os perfis delas."}</div>${lst.length?`<div class="ilj igl">${lst.map(l=>`<a href="https://www.instagram.com/${encodeURIComponent(l.u)}/" target="_blank" rel="noopener"><b>@${esc(l.u)}</b><small>${esc(l.nome)}${l.seg?" · "+(l.seg>=1000?(l.seg/1000).toFixed(l.seg>=10000?0:1).replace(".",",")+" mil":l.seg)+" seguidores":""}</small></a>`).join("")}</div>`:""}`;
     $("mais").hidden=r.length<=st.n;$("maistx").textContent=`Mostrando ${vis.length} de ${r.length}`;
     [...$("tabs").children].forEach(b=>{b.classList.toggle("on",b.dataset.t===st.tab);b.setAttribute("aria-selected",b.dataset.t===st.tab)});
     return;
@@ -546,13 +549,14 @@ fetch("instagram.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   const FORA=new Set(["sportynetbrasil","ripfutebolclube","quintino_futebol_clube","mfutebolisticos","lojasguaibim","vintagetimebr","camisetaemoldurada","encontrodebrecho.s","carioca_sport","retroriotstudio","deluxe_thrift.shop"]);
   const eLoja=(u,v)=>{const t=sa((v.bio||"")+" "+(v.nome||"")+" "+u);return !FORA.has(u)&&VENDA.test(t)&&FUT.test(t)&&!NAO.test(t)};
   const comPost=new Set(posts.map(x=>x.perfil));
-  const lojas=Object.entries(d.perfis).filter(([u,v])=>v.status==="ok"&&(!FORA.has(u)&&(comPost.has(u)||eLoja(u,v)))).map(([u,v])=>({u,nome:v.nome||u,seg:v.seguidores||0,foto:v.foto||""})).sort((a,b)=>b.seg-a.seg);
+  const FIXAS=new Set(["lojadovitoriaoficial","lojadoleaocapemi","barganheibrecho","brechodofutebolfsa"]);
+  const lojas=Object.entries(d.perfis).filter(([u,v])=>v.status==="ok"&&(!FORA.has(u)&&(FIXAS.has(u)||comPost.has(u)||eLoja(u,v)))).map(([u,v])=>({u,nome:v.nome||u,seg:v.seguidores||0,foto:v.foto||"",fx:FIXAS.has(u)})).sort((a,b)=>(b.fx-a.fx)||(b.seg-a.seg));
   if(!lojas.length)return;
-  const top=new Set(lojas.slice(0,30).map(l=>l.u));const ps=posts.filter(p=>top.has(p.perfil)).sort((a,b)=>(a.vendida?1:0)-(b.vendida?1:0)||(b.data||"").localeCompare(a.data||"")).slice(0,24);
+  const ps=posts.sort((a,b)=>(a.vendida?1:0)-(b.vendida?1:0)||(b.data||"").localeCompare(a.data||"")).slice(0,24);
   const fmt=n=>n>=1000?(n/1000).toFixed(n>=10000?0:1).replace(".",",")+" mil":String(n);
   const lk=l=>`https://www.instagram.com/${encodeURIComponent(l.u)}/`;
-  const gr=lojas.slice(0,30),pq=lojas.slice(30);
-  IGP=posts.filter(p=>top.has(p.perfil));igtab();
+  const gr=lojas.slice(0,34);
+  IGP=posts;IGL=lojas.slice(0,34);igtab();if(st.tab==="ig")render();
   const pc=ps.length?`<h3 class="sub">Postado agora</h3><div class="grid ipo">${ps.map(igcard).join("")}</div>`:"";
   $("ilojas").innerHTML=pc+(gr.length?`<h3 class="sub">Lojas em destaque</h3><div class="ilj">${gr.map(l=>`<a href="${lk(l)}" target="_blank" rel="noopener"><b>@${esc(l.u)}</b><small>${esc(l.nome)}${l.seg?" · "+fmt(l.seg)+" seguidores":""}</small></a>`).join("")}</div>`:"");
   $("insta").hidden=false;
