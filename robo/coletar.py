@@ -25,6 +25,10 @@ ARQ_DADOS = os.path.join(RAIZ, "docs", "dados.json")
 ARQ_BLOQUEIOS = os.path.join(RAIZ, "robo", "bloqueios.json")
 ARQ_OCULTOS = os.path.join(RAIZ, "robo", "ocultos.json")
 DIAS_GUARDAR_VENDIDAS = 120
+# Mercado Livre e OLX são lidos por páginas de busca, que mostram só parte dos anúncios e mudam a ordem
+# todo dia: sumir da busca não quer dizer vendido. Só conta como vendido depois desses dias sem aparecer.
+LOJAS_DE_BUSCA = {"Mercado Livre", "OLX"}
+DIAS_SUMIDO_BUSCA = 7
 # Buscador (Tavily): 1.000 créditos grátis por mês, 1 crédito por pesquisa.
 # 4 rodadas por dia (5h, 11h, 17h e 23h) x 6 pesquisas = ~744 por mês.
 # Trava de segurança: para em 850 no mês, sobrando folga para testes.
@@ -689,10 +693,22 @@ def juntar(antigos, novos_por_fonte, fontes_ok, agora):
         # link que não é de um anúncio de verdade (página de busca) não entra
         if (a["loja"] == "OLX" and not OLX_ANUNCIO.search(a["url"])) or (a["loja"] == "Mercado Livre" and not ML_ANUNCIO.search(a["url"])):
             continue
+        de_busca = a["loja"] in LOJAS_DE_BUSCA and a.get("origem") != "buscador"
+        limite_sumido = (agora - timedelta(days=DIAS_SUMIDO_BUSCA)).strftime("%Y-%m-%d")
+        # Anúncio de busca marcado como vendido só porque não apareceu numa leitura: volta enquanto foi visto há pouco
+        if de_busca and not a.get("disponivel") and a.get("vendida_em") and a.get("visto_em", "") >= limite_sumido:
+            a["disponivel"] = True
+            a.pop("vendida_em", None)
         # Sumiu de uma loja que foi lida com sucesso hoje: considera vendida
         if a["loja"] in fontes_ok and a.get("visto_em") != hoje and a.get("disponivel"):
             limite_busca = (agora - timedelta(days=14)).strftime("%Y-%m-%d")
-            if a.get("origem") != "buscador" or a.get("visto_em", hoje) < limite_busca:
+            if a.get("origem") == "buscador":
+                vendida = a.get("visto_em", hoje) < limite_busca
+            elif de_busca:
+                vendida = a.get("visto_em", hoje) < limite_sumido
+            else:
+                vendida = True  # loja lida por inteiro: se sumiu, saiu do catálogo
+            if vendida:
                 a["disponivel"] = False
                 a["vendida_em"] = hoje
         if not a["disponivel"] and a.get("vendida_em", hoje) < limite:

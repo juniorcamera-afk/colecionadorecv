@@ -138,6 +138,8 @@ def foto_da_pagina(link):
         foto = html.unescape(m.group(1)) if m else ""
         if foto and e_mercadolivre(link) and not re.search(r"mlstatic\.com/D_", foto):
             return ""  # tela de segurança do Mercado Livre: a imagem é o logo, não o produto
+        if foto and re.search(r"shopee|shp\.ee", link, re.I) and not re.search(r"susercontent\.com/file/|/file/", foto):
+            return ""  # página genérica da Shopee: a imagem é o logo da loja, não o produto
         return foto
     except requests.RequestException:
         return ""
@@ -180,7 +182,23 @@ def ler_planilha():
             foto = foto_planilha  # não baixou: o site mostra a imagem direto da loja
         itens.append({"id": chave, "link": link, "nome": nome[:120], "preco": preco_br(ln.get("preco")),
                       "foto": foto, "loja": loja_de(link), "categoria": ln.get("categoria", "").strip().capitalize()})
+    tirar_logos(itens)
     return itens
+
+
+def tirar_logos(itens, minimo=3):
+    """A mesma imagem em vários produtos diferentes é o logo da loja, não a foto do produto: apaga e deixa sem foto."""
+    grupos = {}
+    for it in itens:
+        f = it["foto"]
+        if f and not f.startswith("http") and (DOCS / f).exists():
+            grupos.setdefault(hashlib.md5((DOCS / f).read_bytes()).hexdigest(), []).append(it)
+    for grupo in grupos.values():
+        if len(grupo) >= minimo:
+            print(f"achados: mesma imagem em {len(grupo)} produtos (logo da loja), tirada")
+            for it in grupo:
+                (DOCS / it["foto"]).unlink(missing_ok=True)
+                it["foto"] = ""
 
 
 def card(it):
