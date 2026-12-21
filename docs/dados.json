@@ -1,5 +1,5 @@
 {
- "atualizado_em": "21/12/2026 às 11:17",
+ "atualizado_em": "21/12/2026 às 12:05",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 12,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "BK Camisas",
@@ -128,21 +128,22 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "21/12/2026 11:17"
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 50,
-   "ultima_leitura": "21/12/2026 11:17"
+   "qtd": 62,
+   "ultima_leitura": "21/12/2026 12:05"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "buscador só roda às 11h, 17h, 23h (cota grátis)",
    "qtd": 3,
    "ultima_leitura": "21/12/2026 11:17"
   }
@@ -960,7 +961,7 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Dona Sara",
+   "local": "",
    "desde": "2026-11-30",
    "visto_em": "2026-12-21",
    "pid": "6d125ae286"
@@ -1016,7 +1017,7 @@
    "tamanho": "GG",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Dona Sara",
+   "local": "",
    "desde": "2026-11-30",
    "visto_em": "2026-12-21",
    "pid": "984bd4b026"
@@ -1316,7 +1317,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-10",
+   "visto_em": "2026-12-21",
    "pid": "703d0708aa"
   },
   {
@@ -1333,7 +1334,7 @@
    "origem": "buscador",
    "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-10",
+   "visto_em": "2026-12-21",
    "pid": "476271485e"
   },
   {
@@ -1490,7 +1491,7 @@
    "tamanho": "G",
    "tipo": "",
    "origem": "buscador",
-   "local": "Abreu e Lima, Caetés III",
+   "local": "",
    "desde": "2026-12-01",
    "visto_em": "2026-12-21",
    "pid": "07343ea34a"
@@ -1507,7 +1508,7 @@
    "tamanho": "",
    "tipo": "",
    "origem": "buscador",
-   "local": "Fortaleza, Messejana",
+   "local": "",
    "desde": "2026-12-01",
    "visto_em": "2026-12-21",
    "pid": "a6bd8fc8d7"
@@ -1618,10 +1619,10 @@
    "pid": "dbe578f585"
   },
   {
-   "titulo": "Camisa Vitória Volt 2023 II Reserva - Tamanho GG - Roupas",
+   "titulo": "Camisa Vitória Volt 2023 II Reserva - Tamanho GG",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-volt-2023-ii-reserva-tamanho-gg-1552166435",
-   "preco": 120.0,
+   "preco": 230.0,
    "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/72/724618222694584.webp",
    "disponivel": true,
@@ -1629,9 +1630,10 @@
    "tamanho": "GG",
    "tipo": "",
    "origem": "buscador",
+   "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-11",
-   "preco_tentativas_jina": 1,
+   "preco_anterior": 120.0,
+   "visto_em": "2026-12-21",
    "pid": "21e224a6ac"
   },
   {
@@ -1686,10 +1688,10 @@
    "pid": "834d415e3d"
   },
   {
-   "titulo": "Camisa Vitória Campanha de Sangue 2012 - Tamanho M - Roupas - Pituba, Salvador 1552162004",
+   "titulo": "Camisa Vitória Campanha de Sangue 2012 - Tamanho M",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-campanha-de-sangue-2012-tamanho-m-1552162004",
-   "preco": 500.0,
+   "preco": 400.0,
    "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/39/398678229955496.webp",
    "disponivel": true,
@@ -1697,9 +1699,10 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
+   "local": "Salvador, Pituba",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-09",
-   "preco_tentativas_jina": 1,
+   "preco_anterior": 500.0,
+   "visto_em": "2026-12-21",
    "pid": "d6a833c78f"
   },
   {
@@ -1748,7 +1751,7 @@
    "tamanho": "P",
    "tipo": "",
    "origem": "buscador",
-   "local": "Fortaleza, Jardim Guanabara",
+   "local": "",
    "desde": "2026-12-01",
    "visto_em": "2026-12-21",
    "pid": "a7dde419ac"
@@ -2041,9 +2044,9 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Dona Sara",
+   "local": "",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-20",
+   "visto_em": "2026-12-21",
    "pid": "a4abf74ddb"
   },
   {
@@ -2077,7 +2080,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-20",
+   "visto_em": "2026-12-21",
    "pid": "0b030a0e29"
   },
   {
@@ -2183,6 +2186,23 @@
    "pid": "6be743b484"
   },
   {
+   "titulo": "Camisa Vitória Penalty 2013 Titular OAS Imóveis Feminina - Tamanho GG",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-penalty-2013-titular-oas-imoveis-feminina-tamanho-gg-1552162631",
+   "preco": 120.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/39/397608585501424.webp",
+   "disponivel": true,
+   "ano": 2013,
+   "tamanho": "GG",
+   "tipo": "",
+   "origem": "buscador",
+   "local": "Salvador, Pituba",
+   "desde": "2026-12-01",
+   "visto_em": "2026-12-21",
+   "pid": "f4a89066c2"
+  },
+  {
    "titulo": "Camisa vitória - Roupas Esportivas",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/esportes-e-lazer/roupas-esportivas/camisa-vitoria-1528999636",
@@ -2218,7 +2238,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-20",
+   "visto_em": "2026-12-21",
    "pid": "96d1d1c5c4"
   },
   {
@@ -3033,7 +3053,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-12",
-   "visto_em": "2026-12-20",
+   "visto_em": "2026-12-21",
    "pid": "7df8e822ce"
   },
   {
@@ -3301,7 +3321,7 @@
    "local": "São Paulo, Vila Carrão",
    "desde": "2026-12-15",
    "preco_anterior": 79.0,
-   "visto_em": "2026-12-20",
+   "visto_em": "2026-12-21",
    "pid": "7c33abda45"
   },
   {
@@ -4187,7 +4207,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-17",
-   "visto_em": "2026-12-20",
+   "visto_em": "2026-12-21",
    "pid": "3ba120d926"
   },
   {
@@ -5110,24 +5130,6 @@
    "desde": "2026-12-01",
    "visto_em": "2026-12-03",
    "pid": "31ee971e8b",
-   "vendida_em": "2026-12-18"
-  },
-  {
-   "titulo": "Camisa Vitória Penalty 2013 Titular OAS Imóveis Feminina - Tamanho GG",
-   "loja": "OLX",
-   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-penalty-2013-titular-oas-imoveis-feminina-tamanho-gg-1552162631",
-   "preco": 120.0,
-   "preco_de": null,
-   "foto": "https://img.olx.com.br/thumbs700x500/39/397608585501424.webp",
-   "disponivel": false,
-   "ano": 2013,
-   "tamanho": "GG",
-   "tipo": "",
-   "origem": "buscador",
-   "local": "Salvador, Pituba",
-   "desde": "2026-12-01",
-   "visto_em": "2026-12-03",
-   "pid": "f4a89066c2",
    "vendida_em": "2026-12-18"
   },
   {
