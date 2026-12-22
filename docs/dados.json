@@ -1,5 +1,5 @@
 {
- "atualizado_em": "22/12/2026 às 12:17",
+ "atualizado_em": "22/12/2026 às 13:00",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "22/12/2026 12:17"
+   "ultima_leitura": "22/12/2026 13:00"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 12,
-   "ultima_leitura": "22/12/2026 12:17"
+   "ultima_leitura": "22/12/2026 13:00"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,13 +23,14 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "22/12/2026 12:17"
+   "ultima_leitura": "22/12/2026 13:00"
   },
   {
    "nome": "Vestiário Futebol",
    "tipo": "woocommerce",
    "site": "https://vestiariofutebol.com.br",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "HTTPSConnectionPool(host='vestiariofutebol.com.br', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/produ",
    "qtd": 6,
    "ultima_leitura": "22/12/2026 12:17"
   },
@@ -39,7 +40,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "22/12/2026 12:17"
+   "ultima_leitura": "22/12/2026 13:00"
   },
   {
    "nome": "Minas Retrô",
@@ -47,13 +48,14 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "22/12/2026 12:17"
+   "ultima_leitura": "22/12/2026 13:00"
   },
   {
    "nome": "Hall da Fama",
    "tipo": "woocommerce",
    "site": "https://halldafama.com.br",
-   "estado": "ok",
+   "estado": "erro",
+   "erro": "HTTPSConnectionPool(host='halldafama.com.br', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?se",
    "qtd": 6,
    "ultima_leitura": "22/12/2026 12:17"
   },
@@ -63,7 +65,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "22/12/2026 12:17"
+   "ultima_leitura": "22/12/2026 13:00"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +73,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "22/12/2026 12:17"
+   "ultima_leitura": "22/12/2026 13:00"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +81,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "22/12/2026 12:17"
+   "ultima_leitura": "22/12/2026 13:00"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +89,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "22/12/2026 12:17"
+   "ultima_leitura": "22/12/2026 13:00"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +97,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "22/12/2026 12:17"
+   "ultima_leitura": "22/12/2026 13:00"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +105,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "22/12/2026 12:17"
+   "ultima_leitura": "22/12/2026 13:00"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +113,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "22/12/2026 12:17"
+   "ultima_leitura": "22/12/2026 13:00"
   },
   {
    "nome": "BK Camisas",
@@ -128,15 +130,15 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "22/12/2026 12:17"
+   "ultima_leitura": "22/12/2026 13:00"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 54,
-   "ultima_leitura": "22/12/2026 12:17"
+   "qtd": 57,
+   "ultima_leitura": "22/12/2026 13:00"
   },
   {
    "nome": "Mercado Livre",
@@ -1751,7 +1753,7 @@
    "tamanho": "P",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "Fortaleza, Jardim Guanabara",
    "desde": "2026-12-01",
    "visto_em": "2026-12-22",
    "pid": "a7dde419ac"
