@@ -1,5 +1,5 @@
 {
- "atualizado_em": "23/12/2026 às 13:17",
+ "atualizado_em": "23/12/2026 às 14:01",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "23/12/2026 13:17"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 12,
-   "ultima_leitura": "23/12/2026 13:17"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,16 +23,15 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "23/12/2026 13:17"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "Vestiário Futebol",
    "tipo": "woocommerce",
    "site": "https://vestiariofutebol.com.br",
-   "estado": "erro",
-   "erro": "HTTPSConnectionPool(host='vestiariofutebol.com.br', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/produ",
+   "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "23/12/2026 13:00"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "Memórias do Esporte",
@@ -40,25 +39,23 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "23/12/2026 13:17"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "Minas Retrô",
    "tipo": "woocommerce",
    "site": "https://minasretro.com.br",
-   "estado": "erro",
-   "erro": "HTTP 403",
+   "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "23/12/2026 13:00"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "Hall da Fama",
    "tipo": "woocommerce",
    "site": "https://halldafama.com.br",
-   "estado": "erro",
-   "erro": "HTTPSConnectionPool(host='halldafama.com.br', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?se",
+   "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "23/12/2026 13:00"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "Chanti Sports",
@@ -66,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "23/12/2026 13:17"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "Arara de Jogo",
@@ -74,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "23/12/2026 13:17"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "Atrox Casual Club",
@@ -82,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "23/12/2026 13:17"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "Originais do Fut",
@@ -90,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "23/12/2026 13:17"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -98,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "23/12/2026 13:17"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -106,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "23/12/2026 13:17"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "Futclassics",
@@ -114,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "23/12/2026 13:17"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "BK Camisas",
@@ -131,15 +128,15 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "23/12/2026 13:17"
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 54,
-   "ultima_leitura": "23/12/2026 13:17"
+   "qtd": 51,
+   "ultima_leitura": "23/12/2026 14:01"
   },
   {
    "nome": "Mercado Livre",
@@ -1579,7 +1576,7 @@
    "tamanho": "",
    "tipo": "Autografada",
    "origem": "buscador",
-   "local": "",
+   "local": "Salvador, Campinas de Pirajá",
    "desde": "2026-12-01",
    "preco_anterior": 800.0,
    "visto_em": "2026-12-23",
