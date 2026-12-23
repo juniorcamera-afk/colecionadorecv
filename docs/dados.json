@@ -1,5 +1,5 @@
 {
- "atualizado_em": "22/12/2026 às 22:17",
+ "atualizado_em": "22/12/2026 às 22:23",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 12,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "BK Camisas",
@@ -128,15 +128,15 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "22/12/2026 22:17"
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 11,
-   "ultima_leitura": "22/12/2026 22:17"
+   "qtd": 39,
+   "ultima_leitura": "22/12/2026 22:23"
   },
   {
    "nome": "Mercado Livre",
@@ -4529,6 +4529,23 @@
    "desde": "2026-12-22",
    "visto_em": "2026-12-22",
    "pid": "85e9d9cd56"
+  },
+  {
+   "titulo": "Camisa Vitória VOLT Jogo 1 Nova - Encomenda",
+   "loja": "OLX",
+   "url": "https://sc.olx.com.br/florianopolis-e-regiao/roupas/camisa-vitoria-volt-jogo-1-nova-encomenda-1563112987",
+   "preco": 149.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/84/842626836272448.webp",
+   "disponivel": true,
+   "ano": null,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "local": "Criciúma, Jardim Maristela",
+   "desde": "2026-12-22",
+   "visto_em": "2026-12-22",
+   "pid": "11aea0b555"
   },
   {
    "titulo": "Camisa Vitória Volt 2025 Lucas Arcanjo goleiro",
