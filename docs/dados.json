@@ -1,5 +1,5 @@
 {
- "atualizado_em": "24/12/2026 às 05:17",
+ "atualizado_em": "24/12/2026 às 06:04",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "24/12/2026 05:17"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "24/12/2026 05:17"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,16 +23,15 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "24/12/2026 05:17"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "Vestiário Futebol",
    "tipo": "woocommerce",
    "site": "https://vestiariofutebol.com.br",
-   "estado": "erro",
-   "erro": "HTTPSConnectionPool(host='vestiariofutebol.com.br', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/produ",
+   "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "24/12/2026 04:26"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "Memórias do Esporte",
@@ -40,25 +39,23 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "24/12/2026 05:17"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "Minas Retrô",
    "tipo": "woocommerce",
    "site": "https://minasretro.com.br",
-   "estado": "erro",
-   "erro": "HTTP 403",
+   "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "24/12/2026 04:26"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "Hall da Fama",
    "tipo": "woocommerce",
    "site": "https://halldafama.com.br",
-   "estado": "erro",
-   "erro": "HTTPSConnectionPool(host='halldafama.com.br', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?se",
+   "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "24/12/2026 04:26"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "Chanti Sports",
@@ -66,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "24/12/2026 05:17"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "Arara de Jogo",
@@ -74,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "24/12/2026 05:17"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "Atrox Casual Club",
@@ -82,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "24/12/2026 05:17"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "Originais do Fut",
@@ -90,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "24/12/2026 05:17"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -98,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "24/12/2026 05:17"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -106,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "24/12/2026 05:17"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "Futclassics",
@@ -114,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "24/12/2026 05:17"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "BK Camisas",
@@ -131,15 +128,15 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "24/12/2026 05:17"
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 55,
-   "ultima_leitura": "24/12/2026 05:17"
+   "qtd": 66,
+   "ultima_leitura": "24/12/2026 06:04"
   },
   {
    "nome": "Mercado Livre",
