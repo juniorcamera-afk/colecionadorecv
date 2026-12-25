@@ -1,5 +1,5 @@
 {
- "atualizado_em": "25/12/2026 às 03:17",
+ "atualizado_em": "25/12/2026 às 04:17",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "BK Camisas",
@@ -128,24 +128,23 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "25/12/2026 03:17"
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 62,
-   "ultima_leitura": "25/12/2026 03:17"
+   "qtd": 63,
+   "ultima_leitura": "25/12/2026 04:17"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 11h, 17h, 23h (cota grátis)",
-   "qtd": 46,
-   "ultima_leitura": "25/12/2026 02:17"
+   "estado": "ok",
+   "qtd": 21,
+   "ultima_leitura": "25/12/2026 04:17"
   }
  ],
  "buscador_uso": {
@@ -4693,6 +4692,22 @@
    "desde": "2026-12-25",
    "visto_em": "2026-12-25",
    "pid": "e36200b408"
+  },
+  {
+   "titulo": "Camiseta Vitoria Lula Gráfico Linhas Vermelha E Azul Estrela Marinho G",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camiseta-vitoria-lula-grafico-linhas-vermelha-e-azul-estrela/up/MLBU5732838791",
+   "preco": 34.14,
+   "preco_de": null,
+   "foto": "http://http2.mlstatic.com/D_NQ_NP_991364-MLB120664130549_112026-F.jpg",
+   "disponivel": true,
+   "ano": null,
+   "tamanho": "G",
+   "tipo": "",
+   "origem": "loja",
+   "desde": "2026-12-25",
+   "visto_em": "2026-12-25",
+   "pid": "51c3bae5b2"
   },
   {
    "titulo": "Camisa Vitória - 94",
