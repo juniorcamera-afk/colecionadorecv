@@ -743,6 +743,19 @@ def carregar_bloqueios():
     }
 
 
+# Coisas que não são camisa nem item do Vitória e aparecem só porque o título tem "vitória" (ex.: rodas "Gold Vitoria")
+NAO_E_CAMISA = re.compile(
+    r" (?:rodas?|aro \d+|pneus?|calotas?|carros?|automotiv\w*|honda|civic|volkswagen|chevrolet|toyota|hyundai|"
+    r"motos?|motocicleta|volante|farol|retrovisor|parachoque|para choque|livros?|dedeira|chaveiro automotivo) ")
+# No Mercado Livre e na OLX a busca traz de tudo: lá só entra o que tem cara de camisa ou de peça do clube
+CARA_DE_CAMISA = re.compile(
+    r" (?:camisas?|camiseta|manto|uniforme|jaqueta|agasalho|blusa|regata|polo|shorts?|calcao|meiao|bone|moletom|"
+    r"corta vento|casaco|kit|conjunto|body|baby ?look|infantil|goleiro|treino|jogo|cachecol|toalha|bandeira|"
+    r"ec vitoria|esporte clube vitoria|leao|rubro negro|volt|penalty|topper|dellerba|kappa|umbro|diadora|lotto|puma|"
+    r"adidas|nike|super bolla|finta|asics|retro|original|oficial|licenciad\w*|basquete|premium|"
+    r"(?:19|20)\d\d|pp|p|m|g|gg|xg|xgg|eg) ")
+
+
 def motivo_bloqueio(a, regras):
     """Diz por que o anúncio não deve aparecer no site (ou None se está liberado)."""
     k = chave(a.get("url"))
@@ -756,6 +769,10 @@ def motivo_bloqueio(a, regras):
             return "palavra bloqueada: " + palavra
     if BAHIA_RIVAL.search(BAHIA_PERMITIDA.sub(" ", t)):
         return "cita o Bahia"
+    if NAO_E_CAMISA.search(t):
+        return "não é camisa nem item do Vitória"
+    if a.get("loja") in LOJAS_DE_BUSCA and not CARA_DE_CAMISA.search(t):
+        return "não parece camisa nem item do Vitória"
     return None
 
 
