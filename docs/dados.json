@@ -1,5 +1,5 @@
 {
- "atualizado_em": "26/12/2026 às 16:47",
+ "atualizado_em": "26/12/2026 às 17:17",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "BK Camisas",
@@ -128,30 +128,28 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "26/12/2026 16:47"
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 11h, 17h, 23h (cota grátis)",
-   "qtd": 6,
-   "ultima_leitura": "26/12/2026 16:17"
+   "estado": "ok",
+   "qtd": 49,
+   "ultima_leitura": "26/12/2026 17:17"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 11h, 17h, 23h (cota grátis)",
+   "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "26/12/2026 11:49"
+   "ultima_leitura": "26/12/2026 17:17"
   }
  ],
  "buscador_uso": {
   "mes": "2026-12",
-  "creditos": 726,
+  "creditos": 731,
   "dia": "2026-12-26",
   "inicio_dia": 720
  },
@@ -946,7 +944,7 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-11-30",
    "visto_em": "2026-12-26",
    "pid": "6d125ae286"
@@ -1135,8 +1133,8 @@
    "titulo": "Camisa oficial do vitória GG 2026",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-oficial-do-vitoria-gg-2026-1524664664",
-   "preco": 180.0,
-   "preco_de": 250.0,
+   "preco": 250.0,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/33/330660554594619.webp",
    "disponivel": true,
    "ano": 2026,
@@ -1145,7 +1143,7 @@
    "origem": "buscador",
    "local": "Salvador, Acupe de Brotas",
    "desde": "2026-12-01",
-   "preco_anterior": 250.0,
+   "preco_anterior": 180.0,
    "visto_em": "2026-12-26",
    "pid": "25aaa141e3"
   },
@@ -1153,8 +1151,8 @@
    "titulo": "camisa oficial do vitória, marca volt, edição especial mufasa o rei leão, tamanho p",
    "loja": "OLX",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/roupas/camisa-oficial-do-vitoria-marca-volt-edicao-especial-mufasa-o-rei-leao-tamanho-p-1545834926",
-   "preco": 349.0,
-   "preco_de": 399.0,
+   "preco": 399.0,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/69/691623217413852.webp",
    "disponivel": true,
    "ano": null,
@@ -1163,7 +1161,7 @@
    "origem": "buscador",
    "local": "São Paulo, Brooklin Paulista",
    "desde": "2026-12-01",
-   "preco_anterior": 399.0,
+   "preco_anterior": 349.0,
    "visto_em": "2026-12-26",
    "pid": "123f2fd92a"
   },
@@ -1197,7 +1195,7 @@
    "tamanho": "GG",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-12-01",
    "visto_em": "2026-12-26",
    "pid": "fe5be2d03a"
@@ -1223,8 +1221,8 @@
    "titulo": "Camisa EC Vitória - Especial Lampions League - Oficial Volt",
    "loja": "OLX",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/roupas/camisa-ec-vitoria-especial-lampions-league-oficial-volt-1443078117",
-   "preco": 145.0,
-   "preco_de": 149.0,
+   "preco": 149.0,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/12/127505813859448.webp",
    "disponivel": true,
    "ano": null,
@@ -1233,7 +1231,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Joaniza",
    "desde": "2026-12-01",
-   "preco_anterior": 149.0,
+   "preco_anterior": 145.0,
    "visto_em": "2026-12-26",
    "pid": "39e92c2ab9"
   },
@@ -1361,17 +1359,17 @@
    "titulo": "camisa retrô do vitória 1972",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-retro-do-vitoria-1972-1531262550",
-   "preco": 180.0,
-   "preco_de": 200.0,
+   "preco": 200.0,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/78/785668793968716.webp",
    "disponivel": true,
    "ano": 1972,
    "tamanho": "",
    "tipo": "Retrô",
    "origem": "buscador",
-   "local": "",
+   "local": "Salvador, Santo Antônio",
    "desde": "2026-12-01",
-   "preco_anterior": 200.0,
+   "preco_anterior": 180.0,
    "visto_em": "2026-12-26",
    "pid": "47208e4bb7"
   },
@@ -1415,8 +1413,8 @@
    "titulo": "Camisa do Vitória Brasileirão 1993 Raridade - Retrô Nova",
    "loja": "OLX",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/roupas/camisa-do-vitoria-brasileirao-1993-raridade-retro-nova-1338880755",
-   "preco": 79.0,
-   "preco_de": 99.0,
+   "preco": 99.0,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/60/602486699811154.webp",
    "disponivel": true,
    "ano": 1993,
@@ -1425,7 +1423,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Fernandes",
    "desde": "2026-12-01",
-   "preco_anterior": 99.0,
+   "preco_anterior": 79.0,
    "visto_em": "2026-12-26",
    "pid": "1276ab9f5f"
   },
@@ -1433,8 +1431,8 @@
    "titulo": "Camisa do Vitória",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-do-vitoria-1278210760",
-   "preco": 10.0,
-   "preco_de": 32.0,
+   "preco": 32.0,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/52/522449853300906.webp",
    "disponivel": true,
    "ano": null,
@@ -1443,7 +1441,7 @@
    "origem": "buscador",
    "local": "Salvador, Lobato",
    "desde": "2026-12-01",
-   "preco_anterior": 32.0,
+   "preco_anterior": 10.0,
    "visto_em": "2026-12-26",
    "pid": "b5862d4cc4"
   },
@@ -1536,8 +1534,8 @@
    "titulo": "Camisa do vitória autografada pelos jogadores",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-do-vitoria-autografada-pelos-jogadores-1553221082",
-   "preco": 600.0,
-   "preco_de": 800.0,
+   "preco": 800.0,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/20/202648343731419.webp",
    "disponivel": true,
    "ano": null,
@@ -1546,7 +1544,7 @@
    "origem": "buscador",
    "local": "Salvador, Campinas de Pirajá",
    "desde": "2026-12-01",
-   "preco_anterior": 800.0,
+   "preco_anterior": 600.0,
    "visto_em": "2026-12-26",
    "pid": "0233323c1a"
   },
@@ -1554,8 +1552,8 @@
    "titulo": "Camisa Vitória Retrô Masculina",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-retro-masculina-1543971708",
-   "preco": 200.0,
-   "preco_de": 230.0,
+   "preco": 230.0,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/44/443663695109977.webp",
    "disponivel": true,
    "ano": null,
@@ -1564,7 +1562,7 @@
    "origem": "buscador",
    "local": "Salvador, Trobogy",
    "desde": "2026-12-01",
-   "preco_anterior": 230.0,
+   "preco_anterior": 200.0,
    "visto_em": "2026-12-26",
    "pid": "dd3db1327f"
   },
@@ -1814,8 +1812,8 @@
    "titulo": "Camisa Vitória 2 Masculina",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-2-masculina-1550043008",
-   "preco": 139.0,
-   "preco_de": 147.0,
+   "preco": 147.0,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/96/965695587216913.webp",
    "disponivel": true,
    "ano": null,
@@ -1824,7 +1822,7 @@
    "origem": "buscador",
    "local": "Salvador, São Gonçalo",
    "desde": "2026-12-01",
-   "preco_anterior": 147.0,
+   "preco_anterior": 139.0,
    "visto_em": "2026-12-26",
    "pid": "9570e7c6c2"
   },
@@ -1961,7 +1959,7 @@
    "tamanho": "",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "Salvador, Santo Antônio",
    "desde": "2026-12-01",
    "visto_em": "2026-12-26",
    "pid": "010f921b98"
@@ -2670,8 +2668,8 @@
    "titulo": "Camisa Vitória Brasil",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-brasil-1558171051",
-   "preco": 200.0,
-   "preco_de": 220.0,
+   "preco": 220.0,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/88/881652950783725.webp",
    "disponivel": true,
    "ano": null,
@@ -2680,7 +2678,7 @@
    "origem": "buscador",
    "local": "Salvador, Imbuí",
    "desde": "2026-12-06",
-   "preco_anterior": 220.0,
+   "preco_anterior": 200.0,
    "visto_em": "2026-12-26",
    "pid": "ef28bf7524"
   },
@@ -2874,8 +2872,8 @@
    "titulo": "Camisa Vitoria Retrô 1972",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-retro-1972-1545519415",
-   "preco": 120.0,
-   "preco_de": 150.0,
+   "preco": 150.0,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/46/463694339497084.webp",
    "disponivel": true,
    "ano": 1972,
@@ -2884,7 +2882,7 @@
    "origem": "buscador",
    "local": "Salvador, Campinas de Pirajá",
    "desde": "2026-12-13",
-   "preco_anterior": 150.0,
+   "preco_anterior": 120.0,
    "visto_em": "2026-12-26",
    "pid": "75ea6252ef"
   },
@@ -2900,7 +2898,7 @@
    "tamanho": "",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "Brasília, Recanto das Emas",
    "desde": "2026-12-13",
    "visto_em": "2026-12-26",
    "pid": "12c32c141a"
@@ -3149,7 +3147,7 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "Salvador, Cajazeiras VIII",
    "desde": "2026-12-16",
    "visto_em": "2026-12-26",
    "pid": "64484b1625"
@@ -3955,8 +3953,8 @@
    "titulo": "Camisa Vitória II 2026",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-vitoria-ii-2026-1561775008",
-   "preco": 175.0,
-   "preco_de": 185.0,
+   "preco": 185.0,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/50/504635710007192.webp",
    "disponivel": true,
    "ano": 2026,
@@ -3965,7 +3963,7 @@
    "origem": "buscador",
    "local": "Salvador, Cabula",
    "desde": "2026-12-17",
-   "preco_anterior": 185.0,
+   "preco_anterior": 175.0,
    "visto_em": "2026-12-26",
    "pid": "9f97b26fba"
   },
@@ -4335,8 +4333,8 @@
    "titulo": "Camisa do Vitória (GG) e (G) - Promoção fim de ano",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-do-vitoria-gg-e-g-promocao-fim-de-ano-1549932472",
-   "preco": 25.0,
-   "preco_de": 45.0,
+   "preco": 45.0,
+   "preco_de": null,
    "foto": "https://img.olx.com.br/thumbs700x500/17/178644462088770.webp",
    "disponivel": true,
    "ano": null,
@@ -4345,6 +4343,7 @@
    "origem": "buscador",
    "local": "Salvador, Amaralina",
    "desde": "2026-12-23",
+   "preco_anterior": 25.0,
    "visto_em": "2026-12-26",
    "pid": "5d75160883"
   },
