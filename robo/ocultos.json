@@ -2,24 +2,6 @@
  "_obs": "Anúncios escondidos do site. Para liberar um, cole o link em links_liberados no bloqueios.json.",
  "ocultos": [
   {
-   "motivo": "não parece camisa nem item do Vitória",
-   "titulo": "Marcado Pela Vitória - Silvestre Chojnacki (em Memória) - Cr",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/marcado-pela-vitoria--silvestre-chojnacki-em-memoria--cr/up/MLBU5770882283"
-  },
-  {
-   "motivo": "não é camisa nem item do Vitória",
-   "titulo": "Dedeira Moeda Antiga Time Mengo, Timão, Palm, Vitoria, Bahia",
-   "loja": "Mercado Livre",
-   "url": "https://produto.mercadolivre.com.br/MLB-5966703476-dedeira-moeda-antiga-time-mengo-timo-palm-vitoria-bahia-_JM"
-  },
-  {
-   "motivo": "não é camisa nem item do Vitória",
-   "titulo": "Jogo De Rodas M41 Aro 15x6 4x100 Honda Civic Antigo City Fit Bronze Fosco - Gold Vitoria",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/jogo-de-rodas-m41-aro-15x6-4x100-honda-civic-antigo-city-fit/up/MLBU5264379309"
-  },
-  {
    "motivo": "cita o Bahia",
    "titulo": "CAMISA DA BAHIA E CAMISA DO VITÓRIA",
    "loja": "OLX",
