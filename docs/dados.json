@@ -1,5 +1,5 @@
 {
- "atualizado_em": "26/12/2026 às 20:45",
+ "atualizado_em": "26/12/2026 às 21:17",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "BK Camisas",
@@ -128,16 +128,15 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "26/12/2026 20:45"
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 11h, 17h, 23h (cota grátis)",
-   "qtd": 52,
-   "ultima_leitura": "26/12/2026 20:17"
+   "estado": "ok",
+   "qtd": 47,
+   "ultima_leitura": "26/12/2026 21:17"
   },
   {
    "nome": "Mercado Livre",
@@ -1361,17 +1360,17 @@
    "titulo": "camisa retrô do vitória 1972",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-retro-do-vitoria-1972-1531262550",
-   "preco": 200.0,
-   "preco_de": null,
+   "preco": 180.0,
+   "preco_de": 200.0,
    "foto": "https://img.olx.com.br/thumbs700x500/78/785668793968716.webp",
    "disponivel": true,
    "ano": 1972,
    "tamanho": "",
    "tipo": "Retrô",
    "origem": "buscador",
-   "local": "Salvador, Santo Antônio",
+   "local": "",
    "desde": "2026-12-01",
-   "preco_anterior": 180.0,
+   "preco_anterior": 200.0,
    "visto_em": "2026-12-26",
    "pid": "47208e4bb7"
   },
@@ -4545,6 +4544,23 @@
    "desde": "2026-12-26",
    "visto_em": "2026-12-26",
    "pid": "21bf0b4f04"
+  },
+  {
+   "titulo": "Camisa 1 do Vitória modelo torcedor 26/27",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/regiao-de-feira-de-santana-e-alagoinhas/roupas/camisa-1-do-vitoria-modelo-torcedor-26-27-1563946619",
+   "preco": 129.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/53/539603359622897.webp",
+   "disponivel": true,
+   "ano": 2026,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "local": "Alagoinhas, Terezópolis",
+   "desde": "2026-12-26",
+   "visto_em": "2026-12-26",
+   "pid": "2ee65150a7"
   },
   {
    "titulo": "Camisa Vitória - 94",
