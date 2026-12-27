@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-PNQKLF9S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Colecionador 1899 · Camisas do Leão da Barra em um só lugar</title>
@@ -533,6 +540,10 @@ const montar=d=>{
   $("upd").textContent="Atualizado em "+(d.atualizado_em||"");
   window.addEventListener("hashchange",()=>{if(location.hash==="#lojas")$("ljd").open=true});if(location.hash==="#lojas")$("ljd").open=true;
   ["q","tam","orig","ord","vend"].forEach(id=>$(id).addEventListener("input",()=>{st.n=PAG;render()}));
+  // busca no Analytics: o termo vai para o endereço (?q=), que o Google lê como "busca no site"
+  {const u0=new URLSearchParams(location.search).get("q");if(u0&&!$("q").value)$("q").value=u0;
+   let tb,ult=u0||"";$("q").addEventListener("input",()=>{clearTimeout(tb);tb=setTimeout(()=>{const t=$("q").value.trim();if(t===ult)return;ult=t;
+    const u=new URL(location.href);if(t.length>1)u.searchParams.set("q",t);else u.searchParams.delete("q");history.replaceState(history.state,"",u)},1500)})}
   $("maisbt").addEventListener("click",()=>{st.n+=PAG;render()});
   render();
 };
