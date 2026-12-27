@@ -756,6 +756,13 @@ CARA_DE_CAMISA = re.compile(
     r"(?:19|20)\d\d|pp|p|m|g|gg|xg|xgg|eg) ")
 
 
+# Regra do Jorge: "nada de política sobe". Nomes, eleição, partido e as estampas do gráfico da eleição.
+POLITICA = re.compile(
+    r" (?:lula|lulinha|bolsonaro|bolsonarista|petista|lulista|janja|haddad|alckmin|eleicao|eleicoes|eleitoral|eleito|"
+    r"politica|politico|partido|presidente|presidencial|aviao da fuga|fugiu|faz o l|anistia|golpe|comunista|"
+    r"grafico|graficos|64 256|51 79) ")
+
+
 def motivo_bloqueio(a, regras):
     """Diz por que o anúncio não deve aparecer no site (ou None se está liberado)."""
     k = chave(a.get("url"))
@@ -769,6 +776,8 @@ def motivo_bloqueio(a, regras):
             return "palavra bloqueada: " + palavra
     if BAHIA_RIVAL.search(BAHIA_PERMITIDA.sub(" ", t)):
         return "cita o Bahia"
+    if POLITICA.search(t):
+        return "política"
     if NAO_E_CAMISA.search(t):
         return "não é camisa nem item do Vitória"
     if a.get("loja") in LOJAS_DE_BUSCA and not CARA_DE_CAMISA.search(t):
