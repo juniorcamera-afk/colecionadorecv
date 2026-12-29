@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20 16:50",
+ "atualizado": "2026-12-29 13:42",
  "fora": [
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-basica-casal-torcedor-56035/",
   "https://fullphone.com.br/produtos/capa/personalizados/capa-vitoria/capa-oficial-vitoria-sou-mais-vitoria-56132/",
@@ -53,7 +53,9 @@
   "https://fullphone.com.br/produtos/capa/capa-oficial-vitoria-vermelha/",
   "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-turbo/",
   "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-ultraportatil/",
-  "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-cabos-integrados/"
+  "https://fullphone.com.br/produtos/power-bank/power-bank-vitoria-cabos-integrados/",
+  "https://meli.la/21jLUxT",
+  "https://meli.la/2ZjKCaG"
  ],
  "itens": [
   {
@@ -1290,15 +1292,6 @@
    "categoria": "Camisas"
   },
   {
-   "id": "4b1e41098908",
-   "link": "https://meli.la/21jLUxT",
-   "nome": "Camisa Vitória Sc Branca 26/27 Torcedor",
-   "preco": "R$ 199,90",
-   "foto": "img/achados/4b1e41098908.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
-  },
-  {
    "id": "30da48a19ce7",
    "link": "https://meli.la/1nytDBc",
    "nome": "Camisa Vitória Réveillon Torcedor Masculino 2026",
@@ -1340,15 +1333,6 @@
    "nome": "Camisa Vitória 25/26 Home Iii Estilo Retrô Modelo Torcedor",
    "preco": "R$ 173,42",
    "foto": "img/achados/b306bfb32010.jpg",
-   "loja": "Mercado Livre",
-   "categoria": "Camisas"
-  },
-  {
-   "id": "9df0b9af5853",
-   "link": "https://meli.la/2ZjKCaG",
-   "nome": "Camiseta Branca Infantil E Adulto Vitória Mineblox",
-   "preco": "R$ 47,97",
-   "foto": "img/achados/9df0b9af5853.jpg",
    "loja": "Mercado Livre",
    "categoria": "Camisas"
   },
