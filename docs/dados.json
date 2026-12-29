@@ -1,5 +1,5 @@
 {
- "atualizado_em": "28/12/2026 às 22:17",
+ "atualizado_em": "28/12/2026 às 23:04",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "BK Camisas",
@@ -128,30 +128,28 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "28/12/2026 22:17"
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 11h, 17h, 23h (cota grátis)",
-   "qtd": 65,
-   "ultima_leitura": "28/12/2026 21:17"
+   "estado": "ok",
+   "qtd": 76,
+   "ultima_leitura": "28/12/2026 23:04"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 11h, 17h, 23h (cota grátis)",
-   "qtd": 64,
-   "ultima_leitura": "28/12/2026 19:17"
+   "estado": "ok",
+   "qtd": 1,
+   "ultima_leitura": "28/12/2026 23:04"
   }
  ],
  "buscador_uso": {
   "mes": "2026-12",
-  "creditos": 770,
+  "creditos": 773,
   "dia": "2026-12-28",
   "inicio_dia": 752
  },
@@ -946,7 +944,7 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-11-30",
    "visto_em": "2026-12-28",
    "pid": "6d125ae286"
@@ -1002,7 +1000,7 @@
    "tamanho": "GG",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-11-30",
    "visto_em": "2026-12-28",
    "pid": "984bd4b026"
@@ -1442,7 +1440,7 @@
    "tamanho": "",
    "tipo": "",
    "origem": "buscador",
-   "local": "Fortaleza, Messejana",
+   "local": "",
    "desde": "2026-12-01",
    "visto_em": "2026-12-28",
    "pid": "a6bd8fc8d7"
@@ -3835,7 +3833,7 @@
    "tamanho": "PP",
    "tipo": "",
    "origem": "buscador",
-   "local": "Salvador, Stella Maris",
+   "local": "",
    "desde": "2026-12-18",
    "visto_em": "2026-12-28",
    "pid": "23b8510a6d"
@@ -4440,6 +4438,23 @@
    "desde": "2026-12-28",
    "visto_em": "2026-12-28",
    "pid": "a273d4dfdf"
+  },
+  {
+   "titulo": "Camisa do Vitória 2027",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-do-vitoria-2027-1564372915",
+   "preco": 150.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/76/767678114928100.webp",
+   "disponivel": true,
+   "ano": 2027,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "local": "Salvador, Vila Ruy Barbosa",
+   "desde": "2026-12-28",
+   "visto_em": "2026-12-28",
+   "pid": "94d3afe052"
   },
   {
    "titulo": "Camisa Vitória - 94",
