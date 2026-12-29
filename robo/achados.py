@@ -13,6 +13,7 @@ import html
 import io
 import json
 import re
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -31,6 +32,7 @@ SINAIS_FORA = re.compile(r"produto n[aã]o (encontrado|existe|est[aá] mais disp
 
 
 FORA = []
+BLOQUEADOS = []  # links da planilha tirados de propósito (o site ao vivo também esconde)
 
 
 VERSAO_CHECAGEM = 2  # subir este número zera as falhas antigas (a v1 escondia anúncios bons do Mercado Livre)
@@ -183,7 +185,25 @@ def ler_planilha():
         itens.append({"id": chave, "link": link, "nome": nome[:120], "preco": preco_br(ln.get("preco")),
                       "foto": foto, "loja": loja_de(link), "categoria": ln.get("categoria", "").strip().capitalize()})
     tirar_logos(itens)
-    return itens
+    return tirar_bloqueados(itens)
+
+
+def tirar_bloqueados(itens):
+    """Tira os links que estão em links_bloqueados (robo/bloqueios.json) e camisas do Vitória SC de Portugal."""
+    try:
+        b = json.loads((Path(__file__).parent / "bloqueios.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        b = {}
+    fora = {u.strip() for u in b.get("links_bloqueados", []) if u}
+    ficam = []
+    for it in itens:
+        n = " " + re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", it["nome"].lower()).encode("ascii", "ignore").decode()) + " "
+        if it["link"] in fora or " vitoria sc " in n or " sc vitoria " in n or " guimaraes " in n:
+            print("achados: escondido:", it["nome"][:60])
+            BLOQUEADOS.append(it["link"])
+            continue
+        ficam.append(it)
+    return ficam
 
 
 def tirar_logos(itens, minimo=3):
@@ -299,7 +319,7 @@ def main():
         for f in PASTA_IMG.iterdir():
             if f.name not in usadas:
                 f.unlink()
-    ARQ.write_text(json.dumps({"atualizado": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"), "fora": FORA, "itens": itens},
+    ARQ.write_text(json.dumps({"atualizado": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"), "fora": FORA + [l for l in BLOQUEADOS if l not in FORA], "itens": itens},
                               ensure_ascii=False, indent=1), encoding="utf-8")
     pagina(itens)
     print("achados:", len(itens), "produtos")

@@ -75,7 +75,7 @@ def normalizar(txt):
 OUTROS_CLUBES = [
     "setubal", "guimaraes", "vitoria sc", "vitoria sport", "espirito santo", "vitoria-es", "vitoria es ",
     "vitoria (es)", "capixaba", "conquista", "porto vitoria", "tabocas", "vitoria fc", "vitoria futebol clube",
-    "santo antao", "rio branco", "uniao da vitoria", "iguacu",
+    "santo antao", "rio branco", "uniao da vitoria", "iguacu", "sc vitoria", "sport clube vitoria",
 ]
 
 
@@ -763,6 +763,12 @@ POLITICA = re.compile(
     r"grafico|graficos|64 256|51 79) ")
 
 
+# Outro clube no título de anúncio do ML/OLX (ex.: "Camisa Botafogo Vitória Preta"): não é camisa do Leão
+OUTRO_CLUBE_BR = re.compile(
+    r" (?:botafogo|flamengo|mengo|fluminense|vasco|corinthians|timao|palmeiras|santos|gremio|cruzeiro|"
+    r"atletico mineiro|atletico mg|galo|sport recife|fortaleza|ceara|juventude|coritiba|goias|guimaraes) ")
+
+
 def motivo_bloqueio(a, regras):
     """Diz por que o anúncio não deve aparecer no site (ou None se está liberado)."""
     k = chave(a.get("url"))
@@ -778,6 +784,12 @@ def motivo_bloqueio(a, regras):
         return "cita o Bahia"
     if POLITICA.search(t):
         return "política"
+    if " sc vitoria " in t or " vitoria sc " in t or " sport clube vitoria " in t:
+        return "Vitória SC (Portugal), não é o Leão"
+    # na OLX o título vem com " - Roupas Esportivas - Bairro, Cidade": o bairro (Flamengo, Santos) não conta
+    so_titulo = " " + re.sub(r"[^a-z0-9]+", " ", normalizar(re.split(r" - (?:roupas|esportes)", a.get("titulo") or "", flags=re.I)[0])) + " "
+    if a.get("loja") in LOJAS_DE_BUSCA and OUTRO_CLUBE_BR.search(so_titulo):
+        return "outro clube no título"
     if NAO_E_CAMISA.search(t):
         return "não é camisa nem item do Vitória"
     if a.get("loja") in LOJAS_DE_BUSCA and not CARA_DE_CAMISA.search(t):
