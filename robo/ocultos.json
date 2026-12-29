@@ -2,6 +2,18 @@
  "_obs": "Anúncios escondidos do site. Para liberar um, cole o link em links_liberados no bloqueios.json.",
  "ocultos": [
   {
+   "motivo": "Vitória SC (Portugal), não é o Leão",
+   "titulo": "CACHECOL SC VITÓRIA",
+   "loja": "Chanti Sports",
+   "url": "https://www.chantisports.com.br/produtos/cachecol-sc-vitoria/"
+  },
+  {
+   "motivo": "outro clube no título",
+   "titulo": "Camisa Botafogo Vitória Preta",
+   "loja": "Mercado Livre",
+   "url": "https://produto.mercadolivre.com.br/MLB-5121919176-camisa-botafogo-vitoria-preta-_JM"
+  },
+  {
    "motivo": "cita o Bahia",
    "titulo": "CAMISA DA BAHIA E CAMISA DO VITÓRIA",
    "loja": "OLX",
