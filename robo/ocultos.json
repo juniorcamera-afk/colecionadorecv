@@ -1,4 +1,11 @@
 {
  "_obs": "Anúncios escondidos do site. Para liberar um, cole o link em links_liberados no bloqueios.json.",
- "ocultos": []
+ "ocultos": [
+  {
+   "motivo": "Vitória de Pernambuco, não é o Leão",
+   "titulo": "Camisa de time Vitória de Pernambuco- Garra",
+   "loja": "OLX",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/esportes-e-lazer/roupas-esportivas/camisa-de-time-vitoria-de-pernambuco-garra-1418815135"
+  }
+ ]
 }
