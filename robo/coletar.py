@@ -76,6 +76,7 @@ OUTROS_CLUBES = [
     "setubal", "guimaraes", "vitoria sc", "vitoria sport", "espirito santo", "vitoria-es", "vitoria es ",
     "vitoria (es)", "capixaba", "conquista", "porto vitoria", "tabocas", "vitoria fc", "vitoria futebol clube",
     "santo antao", "rio branco", "uniao da vitoria", "iguacu", "sc vitoria", "sport clube vitoria",
+    "pernambuco", "vitoria-pe", "vitoria pe ", "vitoria (pe)",
 ]
 
 
@@ -786,6 +787,9 @@ def motivo_bloqueio(a, regras):
         return "política"
     if " sc vitoria " in t or " vitoria sc " in t or " sport clube vitoria " in t:
         return "Vitória SC (Portugal), não é o Leão"
+    so_tit = " " + re.sub(r"[^a-z0-9]+", " ", normalizar(re.split(r" - (?:roupas|esportes)", a.get("titulo") or "", flags=re.I)[0])) + " "
+    if re.search(r" (?:pernambuco|tabocas|vitoria pe|santo antao) ", so_tit):
+        return "Vitória de Pernambuco, não é o Leão"
     # na OLX o título vem com " - Roupas Esportivas - Bairro, Cidade": o bairro (Flamengo, Santos) não conta
     so_titulo = " " + re.sub(r"[^a-z0-9]+", " ", normalizar(re.split(r" - (?:roupas|esportes)", a.get("titulo") or "", flags=re.I)[0])) + " "
     if a.get("loja") in LOJAS_DE_BUSCA and OUTRO_CLUBE_BR.search(so_titulo):
