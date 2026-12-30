@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 às 09:53",
+ "atualizado_em": "30/12/2026 às 10:17",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 5,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "BK Camisas",
@@ -128,15 +128,15 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "30/12/2026 09:53"
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 11,
-   "ultima_leitura": "30/12/2026 09:53"
+   "qtd": 49,
+   "ultima_leitura": "30/12/2026 10:17"
   },
   {
    "nome": "Mercado Livre",
@@ -929,7 +929,7 @@
    "tamanho": "",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Monumento",
+   "local": "",
    "desde": "2026-11-30",
    "visto_em": "2026-12-30",
    "pid": "884f758346"
@@ -996,7 +996,7 @@
    "tamanho": "",
    "tipo": "",
    "origem": "buscador",
-   "local": "Ribeirão Preto, Centro",
+   "local": "",
    "desde": "2026-12-01",
    "preco_anterior": 400.0,
    "visto_em": "2026-12-30",
@@ -1347,7 +1347,7 @@
    "tamanho": "G",
    "tipo": "",
    "origem": "buscador",
-   "local": "Abreu e Lima, Caetés III",
+   "local": "",
    "desde": "2026-12-01",
    "visto_em": "2026-12-30",
    "pid": "07343ea34a"
@@ -1606,7 +1606,7 @@
    "tamanho": "",
    "tipo": "Usada em jogo",
    "origem": "buscador",
-   "local": "São Paulo, Jardim Adelfiore",
+   "local": "",
    "desde": "2026-12-01",
    "preco_anterior": 815.0,
    "visto_em": "2026-12-30",
@@ -1624,7 +1624,7 @@
    "tamanho": "",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Monumento",
+   "local": "",
    "desde": "2026-12-01",
    "visto_em": "2026-12-30",
    "pid": "ef4e3a3ad7"
@@ -1658,7 +1658,7 @@
    "tamanho": "",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Cambuci",
+   "local": "",
    "desde": "2026-12-01",
    "visto_em": "2026-12-30",
    "pid": "f455fe50cf"
@@ -2021,7 +2021,7 @@
    "origem": "buscador",
    "local": "",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-29",
+   "visto_em": "2026-12-30",
    "pid": "96d1d1c5c4"
   },
   {
@@ -2036,9 +2036,9 @@
    "tamanho": "",
    "tipo": "Autografada",
    "origem": "buscador",
-   "local": "",
+   "local": "Rio de Janeiro, Tijuca",
    "desde": "2026-12-04",
-   "visto_em": "2026-12-29",
+   "visto_em": "2026-12-30",
    "pid": "d3177f7820"
   },
   {
@@ -2488,7 +2488,7 @@
    "origem": "buscador",
    "local": "Ribeirão das Neves, Pedra Branca (Justinópolis)",
    "desde": "2026-12-08",
-   "visto_em": "2026-12-29",
+   "visto_em": "2026-12-30",
    "pid": "dba095d6d0"
   },
   {
@@ -2590,7 +2590,7 @@
    "origem": "buscador",
    "local": "Curitiba, Santa Cândida",
    "desde": "2026-12-13",
-   "visto_em": "2026-12-29",
+   "visto_em": "2026-12-30",
    "pid": "828ee2c4e3"
   },
   {
@@ -4474,6 +4474,23 @@
    "desde": "2026-12-29",
    "visto_em": "2026-12-29",
    "pid": "fcc34bf401"
+  },
+  {
+   "titulo": "Camisa do Vitória para trocedor modelo 2026 , tam G,nova!",
+   "loja": "OLX",
+   "url": "https://ba.olx.com.br/grande-salvador/roupas/camisa-do-vitoria-para-trocedor-modelo-2026-tam-g-nova-1564732812",
+   "preco": 45.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/93/937666831590858.webp",
+   "disponivel": true,
+   "ano": 2026,
+   "tamanho": "G",
+   "tipo": "",
+   "origem": "buscador",
+   "local": "",
+   "desde": "2026-12-30",
+   "visto_em": "2026-12-30",
+   "pid": "d0ed485feb"
   },
   {
    "titulo": "Camisa Vitória Volt 2024 Lucas Arcanjo goleiro",
