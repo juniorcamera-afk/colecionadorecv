@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 às 00:17",
+ "atualizado_em": "01/01/2027 às 00:49",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 5,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "BK Camisas",
@@ -128,15 +128,15 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "01/01/2027 00:17"
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 14,
-   "ultima_leitura": "01/01/2027 00:17"
+   "qtd": 26,
+   "ultima_leitura": "01/01/2027 00:49"
   },
   {
    "nome": "Mercado Livre",
@@ -931,7 +931,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Monumento",
    "desde": "2026-11-30",
-   "visto_em": "2026-12-31",
+   "visto_em": "2027-01-01",
    "pid": "884f758346"
   },
   {
@@ -1070,7 +1070,7 @@
    "local": "Camaçari, Busca Vida (Abrantes)",
    "desde": "2026-12-01",
    "preco_anterior": 120.0,
-   "visto_em": "2026-12-31",
+   "visto_em": "2027-01-01",
    "pid": "a0adf50ea1"
   },
   {
@@ -1139,7 +1139,7 @@
    "origem": "buscador",
    "local": "Salvador, Trobogy",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-31",
+   "visto_em": "2027-01-01",
    "pid": "8c6b429124"
   },
   {
@@ -1156,7 +1156,7 @@
    "origem": "buscador",
    "local": "Salvador, Trobogy",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-31",
+   "visto_em": "2027-01-01",
    "pid": "aa64d719f8"
   },
   {
@@ -1173,7 +1173,7 @@
    "origem": "buscador",
    "local": "Salvador, Trobogy",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-31",
+   "visto_em": "2027-01-01",
    "pid": "fad4b44977"
   },
   {
@@ -1366,7 +1366,7 @@
    "origem": "buscador",
    "local": "Fortaleza, Messejana",
    "desde": "2026-12-01",
-   "visto_em": "2026-12-31",
+   "visto_em": "2027-01-01",
    "pid": "a6bd8fc8d7"
   },
   {
@@ -1765,7 +1765,7 @@
    "local": "Salvador, Ribeira",
    "desde": "2026-12-01",
    "preco_anterior": 159.0,
-   "visto_em": "2026-12-31",
+   "visto_em": "2027-01-01",
    "pid": "129b7cf290"
   },
   {
@@ -3664,7 +3664,7 @@
    "origem": "buscador",
    "local": "Alagoinhas, Terezópolis",
    "desde": "2026-12-26",
-   "visto_em": "2026-12-31",
+   "visto_em": "2027-01-01",
    "pid": "2ee65150a7"
   },
   {
@@ -3681,7 +3681,7 @@
    "origem": "buscador",
    "local": "Salvador, Trobogy",
    "desde": "2026-12-27",
-   "visto_em": "2026-12-31",
+   "visto_em": "2027-01-01",
    "pid": "01d90a5aa3"
   },
   {
@@ -3713,9 +3713,9 @@
    "tamanho": "",
    "tipo": "",
    "origem": "buscador",
-   "local": "Alagoinhas, Terezópolis",
+   "local": "",
    "desde": "2026-12-27",
-   "visto_em": "2026-12-31",
+   "visto_em": "2027-01-01",
    "pid": "8b80685418"
   },
   {
@@ -3732,7 +3732,7 @@
    "origem": "buscador",
    "local": "São Paulo, Vila Dona Sara",
    "desde": "2026-12-28",
-   "visto_em": "2026-12-31",
+   "visto_em": "2027-01-01",
    "pid": "196fb28eb8"
   },
   {
@@ -3851,7 +3851,7 @@
    "origem": "buscador",
    "local": "Salvador, Vila Ruy Barbosa",
    "desde": "2026-12-28",
-   "visto_em": "2026-12-31",
+   "visto_em": "2027-01-01",
    "pid": "94d3afe052"
   },
   {
