@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 às 10:17",
+ "atualizado_em": "01/01/2027 às 11:17",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 5,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "BK Camisas",
@@ -128,29 +128,28 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "01/01/2027 10:17"
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 83,
-   "ultima_leitura": "01/01/2027 10:17"
+   "qtd": 12,
+   "ultima_leitura": "01/01/2027 11:17"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 11h, 17h, 23h (cota grátis)",
+   "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "31/12/2026 23:17"
+   "ultima_leitura": "01/01/2027 11:17"
   }
  ],
  "buscador_uso": {
   "mes": "2027-01",
-  "creditos": 0,
+  "creditos": 3,
   "dia": "2027-01-01",
   "inicio_dia": 0
  },
@@ -1814,7 +1813,7 @@
    "tamanho": "G",
    "tipo": "",
    "origem": "buscador",
-   "local": "",
+   "local": "Salvador, Itaigara",
    "desde": "2026-12-01",
    "preco_anterior": 149.0,
    "visto_em": "2027-01-01",
@@ -1870,23 +1869,6 @@
    "desde": "2026-12-01",
    "visto_em": "2027-01-01",
    "pid": "aa20849b2b"
-  },
-  {
-   "titulo": "Camisa Vitória 2025 Uniforme 2 Jogo Masculino Original",
-   "loja": "Mercado Livre",
-   "url": "https://produto.mercadolivre.com.br/MLB-4092847171-camisa-vitoria-2025-uniforme-2-jogo-masculino-original-_JM",
-   "preco": null,
-   "preco_de": null,
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_947732-MLB85982874925_062025-O-camisa-vitoria-2025-uniforme-2-jogo-masculino-original.webp",
-   "disponivel": true,
-   "ano": 2025,
-   "tamanho": "",
-   "tipo": "",
-   "origem": "buscador",
-   "desde": "2026-12-01",
-   "visto_em": "2026-12-17",
-   "preco_tentativas": 1,
-   "pid": "0cbe1be787"
   },
   {
    "titulo": "Camisa Vitória Volt 2023 III Doação de Órgãos - Tamanho GG",
@@ -1991,25 +1973,6 @@
    "pid": "4b907bcb2f"
   },
   {
-   "titulo": "Camisa Vitória Home (Usado)",
-   "loja": "Mercado Livre",
-   "url": "https://www.mercadolivre.com.br/camisa-vitoria-home/up/MLBU4038893018",
-   "preco": null,
-   "preco_de": null,
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_722553-MLB111448677566_052026-O-camisa-vitoria-home.webp",
-   "disponivel": true,
-   "ano": null,
-   "tamanho": "",
-   "tipo": "",
-   "origem": "buscador",
-   "desde": "2026-12-05",
-   "visto_em": "2026-12-17",
-   "foto_tentativas_pagina": 2,
-   "foto_tentativas": 1,
-   "preco_tentativas": 1,
-   "pid": "1626aed7d3"
-  },
-  {
    "titulo": "Camisa Vitória Retrô 1972 | MercadoLivre",
    "loja": "Mercado Livre",
    "url": "https://www.mercadolivre.com.br/camisa-vitoria-retro-1972/up/MLBU3706363858",
@@ -2022,7 +1985,7 @@
    "tipo": "Retrô",
    "origem": "buscador",
    "desde": "2026-12-05",
-   "visto_em": "2026-12-31",
+   "visto_em": "2027-01-01",
    "preco_tentativas": 1,
    "pid": "b229a6c7ba"
   },
@@ -2087,7 +2050,7 @@
    "tipo": "Retrô",
    "origem": "buscador",
    "desde": "2026-12-05",
-   "visto_em": "2026-12-31",
+   "visto_em": "2027-01-01",
    "preco_tentativas": 1,
    "pid": "a33fa3ba66"
   },
@@ -4924,6 +4887,24 @@
    "pid": "f1b4d48fdc"
   },
   {
+   "titulo": "Camisa Vitória 2025 Uniforme 2 Jogo Masculino Original",
+   "loja": "Mercado Livre",
+   "url": "https://produto.mercadolivre.com.br/MLB-4092847171-camisa-vitoria-2025-uniforme-2-jogo-masculino-original-_JM",
+   "preco": null,
+   "preco_de": null,
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_947732-MLB85982874925_062025-O-camisa-vitoria-2025-uniforme-2-jogo-masculino-original.webp",
+   "disponivel": false,
+   "ano": 2025,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "desde": "2026-12-01",
+   "visto_em": "2026-12-17",
+   "preco_tentativas": 1,
+   "pid": "0cbe1be787",
+   "vendida_em": "2027-01-01"
+  },
+  {
    "titulo": "Camisas Vitória dryfit Premium sublimada, top!",
    "loja": "OLX",
    "url": "https://ba.olx.com.br/grande-salvador/roupas/camisas-vitoria-dryfit-premium-sublimada-top-1523384444",
@@ -5584,6 +5565,26 @@
    "pid": "4266bf0316",
    "foto_tentativas_pagina": 3,
    "vendida_em": "2026-12-19"
+  },
+  {
+   "titulo": "Camisa Vitória Home (Usado)",
+   "loja": "Mercado Livre",
+   "url": "https://www.mercadolivre.com.br/camisa-vitoria-home/up/MLBU4038893018",
+   "preco": null,
+   "preco_de": null,
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_722553-MLB111448677566_052026-O-camisa-vitoria-home.webp",
+   "disponivel": false,
+   "ano": null,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "desde": "2026-12-05",
+   "visto_em": "2026-12-17",
+   "foto_tentativas_pagina": 2,
+   "foto_tentativas": 1,
+   "preco_tentativas": 1,
+   "pid": "1626aed7d3",
+   "vendida_em": "2027-01-01"
   },
   {
    "titulo": "Camisa Vitória Retrô Anos 90 Masculino Oficial Licenciado",
