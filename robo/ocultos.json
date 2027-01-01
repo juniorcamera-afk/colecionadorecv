@@ -1,11 +1,4 @@
 {
  "_obs": "Anúncios escondidos do site. Para liberar um, cole o link em links_liberados no bloqueios.json.",
- "ocultos": [
-  {
-   "motivo": "não parece camisa nem item do Vitória",
-   "titulo": "Cakisa E C Vitória",
-   "loja": "OLX",
-   "url": "https://ba.olx.com.br/grande-salvador/esportes-e-lazer/roupas-esportivas/cakisa-e-c-vitoria-1553610535"
-  }
- ]
+ "ocultos": []
 }
