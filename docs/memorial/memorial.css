@@ -29,7 +29,7 @@ em{font-style:normal;color:var(--vivo)}
 .mn a{flex:none;display:flex;align-items:center;height:44px;padding:0 11px;color:#cfcfcf;border-bottom:3px solid transparent}
 .mn a:hover{color:#fff}
 .mn a[aria-current]{color:#fff;border-bottom-color:var(--vivo)}
-@media(max-width:700px){.mn a.x{display:none}.topo{gap:10px}}
+@media(max-width:700px){.topo{flex-wrap:wrap;height:auto;gap:0;padding-top:10px}.topo .ass{padding-bottom:6px}.mn{order:3;width:100%;margin:0 -8px;gap:0}.mn a{height:42px;padding:0 9px;font-size:12px}}
 
 /* capa */
 .capa{position:relative;isolation:isolate;overflow:hidden;min-height:min(100svh,880px);display:flex;align-items:flex-end;background:var(--blk)}
@@ -176,12 +176,18 @@ details[open] summary::after{content:"–"}
 
 /* página do Memorial (categorias) */
 .cats{display:grid;gap:3px}
-.cat{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:flex-end;min-height:clamp(360px,60svh,560px);padding:clamp(22px,4vw,48px);background:#141317}
+.cat{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:flex-end;min-height:clamp(380px,62svh,600px);padding:clamp(22px,4vw,48px);background:#141317}
 .cat .ft{position:absolute;inset:0;z-index:-2}
 .cat .ft img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
 .cat:hover .ft img{transform:scale(1.03)}
 .cat::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,7,10,.2),rgba(10,9,12,.55) 45%,rgba(10,9,12,.96))}
 .cat h2{font-size:clamp(42px,7vw,86px);margin:12px 0 10px}
+.cat h2 a::after{content:"";position:absolute;inset:0;z-index:0}
+.cat .bts{position:relative;z-index:1;margin-top:0}
+.cat .tam{font:500 13px/1 Inter,sans-serif;letter-spacing:0;text-transform:none;opacity:.8}
 .cat p{max-width:36em;margin:0 0 22px;color:#e6e3df}
 .oculto{display:none!important}
+.topo-mem{padding-block:clamp(28px,4.5vw,56px) clamp(22px,3vw,34px)}
+.topo-mem h1{font-size:clamp(46px,7vw,92px);margin:14px 0 12px}
+.topo-mem p{max-width:36em;margin:0;font-size:clamp(16px,1.8vw,19px);color:#e6e3df}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

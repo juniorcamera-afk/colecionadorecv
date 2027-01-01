@@ -32,7 +32,7 @@
 <meta name="twitter:image" content="https://colecionador1899.com.br/memorial/presidentes/og.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Periodical","@id":"https://colecionador1899.com.br/memorial/presidentes/#revista","name":"Presidentes do Vitória","alternativeHeadline":"Da casa dos Valente à casa da torcida","issueNumber":"1","numberOfPages":100,"inLanguage":"pt-BR","url":"https://colecionador1899.com.br/memorial/presidentes/","image":"https://colecionador1899.com.br/memorial/presidentes/og.jpg","publisher":{"@type":"Organization","name":"Colecionador 1899","url":"https://colecionador1899.com.br/"},"about":{"@type":"SportsTeam","name":"Esporte Clube Vitória","sport":"Futebol","foundingDate":"1899-05-13"},"isPartOf":{"@id":"https://colecionador1899.com.br/#site"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://colecionador1899.com.br/"},{"@type":"ListItem","position":2,"name":"Memorial 1899","item":"https://colecionador1899.com.br/memorial/"},{"@type":"ListItem","position":3,"name":"Presidentes do Vitória","item":"https://colecionador1899.com.br/memorial/presidentes/"}]}]}</script>
 <link rel="preload" href="capa.webp" as="image" type="image/webp">
-<link rel="stylesheet" href="revista.css?v=1">
+<link rel="stylesheet" href="revista.css?v=2">
 </head>
 <body>
 <header class="top"><div class="w">
@@ -48,7 +48,7 @@
     <p class="sub">Da casa dos Valente à casa da torcida.</p>
     <div class="bts">
       <a class="bt" href="#p1" data-ev="revista_ler">Ler a revista →</a>
-      <a class="bl" id="pdf" href="Presidentes_do_Vitoria.pdf" download data-ev="revista_pdf">Baixar PDF ↓</a>
+      <a class="bt o" id="pdf" href="Presidentes_do_Vitoria.pdf" download data-ev="revista_pdf">Baixar PDF grátis ↓ <small>11 MB</small></a>
     </div>
     <p class="volta" id="volta" hidden></p>
   </div>
@@ -75,18 +75,20 @@
 <section class="w bloco" id="nomes">
   <p class="kick r">Índice</p><h2>Nomes</h2>
   <p class="lead">Dirigentes e colaboradores. Selecione o nome para abrir a página.</p>
-  <ul class="nm" id="nm"></ul>
+  <ul class="nm curta" id="nm"></ul>
+  <button type="button" class="mais" id="nm-mais" hidden></button>
 </section>
 
 <section class="w bloco" id="fontes">
   <p class="kick r">Notas e fontes</p><h2>Fontes</h2>
   <p class="lead">Toque no nome para consultar a fonte, ou no número para abrir a página da revista.</p>
-  <ol class="fn" id="fn"></ol>
+  <ol class="fn curta" id="fn"></ol>
+  <button type="button" class="mais" id="fn-mais" hidden></button>
 </section>
 
 <section class="w fim">
   <p>Quem estava à frente do Vitória quando o Barradão abriu os portões? Como um disco levou o projeto do estádio à casa dos torcedores? Explore 100 páginas de fotografias, jornais e histórias das diretorias do Vitória, de 1899 a 2026.</p>
-  <div class="bts"><a class="bt" href="#p1" data-ev="revista_ler">Ler a revista →</a><a class="bl" href="Presidentes_do_Vitoria.pdf" download data-ev="revista_pdf">Baixar PDF ↓</a></div>
+  <div class="bts"><a class="bt" href="#p1" data-ev="revista_ler">Ler a revista →</a><a class="bt o" href="Presidentes_do_Vitoria.pdf" download data-ev="revista_pdf">Baixar PDF grátis ↓ <small>11 MB</small></a></div>
 </section>
 </main>
 
@@ -100,10 +102,13 @@
     <button type="button" id="fechar" aria-label="Fechar a revista">✕</button>
     <span class="pg" id="pg"></span>
     <span class="cap" id="cap"></span>
+    <a class="lb-pdf" href="Presidentes_do_Vitoria.pdf" download data-ev="revista_pdf" aria-label="Baixar a revista em PDF">PDF ↓</a>
     <button type="button" id="comp" aria-label="Compartilhar esta página">Compartilhar</button>
   </div>
   <div class="palco" id="palco">
+    <button type="button" class="seta e" id="seta-e" aria-label="Página anterior">‹</button>
     <div class="folha" id="folha"><img id="img" alt=""><div class="alvos" id="alvos"></div></div>
+    <button type="button" class="seta d" id="seta-d" aria-label="Próxima página">›</button>
   </div>
   <p class="aviso" id="aviso" role="status"></p>
   <nav class="lb-nav" aria-label="Navegação da revista">
@@ -115,6 +120,6 @@
     <button type="button" id="prox">Seguir ›</button>
   </nav>
 </div>
-<script src="revista.js?v=1"></script>
+<script src="revista.js?v=2"></script>
 </body>
 </html>

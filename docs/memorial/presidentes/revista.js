@@ -23,7 +23,13 @@
     $('#rotas').innerHTML = A.routes.map(r => `<div class="rota"><h3>${esc(r[0])}</h3><p>${esc(r[1])}</p><div class="pgs">${r[2].map(n => `<a href="#p${n}" aria-label="Página ${n}">${dois(n)}</a>`).join('')}</div></div>`).join('');
     const nomes = [...A.names].sort((a, b) => a[1].localeCompare(b[1], 'pt'));
     $('#nm').innerHTML = nomes.map(x => `<li><a href="#p${x[0]}"><span>${esc(x[1])}</span><i>p. ${dois(x[0])}</i></a></li>`).join('');
+    const curta = (lista, bt, txt) => { const L = $(lista), B = $(bt), n = L.children.length, lim = L.classList.contains('fn') ? 8 : 12;
+      if (n <= lim) { L.classList.remove('curta'); return; }
+      B.hidden = false; B.textContent = txt(n);
+      B.onclick = () => { const ab = L.classList.toggle('curta'); B.textContent = ab ? txt(n) : 'Mostrar menos'; if (ab) L.parentElement.scrollIntoView({ block: 'start' }); }; };
     $('#fn').innerHTML = A.sources.map(s => `<li><a href="${esc(s[1])}" target="_blank" rel="noopener" data-ev="revista_fonte">${esc(s[0])}</a><span class="pp">${s[2].map(n => `<a href="#p${n}" aria-label="Página ${n}">p. ${dois(n)}</a>`).join('')}</span></li>`).join('');
+    curta('#nm', '#nm-mais', n => `Ver todos os ${n} nomes`);
+    curta('#fn', '#fn-mais', n => `Ver todas as ${n} fontes`);
     let v = 0; try { v = +localStorage.getItem(CHAVE) || 0; } catch (e) {}
     if (v > 1 && v <= N) { $('#volta').innerHTML = `Você parou na página ${v}. <a href="#p${v}">Continuar a leitura →</a>`; $('#volta').hidden = false; }
   }
@@ -43,7 +49,7 @@
   }
 
   function encaixar() {
-    const p = $('#palco'), w = p.clientWidth - 16, h = p.clientHeight - 8;
+    const p = $('#palco'), seta = getComputedStyle($('#seta-d')).display !== 'none', w = p.clientWidth - (seta ? 180 : 16), h = p.clientHeight - 8;
     let fw = Math.min(w, h * W / H); const f = $('#folha');
     f.style.width = fw + 'px'; f.style.height = (fw * H / W) + 'px';
   }
@@ -66,7 +72,11 @@
         : `<a href="${esc(d)}" target="_blank" rel="noopener" style="${st}" aria-label="Abrir fonte externa" data-ev="revista_fonte"></a>`;
     }).join('');
     $('#aviso').textContent = '';
+    $('#ant').disabled = $('#seta-e').disabled = n <= 1;
+    $('#prox').disabled = $('#seta-d').disabled = n >= N;
     encaixar();
+    if (primeira) { let viu = 0; try { viu = +localStorage.getItem(CHAVE + '_dica'); localStorage.setItem(CHAVE + '_dica', 1); } catch (e) {}
+      if (!viu) { const d = document.createElement('div'); d.className = 'dica'; d.textContent = (window.matchMedia && matchMedia('(hover:hover)').matches) ? 'Use as setas para virar a página' : 'Arraste para o lado para virar a página'; $('#palco').appendChild(d); setTimeout(() => d.remove(), 4200); } }
     [n + 1, n - 1].forEach(k => { if (k >= 1 && k <= N) { const i = new Image(); i.src = pag(k); } });
     try { localStorage.setItem(CHAVE, n); } catch (e) {}
     document.title = `Página ${n} · Presidentes do Vitória · Colecionador 1899`;
@@ -98,6 +108,8 @@
   $('#fechar').onclick = fechar;
   $('#ant').onclick = () => ir(atual - 1);
   $('#prox').onclick = () => ir(atual + 1);
+  $('#seta-e').onclick = () => ir(atual - 1);
+  $('#seta-d').onclick = () => ir(atual + 1);
   $('#comp').onclick = compartilhar;
   document.querySelectorAll('[data-ir]').forEach(b => b.onclick = () => ir(+b.dataset.ir));
   document.addEventListener('keydown', e => {
