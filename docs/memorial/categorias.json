@@ -1,0 +1,57 @@
+{
+ "_leia": "Categorias do Memorial 1899. Só aparecem no site as que têm \"ativa\": true. Para abrir uma nova, crie a pasta dela (ex.: memorial/idolos/), troque ativa para true e preencha foto e texto.",
+ "categorias": [
+  {
+   "id": "presidentes",
+   "titulo": "Presidentes do Vitória",
+   "chamada": "Revista digital · 100 páginas",
+   "texto": "Da casa dos Valente à casa da torcida. Fotografias, jornais e histórias das diretorias do Vitória, de 1899 a 2026.",
+   "link": "presidentes/",
+   "foto": "presidentes/capa.webp",
+   "foto_alt": "Vista aérea do Estádio Manoel Barradas, em Canabrava",
+   "ativa": true
+  },
+  {
+   "id": "idolos",
+   "titulo": "Ídolos",
+   "link": "idolos/",
+   "ativa": false
+  },
+  {
+   "id": "camisas-historicas",
+   "titulo": "Camisas históricas",
+   "link": "camisas-historicas/",
+   "ativa": false
+  },
+  {
+   "id": "torcidas",
+   "titulo": "Torcidas",
+   "link": "torcidas/",
+   "ativa": false
+  },
+  {
+   "id": "grandes-conquistas",
+   "titulo": "Grandes conquistas",
+   "link": "grandes-conquistas/",
+   "ativa": false
+  },
+  {
+   "id": "estadios-e-patrimonio",
+   "titulo": "Estádios e patrimônio",
+   "link": "estadios-e-patrimonio/",
+   "ativa": false
+  },
+  {
+   "id": "jogos-historicos",
+   "titulo": "Jogos históricos",
+   "link": "jogos-historicos/",
+   "ativa": false
+  },
+  {
+   "id": "hinos-e-curiosidades",
+   "titulo": "Hinos e curiosidades",
+   "link": "hinos-e-curiosidades/",
+   "ativa": false
+  }
+ ]
+}

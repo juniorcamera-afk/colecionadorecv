@@ -97,7 +97,7 @@ def topo(secao, titulo, desc, canon, og, tipo="website", extra=""):
 <body>
 <header class="g"><div class="w">
   <a class="logo ass" href="/"><b>COLECIONADOR</b><i>1899</i><small>camisas • história • memória</small></a>
-  <nav class="mn" aria-label="Principal"><a href="/">Camisas</a><a href="/noticias/"{' aria-current="page"' if secao == "noticias" else ''}>Notícias</a><a href="/colecao/"{' aria-current="page"' if secao == "colecao" else ''}>Coleção</a></nav>
+  <nav class="mn" aria-label="Principal"><a href="/">Camisas</a><a href="/noticias/"{' aria-current="page"' if secao == "noticias" else ''}>Notícias</a><a href="/colecao/"{' aria-current="page"' if secao == "colecao" else ''}>Coleção</a><a href="/memorial/">Memorial 1899</a></nav>
 </div></header>
 '''
 
@@ -172,7 +172,7 @@ def processar(secao, posts):
 
 
 def sitemap(todos):
-    u = [(f"{SITE}/", "hourly", "1.0"), (f"{SITE}/achados/", "daily", "0.6"), (f"{SITE}/termos.html", "yearly", "0.3")]
+    u = [(f"{SITE}/", "hourly", "1.0"), (f"{SITE}/achados/", "daily", "0.6"), (f"{SITE}/termos.html", "yearly", "0.3"), (f"{SITE}/memorial/", "monthly", "0.7"), (f"{SITE}/memorial/presidentes/", "monthly", "0.8")]
     for secao, itens in todos.items():
         if itens:
             u.append((f"{SITE}/{secao}/", "daily", "0.7"))

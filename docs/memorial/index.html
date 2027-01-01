@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-PNQKLF9S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Memorial 1899 · Colecionador 1899</title>
+<meta name="claude:search" content="Memorial 1899, seção do Colecionador 1899 dedicada à história do Esporte Clube Vitória. Reúne séries históricas, começando por Presidentes do Vitória, com álbum interativo e PDF. Visual escuro em vermelho, preto e branco.">
+<meta name="description" content="Memorial 1899: a história do Esporte Clube Vitória preservada pelo Colecionador 1899. Comece pela série Presidentes do Vitória.">
+<link rel="canonical" href="https://colecionador1899.com.br/memorial/">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/icone-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Colecionador 1899">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://colecionador1899.com.br/memorial/">
+<meta property="og:title" content="Memorial 1899 · Colecionador 1899">
+<meta property="og:description" content="A história do Esporte Clube Vitória, começando pelos presidentes do Leão.">
+<meta property="og:image" content="https://colecionador1899.com.br/memorial/presidentes/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","url":"https://colecionador1899.com.br/memorial/","name":"Memorial 1899","inLanguage":"pt-BR","isPartOf":{"@id":"https://colecionador1899.com.br/#site"},"hasPart":[{"@type":"CollectionPage","name":"Presidentes do Vitória","url":"https://colecionador1899.com.br/memorial/presidentes/"}]}</script>
+<link rel="stylesheet" href="memorial.css?v=1">
+</head>
+<body>
+<nav class="topo" aria-label="Principal">
+  <a class="ass" href="../" aria-label="Colecionador 1899, início"><b>COLECIONADOR</b><i>1899</i></a>
+  <div class="mn"><a class="x" href="../">Camisas</a><a class="x" href="../noticias/">Notícias</a><a class="x" href="../colecao/">Coleção</a><a class="x" href="../achados/">Achados</a><a href="./" aria-current="page">Memorial 1899</a></div>
+</nav>
+<header class="bl g" style="padding-bottom:34px"><div class="w">
+  <span class="k">Colecionador 1899</span>
+  <h1 style="font-size:clamp(56px,12vw,140px);margin:16px 0 14px">Memorial<br>1899<em>.</em></h1>
+  <p style="max-width:36em;margin:0;font-size:clamp(17px,2vw,20px);color:#e6e3df">A história do Esporte Clube Vitória, contada com fotos, documentos e fontes. Uma série de cada vez.</p>
+</div></header>
+<main class="cats" id="cats">
+  <a class="cat" href="presidentes/"><div class="ft"><img src="presidentes/capa.webp" alt="Vista aérea do Estádio Manoel Barradas, em Canabrava"></div><div><span class="k">Revista digital · 100 páginas</span><h2>Presidentes do Vitória</h2><p>Da casa dos Valente à casa da torcida. Fotografias, jornais e histórias das diretorias do Vitória, de 1899 a 2026.</p><span class="bt">Abrir a revista</span></div></a>
+</main>
+<footer class="rod g"><div class="w">
+  <span class="ass"><b>COLECIONADOR</b><i>1899</i></span>
+  <nav aria-label="Rodapé"><a href="../">Camisas</a><a href="../noticias/">Notícias</a><a href="../termos.html">Termos e privacidade</a><a href="https://www.instagram.com/colecionador_1899/" target="_blank" rel="noopener">@colecionador_1899</a></nav>
+</div></footer>
+<script>
+{
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  fetch('categorias.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
+    const at = d.categorias.filter(c => c.ativa);
+    if (!at.length) return;
+    document.getElementById('cats').innerHTML = at.map(c => `<a class="cat" href="${esc(c.link)}"><div class="ft"><img src="${esc(c.foto)}" alt="${esc(c.foto_alt)}" loading="lazy"></div><div><span class="k">${esc(c.chamada)}</span><h2>${esc(c.titulo)}</h2><p>${esc(c.texto)}</p><span class="bt">Abrir a revista</span></div></a>`).join('');
+  }).catch(() => {});
+}
+</script>
+</body>
+</html>
