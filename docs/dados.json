@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 às 22:17",
+ "atualizado_em": "01/01/2027 às 22:59",
  "fontes": [
   {
    "nome": "Brechó FC",
@@ -7,7 +7,7 @@
    "site": "https://brechofc.com",
    "estado": "ok",
    "qtd": 3,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "Brechó do Futebol",
@@ -15,7 +15,7 @@
    "site": "https://brechodofutebol.com",
    "estado": "ok",
    "qtd": 13,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "Garrincha Shirts",
@@ -23,7 +23,7 @@
    "site": "https://www.garrinchashirts.com",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "Vestiário Futebol",
@@ -31,7 +31,7 @@
    "site": "https://vestiariofutebol.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "Memórias do Esporte",
@@ -39,7 +39,7 @@
    "site": "https://memoriasdoesporteoficial.com.br",
    "estado": "ok",
    "qtd": 14,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "Minas Retrô",
@@ -47,7 +47,7 @@
    "site": "https://minasretro.com.br",
    "estado": "ok",
    "qtd": 2,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "Hall da Fama",
@@ -55,7 +55,7 @@
    "site": "https://halldafama.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "Chanti Sports",
@@ -63,7 +63,7 @@
    "site": "https://www.chantisports.com.br",
    "estado": "ok",
    "qtd": 5,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "Arara de Jogo",
@@ -71,7 +71,7 @@
    "site": "https://araradejogo.lojavirtualnuvem.com.br",
    "estado": "ok",
    "qtd": 11,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "Atrox Casual Club",
@@ -79,7 +79,7 @@
    "site": "https://www.atroxcasualclub.com",
    "estado": "ok",
    "qtd": 1,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "Originais do Fut",
@@ -87,7 +87,7 @@
    "site": "https://www.originaisdofut.com",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "Camisas Fan Clube",
@@ -95,7 +95,7 @@
    "site": "https://www.camisasfanclube.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "Arena Camisas de Futebol",
@@ -103,7 +103,7 @@
    "site": "https://www.arenacamisasdefutebol.com",
    "estado": "ok",
    "qtd": 16,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "Futclassics",
@@ -111,7 +111,7 @@
    "site": "https://www.futclassics.com.br",
    "estado": "ok",
    "qtd": 6,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "BK Camisas",
@@ -128,29 +128,28 @@
    "site": "https://www.grafital.com.br",
    "estado": "ok",
    "qtd": 0,
-   "ultima_leitura": "01/01/2027 22:17"
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "OLX",
    "tipo": "olx",
    "site": "",
    "estado": "ok",
-   "qtd": 69,
-   "ultima_leitura": "01/01/2027 22:17"
+   "qtd": 85,
+   "ultima_leitura": "01/01/2027 22:59"
   },
   {
    "nome": "Mercado Livre",
    "tipo": "mercadolivre",
    "site": "",
-   "estado": "erro",
-   "erro": "buscador só roda às 11h, 17h, 23h (cota grátis)",
-   "qtd": 3,
-   "ultima_leitura": "01/01/2027 17:53"
+   "estado": "ok",
+   "qtd": 4,
+   "ultima_leitura": "01/01/2027 22:59"
   }
  ],
  "buscador_uso": {
   "mes": "2027-01",
-  "creditos": 9,
+  "creditos": 12,
   "dia": "2027-01-01",
   "inicio_dia": 0
  },
@@ -912,7 +911,7 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Dona Sara",
+   "local": "",
    "desde": "2026-11-30",
    "visto_em": "2027-01-01",
    "pid": "6d125ae286"
@@ -946,7 +945,7 @@
    "tamanho": "GG",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Dona Sara",
+   "local": "",
    "desde": "2026-11-30",
    "visto_em": "2027-01-01",
    "pid": "984bd4b026"
@@ -1589,7 +1588,7 @@
    "tamanho": "P",
    "tipo": "",
    "origem": "buscador",
-   "local": "Fortaleza, Jardim Guanabara",
+   "local": "",
    "desde": "2026-12-01",
    "visto_em": "2027-01-01",
    "pid": "a7dde419ac"
@@ -1641,7 +1640,7 @@
    "tamanho": "GG",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Nova York",
+   "local": "",
    "desde": "2026-12-01",
    "visto_em": "2027-01-01",
    "pid": "2ac6a0693a"
@@ -1832,7 +1831,7 @@
    "tamanho": "M",
    "tipo": "",
    "origem": "buscador",
-   "local": "São Paulo, Vila Dona Sara",
+   "local": "",
    "desde": "2026-12-01",
    "visto_em": "2027-01-01",
    "pid": "a4abf74ddb"
@@ -4174,6 +4173,42 @@
    "desde": "2027-01-01",
    "visto_em": "2027-01-01",
    "pid": "8373704f9b"
+  },
+  {
+   "titulo": "Camisa do Vitória Bahia topper de jogo do brasileirão 2001 TAM na manga",
+   "loja": "OLX",
+   "url": "https://rs.olx.com.br/regioes-de-porto-alegre-torres-e-santa-cruz-do-sul/esportes-e-lazer/roupas-esportivas/camisa-do-vitoria-bahia-topper-de-jogo-do-brasileirao-2001-tam-na-manga-1565245597",
+   "preco": 550.0,
+   "preco_de": null,
+   "foto": "https://img.olx.com.br/thumbs700x500/35/353749480803557.webp",
+   "disponivel": true,
+   "ano": 2001,
+   "tamanho": "",
+   "tipo": "Usada em jogo",
+   "origem": "buscador",
+   "local": "Porto Alegre, Cristo Redentor",
+   "desde": "2027-01-01",
+   "visto_em": "2027-01-01",
+   "pid": "18b913fb56"
+  },
+  {
+   "titulo": "Camisa Vitória Licenciada Oficial Torcedor Exclusiva | Parcelamento sem juros",
+   "loja": "Mercado Livre",
+   "url": "https://produto.mercadolivre.com.br/MLB-4080475477-camisa-vitoria-licenciada-oficial-torcedor-exclusiva-_JM",
+   "preco": null,
+   "preco_de": null,
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_678498-MLB98847985345_112025-O-camisa-vitoria-licenciada-oficial-torcedor-exclusiva.webp",
+   "disponivel": true,
+   "ano": null,
+   "tamanho": "",
+   "tipo": "",
+   "origem": "buscador",
+   "desde": "2027-01-01",
+   "visto_em": "2027-01-01",
+   "foto_tentativas_pagina": 1,
+   "foto_tentativas": 1,
+   "preco_tentativas": 1,
+   "pid": "938be661ae"
   },
   {
    "titulo": "Camisa Vitória Volt 2024 Lucas Arcanjo goleiro",
